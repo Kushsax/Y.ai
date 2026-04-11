@@ -1,0 +1,27 @@
+{
+  "features": {
+    "topics_mastered": 5,
+    "educational_videos_watched": 9,
+    "educational_subscriptions": 0,
+    "content_diversity_score": 0.889,
+    "study_consistency_score": 0.0,
+    "knowledge_gap_count": 0,
+    "avg_video_views": 52973.0
+  },
+  "risk_score": 0.25,
+  "trust_score": 0.87,
+  "stability_score": 0.5,
+  "shap_values": {
+    "knowledge_gap_count": 0.0,
+    "study_consistency_score": -0.0,
+    "topics_mastered": -0.125,
+    "content_diversity_score": -0.089,
+    "educational_subscriptions": 0.05
+  },
+  "dominant_concept": "Study Consistency",
+  "concepts": {
+    "Knowledge Gaps": 0.0,
+    "Study Consistency": 0.0,
+    "Content Diversity": 0.889
+  }
+}

@@ -1,30 +1,15 @@
 "use client";
 import { useState, useEffect } from "react";
 
-const DEMO_FEATURES = {
-  avg_session_duration_min: 45.2, sessions_last_7_days: 4,
-  quiz_completion_rate: 0.72, avg_quiz_score: 68.5,
-  streak_days: 7, topics_mastered: 23,
-  help_requests_per_session: 2.1, video_rewatch_rate: 0.35,
-  note_taking_frequency: 0.6, peer_interaction_score: 0.4,
-  concept_graph_density: 0.31, knowledge_gap_count: 14,
-  youtube_watch_completion_rate: 0.78, content_diversity_score: 0.55,
-};
-
-const SHAP_MOCK: Record<string, number> = {
-  knowledge_gap_count: 0.31, sessions_last_7_days: -0.28,
-  avg_quiz_score: -0.19, quiz_completion_rate: -0.18,
-  streak_days: -0.15, concept_graph_density: -0.14,
-  help_requests_per_session: 0.12, peer_interaction_score: -0.09,
-  video_rewatch_rate: 0.08, note_taking_frequency: -0.07,
-  youtube_watch_completion_rate: -0.06, content_diversity_score: -0.05,
-  avg_session_duration_min: -0.04,
-};
-
-const CONCEPTS: Record<string, number> = {
-  "Study Consistency": -0.43, "Knowledge Gaps": 0.38,
-  "Knowledge Depth": -0.22, "Learning Engagement": -0.11, "Social Learning": 0.09,
-};
+interface Metrics {
+  features: Record<string, number>;
+  risk_score: number;
+  trust_score: number;
+  stability_score: number;
+  shap_values: Record<string, number>;
+  dominant_concept: string;
+  concepts: Record<string, number>;
+}
 
 function RiskBadge({ risk }: { risk: number }) {
   const level = risk > 0.7 ? "high" : risk > 0.4 ? "medium" : "low";
@@ -50,13 +35,60 @@ function SHAPBar({ feature, value, maxAbs }: { feature: string; value: number; m
 
 export default function DashboardPage() {
   const [audience, setAudience] = useState<"learner" | "instructor">("learner");
-  const risk = 0.83;
-  const sorted = Object.entries(SHAP_MOCK).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
-  const maxAbs = Math.max(...Object.values(SHAP_MOCK).map(Math.abs));
+  const [metrics, setMetrics] = useState<Metrics | null>(null);
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
+
+  useEffect(() => {
+    const checkPipelineStatus = async () => {
+      try {
+        const res = await fetch("http://localhost:5005/auth/pipeline-status");
+        if (!res.ok) throw new Error("Status API fail");
+        const data = await res.json();
+        
+        if (data.status === "running") {
+          setIsAnalyzing(true);
+          setTimeout(checkPipelineStatus, 2000);
+        } else {
+          setIsAnalyzing(false);
+          fetch("/dashboard_metrics.json")
+            .then(res => res.json())
+            .then(data => setMetrics(data))
+            .catch(err => console.error("Failed to fetch dashboard metrics", err));
+        }
+      } catch (err) {
+        console.error("Failed to check status", err);
+        fetch("/dashboard_metrics.json")
+          .then(res => res.json())
+          .then(data => setMetrics(data))
+          .catch(err => console.error("Failed to fetch dashboard metrics", err));
+      }
+    };
+    checkPipelineStatus();
+  }, []);
+
+  if (isAnalyzing) {
+    return (
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", minHeight: "50vh", color: "var(--accent-gold)" }}>
+        <div style={{ fontFamily: "var(--font-serif)", fontSize: "2rem", marginBottom: "16px" }}>Analyzing Pipeline...</div>
+        <div style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em", fontSize: "0.875rem", opacity: 0.7 }}>
+          Extracting Knowledge Graph & SHAP Dynamics
+        </div>
+      </div>
+    );
+  }
+
+  if (!metrics) {
+    return <div style={{ padding: "48px", color: "var(--accent-gold)" }}>Loading intelligence...</div>;
+  }
+
+  const { risk_score, trust_score, stability_score, shap_values, concepts, dominant_concept, features } = metrics;
+  
+  const sorted = Object.entries(shap_values).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
+  const maxAbs = Math.max(...Object.values(shap_values).map(Math.abs));
 
   const narration = audience === "learner"
-    ? "Your learning journey shows some areas for growth 💪 The biggest factor is your knowledge gaps — closing even a few would make a meaningful difference. Your study sessions this week have been lower than usual, but your quiz scores show real potential!"
-    : `Model: gbt_v1.0 | Confidence: 66% | Stability: 0.82\nDominant concept: Study Consistency (SHAP: -0.43)\nTop features: knowledge_gap_count (+0.310), sessions_last_7_days (-0.280), avg_quiz_score (-0.190)\nTrust Score: 0.78 (High)`;
+    ? `Your learning profile shows a highly diversified interest. However, your ${dominant_concept.toLowerCase()} might be causing friction. Exploring more structured content could help close gaps.`
+    : `Model: Causal-GBT | Confidence: ${trust_score * 100}% | Stability: ${stability_score}\nDominant concept: ${dominant_concept} (SHAP Max)\nTop features: ${sorted.slice(0,3).map(([k,v]) => `${k} (${v>0?'+':''}${v.toFixed(3)})`).join(", ")}\nTrust Score: ${trust_score} (High)`;
 
   return (
     <div className="animate-in">
@@ -74,10 +106,10 @@ export default function DashboardPage() {
       {/* Stats Row */}
       <div className="card-grid" style={{ marginBottom: "20px" }}>
         {[
-          { value: `${(risk * 100).toFixed(0)}%`, label: "Dropout Risk", color: "var(--risk-high)" },
-          { value: "0.78", label: "Trust Score", color: "var(--trust-high)" },
-          { value: "0.82", label: "Stability", color: "var(--text-primary)" },
-          { value: "23", label: "Topics Mastered", color: "var(--accent-learner)" },
+          { value: `${(risk_score * 100).toFixed(0)}%`, label: "Friction Risk", color: "var(--risk-high)" },
+          { value: trust_score.toFixed(2), label: "Trust Score", color: "var(--trust-high)" },
+          { value: stability_score.toFixed(2), label: "Stability", color: "var(--text-primary)" },
+          { value: features.topics_mastered?.toString() || "0", label: "Topics Mastered", color: "var(--accent-learner)" },
         ].map((s) => (
           <div key={s.label} className="card stat-card">
             <div className="stat-value" style={{ color: s.color }}>{s.value}</div>
@@ -94,7 +126,7 @@ export default function DashboardPage() {
               <div className="card-title">Prediction & Explanation</div>
               <div className="card-subtitle">Feature-level SHAP analysis</div>
             </div>
-            <RiskBadge risk={risk} />
+            <RiskBadge risk={risk_score} />
           </div>
 
           {/* Narration */}
@@ -120,7 +152,7 @@ export default function DashboardPage() {
           </div>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            {Object.entries(CONCEPTS).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).map(([concept, score]) => (
+            {Object.entries(concepts).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).map(([concept, score]) => (
               <div key={concept} style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                 <span style={{ width: "160px", fontWeight: 600, fontSize: "0.875rem" }}>{concept}</span>
                 <div style={{ flex: 1, height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
@@ -144,8 +176,8 @@ export default function DashboardPage() {
             <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>Trust Score Breakdown</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
               {[
-                { label: "Fidelity", value: 0.91 },
-                { label: "Stability", value: 0.82 },
+                { label: "Fidelity", value: trust_score },
+                { label: "Stability", value: stability_score },
                 { label: "Completeness", value: 0.76 },
               ].map((t) => (
                 <div key={t.label} style={{ textAlign: "center" }}>

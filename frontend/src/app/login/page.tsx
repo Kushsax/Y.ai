@@ -5,31 +5,32 @@ export default function LoginPage() {
   return (
     <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#0a0a0a]">
       {/* Background Glow Elements */}
-      <div className="absolute top-[-10%] left-[-10%] h-[50vh] w-[50vw] rounded-full bg-brand-orange/20 blur-[120px]"></div>
-      <div className="absolute bottom-[-10%] right-[-10%] h-[50vh] w-[50vw] rounded-full bg-orange-600/10 blur-[120px]"></div>
+      <div className="absolute top-[-10%] left-[-10%] h-[50vh] w-[50vw] rounded-full bg-[#d4af37]/10 blur-[120px]"></div>
+      <div className="absolute bottom-[-10%] right-[-10%] h-[50vh] w-[50vw] rounded-full bg-[#a3a3a3]/10 blur-[120px]"></div>
 
       {/* Back to Home Navigation */}
       <nav className="absolute top-0 left-0 w-full p-6">
-        <Link href="/" className="flex items-center gap-2 text-sm text-gray-400 transition hover:text-white">
+        <Link href="/" className="flex items-center gap-2 text-sm text-[#a3a3a3] transition hover:text-[#d4af37]" style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em", fontWeight: 600 }}>
           <ChevronLeft size={16} />
-          Back to home
+          RETURN
         </Link>
       </nav>
 
       {/* Login Card */}
-      <div className="z-10 w-full max-w-md rounded-3xl border border-white/10 bg-white/[0.02] p-10 backdrop-blur-xl shadow-[0_0_50px_#00000080]">
+      <div className="z-10 w-full max-w-md rounded-none border border-[#d4af37]/20 bg-black/60 p-10 backdrop-blur-xl shadow-[0_0_50px_rgba(212,175,55,0.05)]">
         <div className="mb-8 flex flex-col items-center text-center">
-          <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-orange to-orange-600 shadow-[0_0_30px_#ff6b35aa]">
-            <Youtube size={32} className="text-white" />
+          <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-none border border-[#d4af37]/40 bg-black shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+            <Youtube size={32} color="#d4af37" />
           </div>
-          <h1 className="mb-2 text-3xl font-bold tracking-tight text-white">Welcome Back</h1>
-          <p className="text-sm text-gray-400">Connect your YouTube account to unlock AI-driven insights.</p>
+          <h1 className="mb-2 text-3xl font-bold tracking-tight text-white" style={{ fontFamily: "var(--font-serif)" }}>Authorize Node</h1>
+          <p className="text-xs uppercase text-[#a3a3a3] mt-2" style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.1em" }}>Connect your parameters to unlock ML-driven transparency.</p>
         </div>
 
         <div className="flex flex-col gap-4">
           <a
             href="http://localhost:5005/auth/google"
-            className="group flex w-full items-center justify-center gap-3 rounded-xl border border-white/10 bg-white/5 py-3.5 text-sm font-medium text-white transition hover:bg-white/10 hover:shadow-[0_0_20px_#ffffff10]"
+            className="group flex w-full items-center justify-center gap-3 rounded-none border border-white/10 bg-[#050505] py-3.5 text-xs uppercase font-medium text-white transition hover:border-[#d4af37]/50 hover:bg-black hover:shadow-[0_0_20px_rgba(212,175,55,0.1)]"
+            style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em" }}
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
               <path
@@ -54,13 +55,13 @@ export default function LoginPage() {
 
           <div className="relative my-4 flex items-center">
             <div className="flex-grow border-t border-white/10"></div>
-            <span className="mx-4 text-xs font-medium text-gray-500">OR</span>
+            <span className="mx-4 text-[10px] font-medium text-gray-500 uppercase tracking-widest" style={{ fontFamily: "var(--font-sans)" }}>OR</span>
             <div className="flex-grow border-t border-white/10"></div>
           </div>
 
-          <button disabled className="flex w-full items-center justify-center gap-3 rounded-xl border border-white/5 bg-transparent py-3.5 text-sm font-medium text-gray-500 cursor-not-allowed">
-            <Mail size={18} />
-            Continue with Email
+          <button disabled className="flex w-full items-center justify-center gap-3 rounded-none border border-white/5 bg-transparent py-3.5 text-xs uppercase font-medium text-gray-700 cursor-not-allowed" style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em" }}>
+            <Mail size={16} />
+            Authenticate with Key
           </button>
         </div>
 

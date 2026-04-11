@@ -17,29 +17,30 @@ exports.getProfile = async (req, res) => {
   }
 };
 
+exports.syncAllData = async (accessToken) => {
+  const [profile, likedVideos, subscriptions, playlists] = await Promise.all([
+    youtubeService.getChannelInfo(accessToken),
+    youtubeService.getLikedVideos(accessToken),
+    youtubeService.getSubscriptions(accessToken),
+    youtubeService.getPlaylists(accessToken)
+  ]);
+
+  const aggregateData = {
+    profile,
+    likedVideos,
+    subscriptions,
+    playlists
+  };
+
+  const filePath = path.join(__dirname, '..', 'youtube_all_data.json');
+  await fs.writeFile(filePath, JSON.stringify(aggregateData, null, 2));
+
+  return aggregateData;
+};
+
 exports.getAllData = async (req, res) => {
   try {
-    const accessToken = req.session.tokens.access_token;
-    
-    // Fetch all resources concurrently
-    const [profile, likedVideos, subscriptions, playlists] = await Promise.all([
-      youtubeService.getChannelInfo(accessToken),
-      youtubeService.getLikedVideos(accessToken),
-      youtubeService.getSubscriptions(accessToken),
-      youtubeService.getPlaylists(accessToken)
-    ]);
-
-    const aggregateData = {
-      profile,
-      likedVideos,
-      subscriptions,
-      playlists
-    };
-
-    // Save master file
-    const filePath = path.join(__dirname, '..', 'youtube_all_data.json');
-    await fs.writeFile(filePath, JSON.stringify(aggregateData, null, 2));
-
+    const aggregateData = await exports.syncAllData(req.session.tokens.access_token);
     res.json(aggregateData);
   } catch (error) {
     console.error('Error aggressively syncing YouTube data:', error.message);

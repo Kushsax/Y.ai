@@ -1,5 +1,7 @@
 const axios = require('axios');
-
+const { spawn } = require('child_process');
+const path = require('path');
+const youtubeController = require('./youtubeController');
 const getGoogleAuthURL = () => {
   const rootUrl = 'https://accounts.google.com/o/oauth2/v2/auth';
   const options = {
@@ -47,6 +49,27 @@ exports.callback = async (req, res) => {
 
     // Store tokens in session
     req.session.tokens = response.data;
+    
+    try {
+      global.pipelineStatus = 'running';
+      await youtubeController.syncAllData(response.data.access_token);
+      
+      // Spawn python ML pipeline in background
+      const mlPath = path.join(__dirname, '..', '..', 'ml', 'pipelines', 'youtube_pipeline.py');
+      const pythonProcess = spawn('python3', [mlPath]);
+
+      pythonProcess.stdout.on('data', (data) => console.log(`[ML Pipeline]: ${data.toString()}`));
+      pythonProcess.stderr.on('data', (data) => console.error(`[ML Pipeline Err]: ${data.toString()}`));
+
+      pythonProcess.on('close', (code) => {
+        console.log(`ML Pipeline finished with code ${code}. Data ready.`);
+        global.pipelineStatus = 'idle';
+      });
+
+    } catch (e) {
+      console.error("Failed to background sync YouTube data:", e);
+      global.pipelineStatus = 'idle';
+    }
     
     // Redirect to frontend
     res.redirect(`${process.env.FRONTEND_URL}/dashboard`);

@@ -1,0 +1,165 @@
+{
+  "nodes": [
+    {
+      "id": "topic_algorithms_&_data_structures",
+      "concept": "Algorithms & Data Structures",
+      "label": "Algorithms & Data Structures",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.1,
+      "type": "topic",
+      "val": 14
+    },
+    {
+      "id": "topic_mathematics",
+      "concept": "Mathematics",
+      "label": "Mathematics",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.2,
+      "type": "topic",
+      "val": 16
+    },
+    {
+      "id": "topic_devops_&_cloud",
+      "concept": "DevOps & Cloud",
+      "label": "DevOps & Cloud",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.2,
+      "type": "topic",
+      "val": 16
+    },
+    {
+      "id": "topic_systems_programming",
+      "concept": "Systems Programming",
+      "label": "Systems Programming",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.2,
+      "type": "topic",
+      "val": 16
+    },
+    {
+      "id": "v_s3bnguhHttM",
+      "concept": "A&DS S02E01. Segment Tree",
+      "label": "A&DS S02E01. Segment Tree",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/s3bnguhHttM/mqdefault.jpg",
+      "channel": "Pavel Mavrin"
+    },
+    {
+      "id": "v_7p76yYMth5A",
+      "concept": "Ramsey Theory 1: A Motivating Example",
+      "label": "Ramsey Theory 1: A Motivating Example",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/7p76yYMth5A/mqdefault.jpg",
+      "channel": "E. Santiago Beck"
+    },
+    {
+      "id": "v_eqiqQN1CCmM",
+      "concept": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GIT",
+      "label": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GIT",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/eqiqQN1CCmM/mqdefault.jpg",
+      "channel": "Abhishek.Veeramalla"
+    },
+    {
+      "id": "v_zMSL-kTF8LE",
+      "concept": "\"AirDrop\" for Linux, Android, and Windows? #linux ",
+      "label": "\"AirDrop\" for Linux, Android, and Windows? #linux ",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/zMSL-kTF8LE/mqdefault.jpg",
+      "channel": "bashbunni"
+    },
+    {
+      "id": "v_NtS3gThkbw4",
+      "concept": "Abstract Algebra | General properties of groups.",
+      "label": "Abstract Algebra | General properties of groups.",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/NtS3gThkbw4/mqdefault.jpg",
+      "channel": "Michael Penn"
+    },
+    {
+      "id": "v_nNOH-htvNTs",
+      "concept": "The Core Principle in Forensic Science",
+      "label": "The Core Principle in Forensic Science",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/nNOH-htvNTs/mqdefault.jpg",
+      "channel": "The Cyber Mentor"
+    },
+    {
+      "id": "v_S5anrrOXV3M",
+      "concept": "Design Your Own Computer From Scratch",
+      "label": "Design Your Own Computer From Scratch",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "thumbnail": "https://i.ytimg.com/vi/S5anrrOXV3M/mqdefault.jpg",
+      "channel": "Ross Mcgowan"
+    }
+  ],
+  "links": [
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_s3bnguhHttM",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_7p76yYMth5A",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_eqiqQN1CCmM",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_zMSL-kTF8LE",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_NtS3gThkbw4",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_nNOH-htvNTs",
+      "weight": 1.0
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_S5anrrOXV3M",
+      "weight": 1.0
+    }
+  ]
+}

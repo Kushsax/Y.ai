@@ -1,69 +1,112 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
-  { href: "/dashboard", label: "Dashboard", icon: "◉" },
-  { href: "/dashboard/knowledge-brain", label: "Knowledge Brain", icon: "🧠" },
-  { href: "/dashboard/whatif", label: "What-If", icon: "⚡" },
-  { href: "/dashboard/timeline", label: "Timeline", icon: "📊" },
-  { href: "/dashboard/compare", label: "Compare Models", icon: "⚖️" },
-  { href: "/dashboard/causal", label: "Causal DAG", icon: "🔗" },
-];
-
-const INSTRUCTOR_ITEMS = [
-  { href: "/instructor/cohort", label: "Cohort View", icon: "👥" },
-  { href: "/instructor/drift", label: "Drift Monitor", icon: "📡" },
+  { href: "/dashboard", label: "DASHBOARD" },
+  { href: "/dashboard/recommendations", label: "RECOMMENDATIONS" },
+  { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
+  { href: "/dashboard/whatif", label: "WHAT-IF" },
+  { href: "/dashboard/compare", label: "COMPARE" },
 ];
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const router = useRouter();
+
+  const handleLogout = async () => {
+    try {
+      await fetch("http://localhost:5005/auth/logout", { method: "POST" });
+      router.push("/login");
+    } catch(e) {
+      console.error(e);
+      router.push("/login"); // Force anyway
+    }
+  };
 
   return (
-    <div className="app-layout">
-      <aside className="sidebar">
-        <div className="sidebar-logo">
-          <span style={{ fontSize: "1.5rem" }}>🧠</span>
-          <span>LearnOS</span>
-        </div>
+    <div style={{ minHeight: "100vh", backgroundColor: "var(--bg-primary)" }}>
+      {/* ─── AMS DERIVE STYLE HEADER ─── */}
+      <header style={{ 
+        display: "flex", 
+        justifyContent: "space-between", 
+        alignItems: "center", 
+        padding: "16px 48px",
+        borderBottom: "1px solid var(--border-default)",
+        backgroundColor: "var(--bg-card)",
+        position: "sticky",
+        top: 0,
+        zIndex: 50
+      }}>
+        {/* LOGO */}
+        <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "baseline", gap: "8px" }}>
+          <span style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em", color: "var(--text-primary)", fontWeight: 700, fontSize: "1.25rem" }}>
+            y.ai
+          </span>
+          <span style={{ fontFamily: "var(--font-serif)", letterSpacing: "0.2em", color: "var(--accent-gold)", fontWeight: 400, fontSize: "1rem" }}>
+            PLATFORM
+          </span>
+        </Link>
 
-        <nav className="sidebar-nav">
-          <div style={{ fontSize: "0.6875rem", fontWeight: 600, color: "#525252", textTransform: "uppercase", letterSpacing: "0.1em", padding: "8px 16px", marginTop: "8px" }}>
-            Learning
-          </div>
-          {NAV_ITEMS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={`sidebar-link ${pathname === item.href ? "active" : ""}`}
-            >
-              <span>{item.icon}</span>
-              <span>{item.label}</span>
-            </Link>
-          ))}
+        {/* NAVIGATION */}
+        <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+          {NAV_ITEMS.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link 
+                key={item.href} 
+                href={item.href}
+                style={{
+                  fontFamily: "var(--font-sans)",
+                  fontSize: "0.6875rem",
+                  letterSpacing: "0.15em",
+                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                  textDecoration: "none",
+                  fontWeight: isActive ? 700 : 400,
+                  transition: "all 0.2s ease"
+                }}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
 
-          <div style={{ fontSize: "0.6875rem", fontWeight: 600, color: "#525252", textTransform: "uppercase", letterSpacing: "0.1em", padding: "8px 16px", marginTop: "24px" }}>
-            Instructor
-          </div>
-          {INSTRUCTOR_ITEMS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={`sidebar-link ${pathname === item.href ? "active" : ""}`}
-            >
-              <span>{item.icon}</span>
-              <span>{item.label}</span>
-            </Link>
-          ))}
+          <Link href="/instructor/cohort" style={{
+            fontFamily: "var(--font-sans)",
+            fontSize: "0.6875rem",
+            letterSpacing: "0.15em",
+            backgroundColor: "var(--accent-gold)",
+            color: "var(--bg-primary)",
+            padding: "8px 24px",
+            textDecoration: "none",
+            fontWeight: 700,
+            transition: "all 0.2s ease",
+            marginLeft: "16px"
+          }}>
+            INSTRUCTOR
+          </Link>
+
+          <button onClick={handleLogout} style={{
+            fontFamily: "var(--font-sans)",
+            fontSize: "0.6875rem",
+            letterSpacing: "0.15em",
+            backgroundColor: "transparent",
+            color: "var(--accent-gold)",
+            border: "1px solid var(--accent-gold)",
+            padding: "8px 20px",
+            textDecoration: "none",
+            fontWeight: 600,
+            cursor: "pointer",
+            transition: "all 0.2s ease",
+          }}>
+            LOGOUT
+          </button>
         </nav>
+      </header>
 
-        <div style={{ borderTop: "1px solid rgba(255,255,255,0.1)", paddingTop: "16px", marginTop: "auto" }}>
-          <div style={{ fontSize: "0.75rem", color: "#8a8a8a" }}>LearnOS v1.0</div>
-          <div style={{ fontSize: "0.6875rem", color: "#525252" }}>Explainable AI Platform</div>
-        </div>
-      </aside>
-
-      <main className="main-content">
+      {/* ─── MAIN CONTENT ─── */}
+      <main style={{ padding: "48px", maxWidth: "1600px", margin: "0 auto" }}>
         {children}
       </main>
     </div>

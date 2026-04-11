@@ -1,39 +1,41 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
 
 :root {
-  /* ─── B/W Core Palette ────────────────────────── */
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8f9fa;
-  --bg-tertiary: #f0f1f3;
-  --bg-card: #ffffff;
-  --bg-sidebar: #0a0a0a;
-  --bg-hover: #f5f5f5;
-  --bg-active: #e8e8e8;
+  /* ─── Luxury Dark/Gold Palette ────────────────── */
+  --bg-primary: #000000;
+  --bg-secondary: #050505;
+  --bg-tertiary: #111111;
+  --bg-card: #080808;
+  --bg-sidebar: #000000;
+  --bg-hover: #161616;
+  --bg-active: #222222;
 
-  --text-primary: #0a0a0a;
-  --text-secondary: #525252;
-  --text-tertiary: #8a8a8a;
-  --text-inverse: #fafafa;
-  --text-muted: #a3a3a3;
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --text-tertiary: #737373;
+  --text-inverse: #000000;
+  --text-muted: #525252;
 
-  --border-default: #e5e5e5;
-  --border-subtle: #f0f0f0;
-  --border-strong: #d4d4d4;
+  --border-default: #262626;
+  --border-subtle: #171717;
+  --border-strong: #d4af37; /* Gold accent */
+  --accent-gold: #d4af37;
+  --accent-gold-hover: #e5c07b;
 
   /* ─── Semantic XAI Colors ─────────────────────── */
-  --risk-low: #16a34a;
-  --risk-medium: #d97706;
-  --risk-high: #dc2626;
+  --risk-low: #a3a3a3; /* Silver */
+  --risk-medium: #d4af37; /* Gold */
+  --risk-high: #ffffff; /* White / Alert */
 
-  --shap-positive: #dc2626;    /* pushes risk UP — coral/red */
-  --shap-negative: #0d9488;     /* pushes risk DOWN — teal */
+  --shap-positive: #d4af37;    /* pushed up: Gold */
+  --shap-negative: #525252;    /* pushed down: Dark Gray */
 
-  --accent-learner: #7c3aed;    /* purple */
-  --accent-instructor: #2563eb; /* blue */
+  --accent-learner: #d4af37;    /* Gold */
+  --accent-instructor: #a3a3a3; /* Silver */
 
-  --trust-high: #16a34a;
-  --trust-medium: #d97706;
-  --trust-low: #dc2626;
+  --trust-high: #d4af37;
+  --trust-medium: #a3a3a3;
+  --trust-low: #525252;
 
   /* ─── Spacing ─────────────────────────────────── */
   --space-xs: 4px;
@@ -44,8 +46,9 @@
   --space-2xl: 48px;
 
   /* ─── Typography ──────────────────────────────── */
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans: 'Space Mono', monospace;  /* Using mono for data/clean aesthetic */
+  --font-serif: 'Playfair Display', serif; /* For elegant headers */
+  --font-mono: 'Space Mono', monospace;
 
   /* ─── Shadows ──────────────────────────────────── */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
@@ -78,11 +81,11 @@ body {
 }
 
 /* ─── TYPOGRAPHY ────────────────────────────────── */
-h1 { font-size: 1.875rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; }
-h2 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
-h3 { font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; }
-h4 { font-size: 0.9375rem; font-weight: 600; }
-p { color: var(--text-secondary); }
+h1 { font-family: var(--font-serif); font-size: 2.25rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.2; color: var(--accent-gold); }
+h2 { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.3; color: var(--text-primary); }
+h3 { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: var(--accent-gold); }
+h4 { font-family: var(--font-serif); font-size: 1rem; font-weight: 600; letter-spacing: 0.02em; }
+p { font-family: var(--font-sans); font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.8; }
 
 .text-prediction { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; }
 .text-feature-name { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; text-transform: capitalize; }
@@ -144,12 +147,12 @@ p { color: var(--text-secondary); }
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
+  border-radius: 0; /* Remove border-radius for sharp, bold look */
   padding: var(--space-lg);
-  box-shadow: var(--shadow-sm);
-  transition: box-shadow 0.2s ease;
+  box-shadow: none;
+  transition: all 0.3s ease;
 }
-.card:hover { box-shadow: var(--shadow-md); }
+.card:hover { border-color: var(--accent-gold); box-shadow: 0 0 15px rgba(212, 175, 55, 0.1); }
 
 .card-header {
   display: flex;
@@ -176,10 +179,10 @@ p { color: var(--text-secondary); }
   font-size: 0.75rem;
   font-weight: 600;
 }
-.badge-risk-low { background: #dcfce7; color: #15803d; }
-.badge-risk-medium { background: #fef3c7; color: #b45309; }
-.badge-risk-high { background: #fee2e2; color: #dc2626; }
-.badge-trust { background: var(--bg-tertiary); color: var(--text-secondary); }
+.badge-risk-low { border: 1px solid var(--risk-low); color: var(--risk-low); background: transparent; }
+.badge-risk-medium { border: 1px solid var(--risk-medium); color: var(--risk-medium); background: transparent; }
+.badge-risk-high { border: 1px solid var(--risk-high); color: var(--bg-primary); background: var(--risk-high); }
+.badge-trust { border: 1px solid var(--text-secondary); color: var(--text-secondary); background: transparent; }
 
 /* ─── SHAP BARS ─────────────────────────────────── */
 .shap-bar-container { display: flex; flex-direction: column; gap: 6px; }
@@ -260,9 +263,11 @@ p { color: var(--text-secondary); }
 .stat-card {
   text-align: center;
   padding: var(--space-lg);
+  border: 1px solid var(--border-default);
+  background: transparent;
 }
-.stat-value { font-size: 2rem; font-weight: 800; color: var(--text-primary); }
-.stat-label { font-size: 0.75rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 4px; }
+.stat-value { font-family: var(--font-serif); font-size: 2.5rem; font-weight: 700; color: var(--accent-gold); }
+.stat-label { font-size: 0.6875rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.15em; margin-top: 8px; }
 
 /* ─── KNOWLEDGE GRAPH ───────────────────────────── */
 .graph-container {

@@ -1,4 +1,4 @@
-"""LearnOS XAI API — Main FastAPI Application"""
+"""y.ai XAI API — Main FastAPI Application"""
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,21 +8,21 @@ import logging
 
 from app.core.config import get_settings
 
-logger = logging.getLogger("learnos")
+logger = logging.getLogger("y.ai")
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Startup / shutdown lifecycle."""
-    logger.info("🧠 LearnOS XAI API starting up...")
+    logger.info("🧠 y.ai XAI API starting up...")
     yield
-    logger.info("LearnOS XAI API shutting down...")
+    logger.info("y.ai XAI API shutting down...")
 
 
 app = FastAPI(
-    title="LearnOS XAI API",
+    title="y.ai — Explainable AI Learning Platform",
     version="1.0.0",
-    description="Explainable AI Learning Platform — every prediction decomposed, narrated, and actionable.",
+    description="Every prediction decomposed, narrated, and actionable. Powered by EASE + XAI re-ranking.",
     lifespan=lifespan,
 )
 
@@ -45,7 +45,7 @@ async def add_timing_header(request, call_next):
 
 
 # ─── Import and mount routers ───────────────────────────
-from app.routers import health, predict, explain, whatif, knowledge, feedback
+from app.routers import health, predict, explain, whatif, knowledge, feedback, recommend
 
 app.include_router(health.router, tags=["System"])
 app.include_router(predict.router, prefix="/predict", tags=["Prediction"])
@@ -53,6 +53,7 @@ app.include_router(explain.router, prefix="/explain", tags=["Explanation"])
 app.include_router(whatif.router, prefix="/whatif", tags=["What-If"])
 app.include_router(knowledge.router, prefix="/knowledge", tags=["Knowledge Brain"])
 app.include_router(feedback.router, prefix="/feedback", tags=["Feedback"])
+app.include_router(recommend.router, prefix="/recommend", tags=["Recommendations"])
 
 
 if __name__ == "__main__":

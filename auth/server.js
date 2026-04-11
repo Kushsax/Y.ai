@@ -8,6 +8,8 @@ const youtubeRoutes = require('./routes/youtubeRoutes');
 const app = express();
 const PORT = process.env.PORT || 5005;
 
+global.pipelineStatus = 'idle';
+
 // Middleware
 app.use(cors({
   origin: process.env.FRONTEND_URL || 'http://localhost:3000',
@@ -28,6 +30,10 @@ app.use(session({
 // Routes
 app.use('/auth', authRoutes);
 app.use('/api/youtube', youtubeRoutes);
+
+app.get('/auth/pipeline-status', (req, res) => {
+  res.json({ status: global.pipelineStatus });
+});
 
 app.get('/api/status', (req, res) => {
   res.json({ status: 'Backend is running!' });
