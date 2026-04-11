@@ -83,11 +83,11 @@ export default function KnowledgeBrainPage() {
 
     const rect = canvas.parentElement?.getBoundingClientRect();
     canvas.width = rect?.width || 800;
-    canvas.height = window.innerHeight ? window.innerHeight - 200 : 600; // Increased height to take up more screen
+    canvas.height = 600;
 
     // Viewport / Camera Transform
     const transform = { x: 0, y: 0, k: 1 };
-    let isDraggingNode: GraphNode | null = null;
+    let isDraggingNode = null;
     let isPanning = false;
 
     // Mouse positions in world space
@@ -97,10 +97,6 @@ export default function KnowledgeBrainPage() {
     // Mouse positions in screen space
     let screenCursorX = 0;
     let screenCursorY = 0;
-    
-    // For smooth panning
-    let lastMouseX = 0;
-    let lastMouseY = 0;
 
     canvas.onmousemove = (e) => {
       const rect = canvas.getBoundingClientRect();
@@ -116,21 +112,15 @@ export default function KnowledgeBrainPage() {
         isDraggingNode.vx = 0;
         isDraggingNode.vy = 0;
       } else if (isPanning) {
-        transform.x += (screenCursorX - lastMouseX);
-        transform.y += (screenCursorY - lastMouseY);
+        transform.x += e.movementX;
+        transform.y += e.movementY;
       }
-      
-      lastMouseX = screenCursorX;
-      lastMouseY = screenCursorY;
     };
 
     canvas.onmousedown = (e) => {
       const rect = canvas.getBoundingClientRect();
       const mx = e.clientX - rect.left;
       const my = e.clientY - rect.top;
-      
-      lastMouseX = mx;
-      lastMouseY = my;
       
       const worldX = (mx - transform.x) / transform.k;
       const worldY = (my - transform.y) / transform.k;
@@ -180,8 +170,8 @@ export default function KnowledgeBrainPage() {
 
       // Limit zoom
       let newK = transform.k * zoomFactor;
-      if (newK < 0.02) newK = 0.02; // Allow zooming way out
-      if (newK > 10) newK = 10;     // Allow zooming further in
+      if (newK < 0.1) newK = 0.1;
+      if (newK > 5) newK = 5;
       
       const actualZoomFactor = newK / transform.k;
 
@@ -258,9 +248,8 @@ export default function KnowledgeBrainPage() {
            n.vx = 0; n.vy = 0;
            continue; 
         }
-        // Balanced center gravity to keep nodes grouped but not too spread out
-        n.vx! += (canvas.width / 2 - n.x!) * 0.0003;
-        n.vy! += (canvas.height / 2 - n.y!) * 0.0003;
+        n.vx! += (canvas.width / 2 - n.x!) * 0.0005;
+        n.vy! += (canvas.height / 2 - n.y!) * 0.0005;
         n.vx! *= 0.85;
         n.vy! *= 0.85;
         n.x! += n.vx!;
@@ -317,20 +306,13 @@ export default function KnowledgeBrainPage() {
             contentStr = contentStr.substring(0, 22) + "...";
           }
           c.fillText(contentStr, n.x!, n.y! + radius + (12 / transform.k));
-
-          if (isActive) {
-            c.fillStyle = DOMAIN_COLORS[domain] || "rgba(200, 200, 200, 0.8)";
-            let subFont = Math.max(6, 9 / transform.k);
-            c.font = subFont + "px Inter, sans-serif";
-            c.fillText(domain, n.x!, n.y! + radius + (26 / transform.k));
-          }
         }
       }
       
       c.restore();
     }
 
-    let frame: number;
+    let frame;
     function animate() {
       tick();
       draw();

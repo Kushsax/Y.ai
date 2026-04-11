@@ -49,11 +49,11 @@
   },
   "likedVideos": {
     "kind": "youtube#videoListResponse",
-    "etag": "aDrwFlFVcGT828CAfigRh1pGawA",
+    "etag": "4YE_rRJrawDrtUvdUBA8gyOAKBk",
     "items": [
       {
         "kind": "youtube#video",
-        "etag": "GrkiKKNx2-u1CP2XkbSrAjMCoro",
+        "etag": "e3GQxhsfqw8SxXZ-T857JFJ7JEg",
         "id": "ulHcNwK1q_U",
         "snippet": {
           "publishedAt": "2017-04-04T01:43:35Z",
@@ -228,15 +228,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "33448958",
-          "likeCount": "331583",
+          "viewCount": "33452537",
+          "likeCount": "331606",
           "favoriteCount": "0",
-          "commentCount": "3919"
+          "commentCount": "3921"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "Xz3-RNRI4RQvDUaeT1Mmr8fb2mE",
+        "etag": "HJk-xDBXE6TLeSKmyJXL0nkkpp8",
         "id": "2nP3ElUtFDU",
         "snippet": {
           "publishedAt": "2022-05-06T13:09:27Z",
@@ -290,15 +290,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "5863268",
-          "likeCount": "107488",
+          "viewCount": "5863456",
+          "likeCount": "107491",
           "favoriteCount": "0",
           "commentCount": "1516"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "vJs_2qtzhpGV0oQMjknFCnA6WOg",
+        "etag": "2jaT3vJaiQ2bTrECrFML_Gsck_w",
         "id": "2g5xkLqIElU",
         "snippet": {
           "publishedAt": "2020-02-14T05:00:21Z",
@@ -627,15 +627,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "107995574",
-          "likeCount": "1123297",
+          "viewCount": "107998815",
+          "likeCount": "1123314",
           "favoriteCount": "0",
           "commentCount": "16865"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "NOVWXGbZyY8zHX7S66r-jXHPAts",
+        "etag": "d1DHVMNigW8YOHb6o_u3jWU_TJc",
         "id": "2SUwOgmvzK4",
         "snippet": {
           "publishedAt": "2020-08-17T20:15:00Z",
@@ -963,15 +963,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "268019944",
-          "likeCount": "2073021",
+          "viewCount": "268025571",
+          "likeCount": "2073048",
           "favoriteCount": "0",
           "commentCount": "25208"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "78DjW6HG_Gx3KCRxLz82I0J3vhs",
+        "etag": "EJwKlX0gvMSL3FKxXk2E1Hfqv6E",
         "id": "9wYNlYSqiVs",
         "snippet": {
           "publishedAt": "2022-05-10T22:04:34Z",
@@ -1028,15 +1028,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "2912170",
-          "likeCount": "66914",
+          "viewCount": "2912178",
+          "likeCount": "66916",
           "favoriteCount": "0",
           "commentCount": "1663"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "Xse5-EbPnBX1HNKPHVOD0VIH7XA",
+        "etag": "-ygFx5srCfvXoX_YeOuTxke4LHA",
         "id": "IZF-rOe9u-g",
         "snippet": {
           "publishedAt": "2022-11-21T06:15:56Z",
@@ -1120,15 +1120,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "37643328",
-          "likeCount": "224736",
+          "viewCount": "37644039",
+          "likeCount": "224737",
           "favoriteCount": "0",
           "commentCount": "1585"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "73pP7RzMcQcMxmrDz_iyQe1yQoM",
+        "etag": "bpM0n4I64HxWv9IaS5OWiaVG_d4",
         "id": "2XI-w2lkmCk",
         "snippet": {
           "publishedAt": "2025-12-28T09:30:02Z",
@@ -1177,15 +1177,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "2811976",
-          "likeCount": "15948",
+          "viewCount": "2812633",
+          "likeCount": "15950",
           "favoriteCount": "0",
           "commentCount": "297"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "_u3GP_mN6b1-w6-ryHw4_8e864E",
+        "etag": "Yva7xMVaumfSNdlrZEOhlqkksNU",
         "id": "iid7cxx0keU",
         "snippet": {
           "publishedAt": "2015-10-23T13:14:26Z",
@@ -1263,7 +1263,7 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "13990397",
+          "viewCount": "13990608",
           "likeCount": "60041",
           "favoriteCount": "0",
           "commentCount": "691"
@@ -1271,7 +1271,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "Vq1K2O8k3TqY3s7TyRgobW-8OIg",
+        "etag": "azkBHIPrYo8TSU4RcfxPaJSHFVE",
         "id": "9tYngcASnTA",
         "snippet": {
           "publishedAt": "2022-01-16T08:17:17Z",
@@ -1342,15 +1342,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "28334575",
-          "likeCount": "126001",
+          "viewCount": "28335045",
+          "likeCount": "126003",
           "favoriteCount": "0",
           "commentCount": "1434"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "_WeGIw52iJEkhC-oWeHfx780yjM",
+        "etag": "ihD27ZJaRA2jNrVzAGSZrzI6og8",
         "id": "rS4G5az-MKA",
         "snippet": {
           "publishedAt": "2019-08-01T13:10:44Z",
@@ -1433,15 +1433,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "40218208",
-          "likeCount": "343769",
+          "viewCount": "40218424",
+          "likeCount": "343771",
           "favoriteCount": "0",
           "commentCount": "8020"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "TBnt71EXF3AbDKtyhAv-D4o8jlk",
+        "etag": "7y9fZ804bv_G5S_zdF0ByikGoT8",
         "id": "suvmkKIQ8dE",
         "snippet": {
           "publishedAt": "2025-04-04T13:39:31Z",
@@ -1500,15 +1500,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "512707",
-          "likeCount": "5916",
+          "viewCount": "512724",
+          "likeCount": "5917",
           "favoriteCount": "0",
           "commentCount": "92"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "tv5QcALAgIzKu5MKo1bzfrCxzXE",
+        "etag": "Lti5hxgnrit-EO75l-26xEtk6NQ",
         "id": "IpFX2vq8HKw",
         "snippet": {
           "publishedAt": "2024-12-12T02:00:06Z",
@@ -1588,15 +1588,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "262656216",
-          "likeCount": "2783021",
+          "viewCount": "262661754",
+          "likeCount": "2783068",
           "favoriteCount": "0",
-          "commentCount": "93036"
+          "commentCount": "93035"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "EU13JqJzFjvHMQwFe1reDhTmDok",
+        "etag": "rS4CAlS0X4SRNsSATlN1se5Do_k",
         "id": "KtlgYxa6BMU",
         "snippet": {
           "publishedAt": "2015-02-09T17:52:13Z",
@@ -1670,15 +1670,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "474412794",
-          "likeCount": "4313070",
+          "viewCount": "474418388",
+          "likeCount": "4313090",
           "favoriteCount": "0",
-          "commentCount": "133641"
+          "commentCount": "133642"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "UXErT0SZikCrRH74EW2PM-ob5fM",
+        "etag": "Cm-6rhNxye7kMRGJG3TB5NjalG8",
         "id": "fOQ_-gZsnYQ",
         "snippet": {
           "publishedAt": "2024-12-27T05:00:32Z",
@@ -1754,10 +1754,10 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "95321600",
-          "likeCount": "605208",
+          "viewCount": "95328191",
+          "likeCount": "605226",
           "favoriteCount": "0",
-          "commentCount": "8665"
+          "commentCount": "8666"
         }
       },
       {
@@ -1850,7 +1850,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "XRnq7gHV6I1FBigm1IRfqRe9hTo",
+        "etag": "q_R94DhiBkuoPKsdsy8IpDiwyd8",
         "id": "6mWJ4FfNAYI",
         "snippet": {
           "publishedAt": "2026-04-04T13:58:26Z",
@@ -1912,15 +1912,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "507832",
-          "likeCount": "8658",
+          "viewCount": "509684",
+          "likeCount": "8664",
           "favoriteCount": "0",
           "commentCount": "173"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "YW5GT8dluY48ftfehTYXR9vUGRE",
+        "etag": "2hw7JSpcVwScV3ySU-mg7mdtMS8",
         "id": "Pkh8UtuejGw",
         "snippet": {
           "publishedAt": "2019-06-21T03:57:42Z",
@@ -2248,15 +2248,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "1958017009",
-          "likeCount": "21755087",
+          "viewCount": "1958035934",
+          "likeCount": "21755139",
           "favoriteCount": "0",
-          "commentCount": "660269"
+          "commentCount": "660270"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "OPbiXOVTdpwHjSvbJCdlajrh2T4",
+        "etag": "-2qmTNmNy3hVTCff57GqPh_TyOM",
         "id": "mRNcPbCJNJ8",
         "snippet": {
           "publishedAt": "2020-07-23T19:44:06Z",
@@ -2444,15 +2444,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "122922436",
-          "likeCount": "1268633",
+          "viewCount": "122926926",
+          "likeCount": "1268670",
           "favoriteCount": "0",
           "commentCount": "4069"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "dBK01erwylJbusr2A7VbSovs7XI",
+        "etag": "gpzjfJi34gJ9DIGtJTVwNTsGQgI",
         "id": "5yb2N3pnztU",
         "snippet": {
           "publishedAt": "2023-08-31T15:23:49Z",
@@ -2559,13 +2559,13 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "150546311",
+          "viewCount": "150549960",
           "favoriteCount": "0"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "W9xy-rjhcNVQJXUGmIof-DdiLWQ",
+        "etag": "bS3zqlpPz2zqv_vRoVNZrmDw6zg",
         "id": "2ODmjWh4b3U",
         "snippet": {
           "publishedAt": "2026-02-28T06:43:58Z",
@@ -2619,7 +2619,7 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "31358",
+          "viewCount": "31371",
           "likeCount": "562",
           "favoriteCount": "0",
           "commentCount": "17"
@@ -2634,13 +2634,39 @@
   },
   "subscriptions": {
     "kind": "youtube#SubscriptionListResponse",
-    "etag": "nKyM3El7zZijO8aT1WRl_erf13M",
+    "etag": "hvCfg5y4o2zRAOvPMpfys-Hsoww",
     "nextPageToken": "CBQQAA",
     "pageInfo": {
       "totalResults": 42,
       "resultsPerPage": 20
     },
     "items": [
+      {
+        "kind": "youtube#subscription",
+        "etag": "CA_r-jATCJN6wrJr5Q0qvMtvvLU",
+        "id": "pzYhrRfH0qu0xHlJYrfwe9gR_gcnhqtveqPDc4FmmHw",
+        "snippet": {
+          "publishedAt": "2024-02-05T10:59:29.829473Z",
+          "title": "GanitAnk",
+          "description": "GanitAnk is for all those willing students who are working hard to seek admission in the best engineering colleges. GanitAnk is built to prepare students for their boards as well as MHTCET exam so as to get the highest percentile and ranks. GanitAnk is a value based, high quality Learning Platform wherein very highly skilled and experienced faculties with passion for teaching contribute to develop the Best Courses with trustworthy content for OUR students.\n\nAnkush Sir, the founder of GanitAnk is a Computer Engineering Graduate from VIT - Pune. He is a passionate teacher with over 15 years of experience in teaching maths for JEE, MHT CET and related other exams including boards. He helped 150000+ students overcome their fear of Maths and counseled 50000+ students to get to their dream college. He is famous among the students for his JUGAADs - the tricks for solving problems.\n\nResults-\nMHT CET 2024:\nStudents with 99+ percentile -- 88\n\nMHT CET 2023:\nStudents with 99+ percentile -- 59",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCu4kMxnChfs0Zmf-z4CD2ew"
+          },
+          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
       {
         "kind": "youtube#subscription",
         "etag": "r7p52cSN_2Jv3d0pT8N0oPhMZA8",
@@ -2949,32 +2975,6 @@
             },
             "high": {
               "url": "https://yt3.ggpht.com/gTQE0QIzSJ49klGDyIMC5pe8gP8VfnE43QMvV5k70TaJUyy1lP0mlreilQZ_KD5s3nsJtDRUbQ=s800-c-k-c0x00ffffff-no-rj"
-            }
-          }
-        }
-      },
-      {
-        "kind": "youtube#subscription",
-        "etag": "CA_r-jATCJN6wrJr5Q0qvMtvvLU",
-        "id": "pzYhrRfH0qu0xHlJYrfwe9gR_gcnhqtveqPDc4FmmHw",
-        "snippet": {
-          "publishedAt": "2024-02-05T10:59:29.829473Z",
-          "title": "GanitAnk",
-          "description": "GanitAnk is for all those willing students who are working hard to seek admission in the best engineering colleges. GanitAnk is built to prepare students for their boards as well as MHTCET exam so as to get the highest percentile and ranks. GanitAnk is a value based, high quality Learning Platform wherein very highly skilled and experienced faculties with passion for teaching contribute to develop the Best Courses with trustworthy content for OUR students.\n\nAnkush Sir, the founder of GanitAnk is a Computer Engineering Graduate from VIT - Pune. He is a passionate teacher with over 15 years of experience in teaching maths for JEE, MHT CET and related other exams including boards. He helped 150000+ students overcome their fear of Maths and counseled 50000+ students to get to their dream college. He is famous among the students for his JUGAADs - the tricks for solving problems.\n\nResults-\nMHT CET 2024:\nStudents with 99+ percentile -- 88\n\nMHT CET 2023:\nStudents with 99+ percentile -- 59",
-          "resourceId": {
-            "kind": "youtube#channel",
-            "channelId": "UCu4kMxnChfs0Zmf-z4CD2ew"
-          },
-          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
-          "thumbnails": {
-            "default": {
-              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s88-c-k-c0x00ffffff-no-rj"
-            },
-            "medium": {
-              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s240-c-k-c0x00ffffff-no-rj"
-            },
-            "high": {
-              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s800-c-k-c0x00ffffff-no-rj"
             }
           }
         }

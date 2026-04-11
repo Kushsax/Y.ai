@@ -1,142 +1,6 @@
 {
   "recommendations": [
     {
-      "id": "rec_devops_&_cloud",
-      "title": "DevOps & Cloud",
-      "domain": "DevOps",
-      "difficulty": 0.3,
-      "score": 0.4,
-      "reason": "Based on 2 videos from 2 channels",
-      "why": [
-        "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GITOPS ? |#de",
-        "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale"
-      ],
-      "why_items": [
-        {
-          "topic": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GITOPS ? |#de",
-          "weight": 0.8
-        },
-        {
-          "topic": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale",
-          "weight": 0.8
-        }
-      ],
-      "cf": 0.0,
-      "consistency": 0.222,
-      "diversity": 1.0,
-      "skills": [
-        "python",
-        "kubernetes"
-      ],
-      "n_videos": 2,
-      "n_channels": 2,
-      "sample_videos": [
-        {
-          "title": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GITOPS ? |#devops #argocd #gitops",
-          "channel": "Abhishek.Veeramalla",
-          "thumbnail": "https://i.ytimg.com/vi/eqiqQN1CCmM/mqdefault.jpg",
-          "views": 135555
-        },
-        {
-          "title": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale #programming",
-          "channel": "bashbunni",
-          "thumbnail": "https://i.ytimg.com/vi/zMSL-kTF8LE/mqdefault.jpg",
-          "views": 27511
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "id": "rec_mathematics",
-      "title": "Mathematics",
-      "domain": "Mathematics",
-      "difficulty": 0.3,
-      "score": 0.4,
-      "reason": "Based on 2 videos from 2 channels",
-      "why": [
-        "Ramsey Theory 1: A Motivating Example",
-        "Abstract Algebra | General properties of groups."
-      ],
-      "why_items": [
-        {
-          "topic": "Ramsey Theory 1: A Motivating Example",
-          "weight": 0.8
-        },
-        {
-          "topic": "Abstract Algebra | General properties of groups.",
-          "weight": 0.8
-        }
-      ],
-      "cf": 0.0,
-      "consistency": 0.222,
-      "diversity": 1.0,
-      "skills": [
-        "math"
-      ],
-      "n_videos": 2,
-      "n_channels": 2,
-      "sample_videos": [
-        {
-          "title": "Ramsey Theory 1: A Motivating Example",
-          "channel": "E. Santiago Beck",
-          "thumbnail": "https://i.ytimg.com/vi/7p76yYMth5A/mqdefault.jpg",
-          "views": 49359
-        },
-        {
-          "title": "Abstract Algebra | General properties of groups.",
-          "channel": "Michael Penn",
-          "thumbnail": "https://i.ytimg.com/vi/NtS3gThkbw4/mqdefault.jpg",
-          "views": 8905
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "id": "rec_systems_programming",
-      "title": "Systems Programming",
-      "domain": "Systems",
-      "difficulty": 0.3,
-      "score": 0.4,
-      "reason": "Based on 2 videos from 2 channels",
-      "why": [
-        "The Core Principle in Forensic Science",
-        "Design Your Own Computer From Scratch"
-      ],
-      "why_items": [
-        {
-          "topic": "The Core Principle in Forensic Science",
-          "weight": 0.8
-        },
-        {
-          "topic": "Design Your Own Computer From Scratch",
-          "weight": 0.8
-        }
-      ],
-      "cf": 0.0,
-      "consistency": 0.222,
-      "diversity": 1.0,
-      "skills": [
-        "math"
-      ],
-      "n_videos": 2,
-      "n_channels": 2,
-      "sample_videos": [
-        {
-          "title": "Design Your Own Computer From Scratch",
-          "channel": "Ross Mcgowan",
-          "thumbnail": "https://i.ytimg.com/vi/S5anrrOXV3M/mqdefault.jpg",
-          "views": 1952
-        },
-        {
-          "title": "The Core Principle in Forensic Science",
-          "channel": "The Cyber Mentor",
-          "thumbnail": "https://i.ytimg.com/vi/nNOH-htvNTs/mqdefault.jpg",
-          "views": 1446
-        }
-      ],
-      "rank": 3
-    },
-    {
       "id": "rec_algorithms_&_data_structures",
       "title": "Algorithms & Data Structures",
       "domain": "Algorithms",
@@ -144,39 +8,73 @@
       "score": 0.35,
       "reason": "Based on 1 videos from 1 channels",
       "why": [
-        "A&DS S02E01. Segment Tree"
+        "How to Live According to Math"
       ],
       "why_items": [
         {
-          "topic": "A&DS S02E01. Segment Tree",
+          "topic": "How to Live According to Math",
           "weight": 0.8
         }
       ],
       "cf": 0.0,
-      "consistency": 0.111,
+      "consistency": 0.25,
       "diversity": 1.0,
       "skills": [
-        "algorithms",
-        "data structures",
+        "python",
+        "math",
         "tree"
       ],
       "n_videos": 1,
       "n_channels": 1,
       "sample_videos": [
         {
-          "title": "A&DS S02E01. Segment Tree",
-          "channel": "Pavel Mavrin",
-          "thumbnail": "https://i.ytimg.com/vi/s3bnguhHttM/mqdefault.jpg",
-          "views": 9709
+          "title": "How to Live According to Math",
+          "channel": "Roman Paolucci",
+          "thumbnail": "https://i.ytimg.com/vi/yuMKoXmjtNg/mqdefault.jpg",
+          "views": 4846
         }
       ],
-      "rank": 4
+      "rank": 1
+    },
+    {
+      "id": "rec_systems_programming",
+      "title": "Systems Programming",
+      "domain": "Systems",
+      "difficulty": 0.3,
+      "score": 0.35,
+      "reason": "Based on 1 videos from 1 channels",
+      "why": [
+        "Your viewing pattern"
+      ],
+      "why_items": [
+        {
+          "topic": "Your viewing pattern",
+          "weight": 0.5
+        }
+      ],
+      "cf": 0.0,
+      "consistency": 0.25,
+      "diversity": 1.0,
+      "skills": [
+        "c++"
+      ],
+      "n_videos": 1,
+      "n_channels": 1,
+      "sample_videos": [
+        {
+          "title": "C++",
+          "channel": "Aezyus",
+          "thumbnail": "https://i.ytimg.com/vi/i_Iq4_Kd7Rc/mqdefault.jpg",
+          "views": 0
+        }
+      ],
+      "rank": 2
     }
   ],
   "pipeline": "YouTube \u2192 Classify \u2192 Cluster \u2192 EASE Re-rank",
-  "generated_at": "2026-04-11T20:19:59",
-  "n_total_items": 43,
-  "n_educational": 9,
-  "n_topics": 4,
+  "generated_at": "2026-04-12T02:30:38",
+  "n_total_items": 54,
+  "n_educational": 4,
+  "n_topics": 2,
   "source": "auth/youtube_all_data.json"
 }

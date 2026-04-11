@@ -1,25 +1,82 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { usePathname } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 
-const NAV_ITEMS = [
-  { href: "/dashboard", label: "DASHBOARD" },
-  { href: "/dashboard/ml-models", label: "ML MODELS" },
-  { href: "/dashboard/adaptive-engine", label: "ADAPTIVE ENGINE" },
-  { href: "/dashboard/topic-ranking", label: "TOPIC RANKING" },
-  { href: "/dashboard/recommendations", label: "RECOMMENDATIONS" },
-  { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
-];
+const DOMAINS = {
+  "OVERVIEW": [
+    { href: "/dashboard", label: "DASHBOARD" },
+    { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
+  ],
+  "CORE AI": [
+    { href: "/dashboard/ml-models", label: "ML MODELS" },
+    { href: "/dashboard/adaptive-engine", label: "ADAPTIVE ENGINE" },
+    { href: "/dashboard/topic-ranking", label: "TOPIC RANKING" },
+    { href: "/dashboard/recommendations", label: "RECOMMENDATIONS" },
+  ],
+  "EXPLAINABILITY (YAI)": [
+    { href: "/dashboard/attention", label: "ATTENTION" },
+    { href: "/dashboard/timeline", label: "TIMELINE" },
+    { href: "/dashboard/causal", label: "CAUSAL DAG" },
+    { href: "/dashboard/whatif", label: "WHAT-IF" },
+    { href: "/dashboard/feedback", label: "FEEDBACK" },
+  ]
+};
 
-const YAI_NAV_ITEMS = [
-  { href: "/dashboard/attention", label: "ATTENTION" },
-  { href: "/dashboard/timeline", label: "TIMELINE" },
-  { href: "/dashboard/causal", label: "CAUSAL DAG" },
-  { href: "/dashboard/whatif", label: "WHAT-IF" },
-  { href: "/dashboard/feedback", label: "FEEDBACK" },
-];
+function NavDropdown({ title, items, pathname }: { title: string, items: {href: string, label: string}[], pathname: string }) {
+  return (
+    <div className="nav-dropdown" style={{ position: "relative" }}>
+      <div 
+        className="nav-dropdown-title"
+        style={{
+          fontFamily: "var(--font-sans)",
+          fontSize: "0.6875rem",
+          letterSpacing: "0.15em",
+          color: items.some(i => i.href === pathname) ? "var(--accent-gold)" : "var(--text-secondary)",
+          cursor: "pointer",
+          padding: "10px 0",
+          fontWeight: items.some(i => i.href === pathname) ? 700 : 400
+        }}
+      >
+        {title} ▾
+      </div>
+      <div className="nav-dropdown-content" style={{
+        position: "absolute",
+        top: "100%",
+        left: 0,
+        backgroundColor: "var(--bg-card)",
+        border: "1px solid var(--border-default)",
+        minWidth: "180px",
+        display: "none",
+        flexDirection: "column",
+        boxShadow: "var(--shadow-lg)",
+        padding: "8px 0"
+      }}>
+        {items.map(item => {
+          const isActive = pathname === item.href;
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              style={{
+                fontFamily: "var(--font-sans)",
+                fontSize: "0.625rem",
+                letterSpacing: "0.1em",
+                color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                textDecoration: "none",
+                padding: "10px 16px",
+                fontWeight: isActive ? 700 : 400,
+                whiteSpace: "nowrap"
+              }}
+            >
+              {item.label}
+            </Link>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -30,7 +87,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     try {
       await fetch("http://localhost:5005/auth/logout", { method: "POST" });
       router.push("/login");
-    } catch(e) {
+    } catch (e) {
       console.error(e);
       router.push("/login"); // Force anyway
     }
@@ -38,11 +95,15 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   return (
     <div style={{ minHeight: "100vh", backgroundColor: "var(--bg-primary)" }}>
+      <style dangerouslySetInnerHTML={{__html: `
+        .nav-dropdown:hover .nav-dropdown-content { display: flex !important; }
+        .nav-dropdown-content a:hover { background: var(--bg-hover); color: var(--text-primary) !important; }
+      `}} />
       {/* ─── AMS DERIVE STYLE HEADER ─── */}
-      <header className="dashboard-header" style={{ 
-        display: "flex", 
-        justifyContent: "space-between", 
-        alignItems: "center", 
+      <header className="dashboard-header" style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
         padding: "16px 48px",
         borderBottom: "1px solid var(--border-default)",
         backgroundColor: "var(--bg-card)",
@@ -61,114 +122,27 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Link>
 
         {/* NAVIGATION */}
-<<<<<<< HEAD
-        <nav className="dashboard-nav" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-          <Link 
-            href="/dashboard"
-            style={{
-              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-              color: pathname === "/dashboard" ? "var(--accent-gold)" : "var(--text-secondary)",
-              textDecoration: "none", fontWeight: pathname === "/dashboard" ? 700 : 400,
-              transition: "all 0.2s ease"
-            }}
-          >
-            DASHBOARD
-=======
         <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-          {NAV_ITEMS.map((item) => {
-            const isActive = pathname === item.href;
-            return (
-              <Link 
-                key={item.href} 
-                href={item.href}
-                style={{
-                  fontFamily: "var(--font-sans)",
-                  fontSize: "0.6875rem",
-                  letterSpacing: "0.15em",
-                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
-                  textDecoration: "none",
-                  fontWeight: isActive ? 700 : 400,
-                  transition: "all 0.2s ease"
-                }}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-
-          {/* YAI SDK Nav Separator */}
-          <span style={{ width: "1px", height: "16px", background: "var(--border-default)" }} />
-          <span style={{ fontFamily: "var(--font-sans)", fontSize: "0.5625rem", letterSpacing: "0.2em", color: "var(--accent-gold)", fontWeight: 700 }}>YAI</span>
-
-          {YAI_NAV_ITEMS.map((item) => {
-            const isActive = pathname === item.href;
-            return (
-              <Link 
-                key={item.href} 
-                href={item.href}
-                style={{
-                  fontFamily: "var(--font-sans)",
-                  fontSize: "0.6875rem",
-                  letterSpacing: "0.15em",
-                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
-                  textDecoration: "none",
-                  fontWeight: isActive ? 700 : 400,
-                  transition: "all 0.2s ease"
-                }}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-
-          <Link href="/instructor/cohort" style={{
-            fontFamily: "var(--font-sans)",
-            fontSize: "0.6875rem",
-            letterSpacing: "0.15em",
-            backgroundColor: "var(--accent-gold)",
-            color: "var(--bg-primary)",
-            padding: "8px 24px",
-            textDecoration: "none",
-            fontWeight: 700,
-            transition: "all 0.2s ease",
-            marginLeft: "16px"
-          }}>
-            INSTRUCTOR
->>>>>>> 96e0715 (feat: sdk)
-          </Link>
-
-          {/* Desktop-only items */}
+          
+          {/* Desktop Domains */}
           <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-            {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
-              const isActive = pathname === item.href;
-              return (
-                <Link 
-                  key={item.href} 
-                  href={item.href}
-                  style={{
-                    fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-                    color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
-                    textDecoration: "none", fontWeight: isActive ? 700 : 400,
-                    transition: "all 0.2s ease"
-                  }}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
+            {Object.entries(DOMAINS).map(([domain, items]) => (
+              <NavDropdown key={domain} title={domain} items={items} pathname={pathname} />
+            ))}
+            
             <Link href="/instructor/cohort" style={{
               fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
               backgroundColor: "var(--accent-gold)", color: "var(--bg-primary)",
               padding: "8px 24px", textDecoration: "none", fontWeight: 700,
-              transition: "all 0.2s ease", marginLeft: "16px"
+              transition: "all 0.2s ease", marginLeft: "16px", borderRadius: "2px"
             }}>
               INSTRUCTOR
             </Link>
           </div>
 
-          {/* Mobile dropdown */}
+          {/* Mobile Dropdown */}
           <div className="mobile-only" style={{ position: "relative" }}>
-            <button 
+            <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               style={{
                 fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
@@ -179,34 +153,45 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             >
               MENU {mobileMenuOpen ? "▲" : "▼"}
             </button>
-            
+
             {mobileMenuOpen && (
               <div style={{
                 position: "absolute", top: "calc(100% + 8px)", right: 0,
                 backgroundColor: "var(--bg-card)", border: "1px solid var(--border-default)",
-                display: "flex", flexDirection: "column", minWidth: "200px", zIndex: 100,
-                boxShadow: "var(--shadow-lg)"
+                display: "flex", flexDirection: "column", minWidth: "220px", zIndex: 100,
+                boxShadow: "var(--shadow-lg)", maxHeight: "70vh", overflowY: "auto"
               }}>
-                {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
-                  const isActive = pathname === item.href;
-                  return (
-                    <Link 
-                      key={item.href} 
-                      href={item.href}
-                      onClick={() => setMobileMenuOpen(false)}
-                      style={{
-                        fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-                        color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
-                        padding: "16px 20px", textDecoration: "none", fontWeight: isActive ? 700 : 400,
-                        borderBottom: "1px solid var(--border-subtle)"
-                      }}
-                    >
-                      {item.label}
-                    </Link>
-                  );
-                })}
-                <Link 
-                  href="/instructor/cohort" 
+                {Object.entries(DOMAINS).map(([domain, items]) => (
+                  <div key={domain} style={{ borderBottom: "1px solid var(--border-subtle)", paddingBottom: "8px" }}>
+                    <div style={{
+                      fontFamily: "var(--font-sans)", fontSize: "0.5rem", letterSpacing: "0.2em",
+                      color: "var(--text-muted)", padding: "12px 20px 4px 20px", fontWeight: 700
+                    }}>
+                      {domain}
+                    </div>
+                    {items.map(item => {
+                      const isActive = pathname === item.href;
+                      return (
+                        <Link
+                          key={item.href}
+                          href={item.href}
+                          onClick={() => setMobileMenuOpen(false)}
+                          style={{
+                            fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+                            color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                            padding: "8px 20px", textDecoration: "none", fontWeight: isActive ? 700 : 400,
+                            display: "block"
+                          }}
+                        >
+                          {item.label}
+                        </Link>
+                      );
+                    })}
+                  </div>
+                ))}
+                
+                <Link
+                  href="/instructor/cohort"
                   onClick={() => setMobileMenuOpen(false)}
                   style={{
                     fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
@@ -223,7 +208,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
             backgroundColor: "transparent", color: "var(--accent-gold)", border: "1px solid var(--accent-gold)",
             padding: "8px 20px", textDecoration: "none", fontWeight: 600, cursor: "pointer",
-            transition: "all 0.2s ease",
+            transition: "all 0.2s ease", borderRadius: "2px"
           }}>
             LOGOUT
           </button>
