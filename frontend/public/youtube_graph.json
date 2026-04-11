@@ -1171,6 +1171,26 @@
       "source": "v_sys_11",
       "target": "v_sys_12",
       "weight": 0.7
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "topic_mathematics",
+      "weight": 0.5
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "topic_systems_programming",
+      "weight": 0.5
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "topic_systems_programming",
+      "weight": 0.5
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "topic_devops_&_cloud",
+      "weight": 0.5
     }
   ]
 }

@@ -204,6 +204,16 @@ export default function KnowledgeBrainPage() {
        return nodeMap.has(sid) && nodeMap.has(tid);
     });
 
+    const domainCenters = new Map();
+    availableDomains.forEach((d, i) => {
+      const angle = (i / availableDomains.length) * Math.PI * 2;
+      const radius = 250;
+      domainCenters.set(d, {
+        x: canvas.width / 2 + Math.cos(angle) * radius,
+        y: canvas.height / 2 + Math.sin(angle) * radius
+      });
+    });
+
     // Simple force simulation
     function tick() {
       for (let i = 0; i < nodes.length; i++) {
@@ -211,7 +221,12 @@ export default function KnowledgeBrainPage() {
           const dx = nodes[j].x! - nodes[i].x!;
           const dy = nodes[j].y! - nodes[i].y!;
           const dist = Math.sqrt(dx * dx + dy * dy) || 0.1;
-          const force = 3500 / (dist * dist);
+          
+          const domainI = nodes[i].domain || nodes[i].group || "General";
+          const domainJ = nodes[j].domain || nodes[j].group || "General";
+          
+          // Same domains repel less, different domains repel more
+          const force = (domainI === domainJ ? 2000 : 8000) / (dist * dist);
           
           if (nodes[i] !== isDraggingNode) {
              nodes[i].vx! -= (dx / dist) * force;
@@ -220,6 +235,13 @@ export default function KnowledgeBrainPage() {
           if (nodes[j] !== isDraggingNode) {
              nodes[j].vx! += (dx / dist) * force;
              nodes[j].vy! += (dy / dist) * force;
+          }
+          
+          // Extra push for different clusters
+          if (domainI !== domainJ && dist < 120) {
+             const extra = (120 - dist) * 0.05;
+             if (nodes[i] !== isDraggingNode) { nodes[i].vx! -= (dx / dist) * extra; nodes[i].vy! -= (dy / dist) * extra; }
+             if (nodes[j] !== isDraggingNode) { nodes[j].vx! += (dx / dist) * extra; nodes[j].vy! += (dy / dist) * extra; }
           }
         }
       }
@@ -231,7 +253,7 @@ export default function KnowledgeBrainPage() {
         const dx = t.x! - s.x!;
         const dy = t.y! - s.y!;
         const dist = Math.sqrt(dx * dx + dy * dy) || 1;
-        const force = (dist - 70) * 0.015; 
+        const force = (dist - 40) * 0.02; 
         
         if (s !== isDraggingNode) {
            s.vx! += (dx / dist) * force;
@@ -248,10 +270,20 @@ export default function KnowledgeBrainPage() {
            n.vx = 0; n.vy = 0;
            continue; 
         }
-        n.vx! += (canvas.width / 2 - n.x!) * 0.0005;
-        n.vy! += (canvas.height / 2 - n.y!) * 0.0005;
-        n.vx! *= 0.85;
-        n.vy! *= 0.85;
+        
+        // Pull towards domain center
+        const domain = n.domain || n.group || "General";
+        const center = domainCenters.get(domain);
+        if (center) {
+           n.vx! += (center.x - n.x!) * 0.003;
+           n.vy! += (center.y - n.y!) * 0.003;
+        } else {
+           n.vx! += (canvas.width / 2 - n.x!) * 0.0005;
+           n.vy! += (canvas.height / 2 - n.y!) * 0.0005;
+        }
+        
+        n.vx! *= 0.82;
+        n.vy! *= 0.82;
         n.x! += n.vx!;
         n.y! += n.vy!;
       }
@@ -264,13 +296,43 @@ export default function KnowledgeBrainPage() {
       c.translate(transform.x, transform.y);
       c.scale(transform.k, transform.k);
 
+      // Find hovered node first
+      let hoveredNode = null;
+      for (let i = nodes.length - 1; i >= 0; i--) {
+        const n = nodes[i];
+        const isHovered = Math.sqrt((cursorX - n.x!) ** 2 + (cursorY - n.y!) ** 2) < (4 + (n.mastery || 0.5) * 4) + 5 / transform.k;
+        if (isHovered) {
+          hoveredNode = n;
+          break;
+        }
+      }
+
+      // Pre-calculate active neighborhood
+      const activeNeighborIds = new Set();
+      const focusNode = selectedNode || hoveredNode;
+      if (focusNode) {
+         activeNeighborIds.add(focusNode.id);
+         for (const link of activeLinks) {
+            const sid = typeof link.source === "string" ? link.source : (link.source as any).id;
+            const tid = typeof link.target === "string" ? link.target : (link.target as any).id;
+            if (sid === focusNode.id) activeNeighborIds.add(tid);
+            if (tid === focusNode.id) activeNeighborIds.add(sid);
+         }
+      }
+
       // Links
-      c.strokeStyle = "rgba(100, 100, 100, 0.4)";
-      c.lineWidth = 1 / transform.k; 
       for (const link of activeLinks) {
         const s = nodeMap.get(typeof link.source === "string" ? link.source : (link.source as any).id);
         const t = nodeMap.get(typeof link.target === "string" ? link.target : (link.target as any).id);
         if (!s || !t) continue;
+        
+        // If focusNode exists, highlight links connected directly to focusNode, dim others
+        const isFocusLink = focusNode && (s.id === focusNode.id || t.id === focusNode.id);
+        const isDimmedLink = focusNode && !isFocusLink;
+
+        c.strokeStyle = isFocusLink ? "rgba(255, 255, 255, 0.8)" : (isDimmedLink ? "rgba(100, 100, 100, 0.1)" : "rgba(100, 100, 100, 0.4)");
+        c.lineWidth = (isFocusLink ? 2 : 1) / transform.k; 
+        
         c.beginPath();
         c.moveTo(s.x!, s.y!);
         c.lineTo(t.x!, t.y!);
@@ -279,12 +341,16 @@ export default function KnowledgeBrainPage() {
 
       // Nodes
       for (const n of nodes) {
-        const isHovered = Math.sqrt((cursorX - n.x!) ** 2 + (cursorY - n.y!) ** 2) < (4 + (n.mastery || 0.5) * 4) + 5 / transform.k;
+        const isHovered = n === hoveredNode;
         const isActive = n === selectedNode || isHovered;
+        const isNeighbor = focusNode && activeNeighborIds.has(n.id);
+        const isFaded = focusNode && !isNeighbor;
 
-        const radius = isActive ? 7 : (4 + (n.mastery || 0.5) * 4); 
+        const radius = isActive ? 8 : (4 + (n.mastery || 0.5) * 5); 
         const domain = n.domain || n.group || "General";
         let color = isActive ? "#ffffff" : (DOMAIN_COLORS[domain] || "#525252");
+        
+        c.globalAlpha = isFaded ? 0.2 : 1.0;
         
         c.beginPath();
         c.arc(n.x!, n.y!, radius, 0, Math.PI * 2);
@@ -295,9 +361,9 @@ export default function KnowledgeBrainPage() {
         c.lineWidth = isActive ? 2 / transform.k : 1 / transform.k;
         c.stroke();
 
-        if (isActive || transform.k > 1.5) {
-          c.fillStyle = isActive ? "rgba(255, 255, 255, 1)" : "rgba(160, 160, 160, 0.7)";
-          let scaledFont = Math.max(8, 11 / transform.k);
+        if (isActive || isNeighbor || (!focusNode && transform.k > 1.2)) {
+          c.fillStyle = isActive ? "rgba(255, 255, 255, 1)" : "rgba(180, 180, 180, 0.8)";
+          let scaledFont = Math.max(9, 12 / transform.k);
           c.font = (isActive ? "bold " : "") + scaledFont + "px Inter, sans-serif";
           
           c.textAlign = "center";
@@ -305,8 +371,10 @@ export default function KnowledgeBrainPage() {
           if (contentStr.length > 25 && !isActive) {
             contentStr = contentStr.substring(0, 22) + "...";
           }
-          c.fillText(contentStr, n.x!, n.y! + radius + (12 / transform.k));
+          c.fillText(contentStr, n.x!, n.y! + radius + (14 / transform.k));
         }
+        
+        c.globalAlpha = 1.0; // Reset
       }
       
       c.restore();
