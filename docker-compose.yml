@@ -24,6 +24,21 @@ services:
       - NEXTAUTH_SECRET=${NEXTAUTH_SECRET:-dummysecret}
     restart: unless-stopped
 
+  # ─── Auth Microservice ──────────────────────────────────
+  auth:
+    build:
+      context: ./backend/auth
+      dockerfile: Dockerfile
+    ports:
+      - "5005:5005"
+    environment:
+      - NODE_ENV=production
+    # The .env file in the root will automatically be picked up by docker-compose
+    # so we don't strictly need env_file here, but it's good practice:
+    env_file:
+      - .env
+    restart: unless-stopped
+
   # ─── API (2 replicas) ───────────────────────────────────
   api:
     build:
