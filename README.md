@@ -220,9 +220,3 @@ These files show both implemented and pending work items. The repository contain
 - Do not commit real credentials.
 - Review data handling against YouTube API Terms and your local privacy requirements before production use.
 
----
-
-If you want, next I can also generate:
-- a dedicated `ARCHITECTURE.md` with sequence diagrams,
-- a `RUNBOOK.md` for production ops,
-- and per-service READMEs (`auth/README.md`, `backend/README.md`, `frontend/README.md`) aligned to this root document.
