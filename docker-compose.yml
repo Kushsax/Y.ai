@@ -129,7 +129,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password}
     volumes:
       - postgres_data:/var/lib/postgresql/data
-      # - ./backend/db/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - ./backend/db/init.sql:/docker-entrypoint-initdb.d/init.sql
     ports:
       - "5434:5432"
     restart: unless-stopped
@@ -147,7 +147,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password}
     volumes:
       - timescale_data:/var/lib/postgresql/data
-      # - ./backend/db/timescale_init.sql:/docker-entrypoint-initdb.d/init.sql
+      - ./backend/db/timescale_init.sql:/docker-entrypoint-initdb.d/init.sql
     ports:
       - "5433:5432"
     restart: unless-stopped

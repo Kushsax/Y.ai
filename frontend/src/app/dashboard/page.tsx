@@ -1,129 +1,182 @@
 "use client";
+import { useState, useEffect } from "react";
 
-import { Brain, Activity, Zap, TrendingUp, Clock, Target, ArrowUpRight } from "lucide-react";
+const DEMO_FEATURES = {
+  avg_session_duration_min: 45.2, sessions_last_7_days: 4,
+  quiz_completion_rate: 0.72, avg_quiz_score: 68.5,
+  streak_days: 7, topics_mastered: 23,
+  help_requests_per_session: 2.1, video_rewatch_rate: 0.35,
+  note_taking_frequency: 0.6, peer_interaction_score: 0.4,
+  concept_graph_density: 0.31, knowledge_gap_count: 14,
+  youtube_watch_completion_rate: 0.78, content_diversity_score: 0.55,
+};
 
-export default function DashboardOverview() {
-  const stats = [
-    { label: "Neural Nodes", value: "100", change: "+12%", icon: Brain, color: "text-blue-500" },
-    { label: "Sync Velocity", value: "89%", change: "+5%", icon: Zap, color: "text-yellow-500" },
-    { label: "Reflow Latency", value: "0.02ms", change: "-0.01ms", icon: Activity, color: "text-emerald-500" },
-    { label: "Active Session", value: "12m", change: "Steady", icon: Clock, color: "text-purple-500" },
-  ];
+const SHAP_MOCK: Record<string, number> = {
+  knowledge_gap_count: 0.31, sessions_last_7_days: -0.28,
+  avg_quiz_score: -0.19, quiz_completion_rate: -0.18,
+  streak_days: -0.15, concept_graph_density: -0.14,
+  help_requests_per_session: 0.12, peer_interaction_score: -0.09,
+  video_rewatch_rate: 0.08, note_taking_frequency: -0.07,
+  youtube_watch_completion_rate: -0.06, content_diversity_score: -0.05,
+  avg_session_duration_min: -0.04,
+};
+
+const CONCEPTS: Record<string, number> = {
+  "Study Consistency": -0.43, "Knowledge Gaps": 0.38,
+  "Knowledge Depth": -0.22, "Learning Engagement": -0.11, "Social Learning": 0.09,
+};
+
+function RiskBadge({ risk }: { risk: number }) {
+  const level = risk > 0.7 ? "high" : risk > 0.4 ? "medium" : "low";
+  const labels = { high: "High Risk", medium: "Medium", low: "Low Risk" };
+  return <span className={`badge badge-risk-${level}`}>{labels[level]}</span>;
+}
+
+function SHAPBar({ feature, value, maxAbs }: { feature: string; value: number; maxAbs: number }) {
+  const width = Math.abs(value) / maxAbs * 100;
+  const isPositive = value > 0;
+  return (
+    <div className="shap-bar-row animate-slide" style={{ animationDelay: `${Math.random() * 0.3}s` }}>
+      <span className="text-feature-name">{feature.replace(/_/g, " ")}</span>
+      <div style={{ display: "flex", justifyContent: isPositive ? "flex-start" : "flex-end" }}>
+        <div className={`shap-bar ${isPositive ? "positive" : "negative"}`} style={{ width: `${width}%`, minWidth: "4px" }} />
+      </div>
+      <span className="text-mono" style={{ color: isPositive ? "var(--shap-positive)" : "var(--shap-negative)", fontWeight: 600 }}>
+        {value > 0 ? "+" : ""}{value.toFixed(3)}
+      </span>
+    </div>
+  );
+}
+
+export default function DashboardPage() {
+  const [audience, setAudience] = useState<"learner" | "instructor">("learner");
+  const risk = 0.83;
+  const sorted = Object.entries(SHAP_MOCK).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
+  const maxAbs = Math.max(...Object.values(SHAP_MOCK).map(Math.abs));
+
+  const narration = audience === "learner"
+    ? "Your learning journey shows some areas for growth 💪 The biggest factor is your knowledge gaps — closing even a few would make a meaningful difference. Your study sessions this week have been lower than usual, but your quiz scores show real potential!"
+    : `Model: gbt_v1.0 | Confidence: 66% | Stability: 0.82\nDominant concept: Study Consistency (SHAP: -0.43)\nTop features: knowledge_gap_count (+0.310), sessions_last_7_days (-0.280), avg_quiz_score (-0.190)\nTrust Score: 0.78 (High)`;
 
   return (
-    <div className="space-y-10 animate-in fade-in duration-700">
-      
-      {/* ── Page Header ── */}
-      <div className="flex items-center justify-between">
-        <div className="space-y-1">
-          <h1 className="text-2xl font-semibold tracking-tight text-white">System Overview</h1>
-          <p className="text-sm text-gray-400">Monitoring real-time cognitive synthesis across your neural nodes.</p>
+    <div className="animate-in">
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "24px" }}>
+        <div>
+          <h1>Dashboard</h1>
+          <p style={{ fontSize: "0.875rem" }}>Learner prediction with explainable AI insights</p>
         </div>
-        <div className="flex gap-3">
-          <button className="px-4 py-2 rounded-md bg-[#111] border border-[#222] text-[13px] font-medium text-white hover:bg-[#1a1a1a] transition-colors">
-            Download Report
-          </button>
-          <button className="px-4 py-2 rounded-md bg-white text-black text-[13px] font-semibold hover:bg-gray-200 transition-colors">
-            Trigger Full Sync
-          </button>
+        <div className="audience-toggle">
+          <button className={audience === "learner" ? "active" : ""} onClick={() => setAudience("learner")}>👤 Learner</button>
+          <button className={audience === "instructor" ? "active" : ""} onClick={() => setAudience("instructor")}>🎓 Instructor</button>
         </div>
       </div>
 
-      {/* ── Stats Grid (Typical SaaS Cards) ── */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        {stats.map((stat, i) => (
-          <div key={i} className="p-5 rounded-xl bg-black border border-[#222] hover:border-[#333] transition-colors space-y-3 group">
-            <div className="flex items-center justify-between">
-              <div className={`p-2 rounded-md bg-[#111] ${stat.color} border border-[#222]`}>
-                <stat.icon size={18} />
-              </div>
-              <span className={`text-[11px] font-medium px-2 py-0.5 rounded-full ${stat.change.includes('+') ? 'bg-emerald-500/10 text-emerald-500' : 'bg-gray-500/10 text-gray-500'}`}>
-                {stat.change}
-              </span>
-            </div>
-            <div>
-              <p className="text-[12px] text-gray-500 font-medium uppercase tracking-wider">{stat.label}</p>
-              <h3 className="text-2xl font-bold text-white tracking-tighter mt-1">{stat.value}</h3>
-            </div>
+      {/* Stats Row */}
+      <div className="card-grid" style={{ marginBottom: "20px" }}>
+        {[
+          { value: `${(risk * 100).toFixed(0)}%`, label: "Dropout Risk", color: "var(--risk-high)" },
+          { value: "0.78", label: "Trust Score", color: "var(--trust-high)" },
+          { value: "0.82", label: "Stability", color: "var(--text-primary)" },
+          { value: "23", label: "Topics Mastered", color: "var(--accent-learner)" },
+        ].map((s) => (
+          <div key={s.label} className="card stat-card">
+            <div className="stat-value" style={{ color: s.color }}>{s.value}</div>
+            <div className="stat-label">{s.label}</div>
           </div>
         ))}
       </div>
 
-      {/* ── Main Data Section ── */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
-        {/* Knowledge Integrity Chart */}
-        <div className="lg:col-span-2 p-6 rounded-xl bg-black border border-[#222] flex flex-col">
-          <div className="flex items-center justify-between mb-8">
-            <div className="space-y-1">
-              <h3 className="text-sm font-semibold text-white">Neural Integrity Development</h3>
-              <p className="text-[12px] text-gray-500">Connectivity strength across major clusters.</p>
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
+        {/* XAI Card */}
+        <div className="card">
+          <div className="card-header">
+            <div>
+              <div className="card-title">Prediction & Explanation</div>
+              <div className="card-subtitle">Feature-level SHAP analysis</div>
             </div>
-            <button className="p-1.5 rounded-md hover:bg-[#111] text-gray-500 transition-colors">
-              <ArrowUpRight size={16} />
-            </button>
+            <RiskBadge risk={risk} />
           </div>
-          
-          <div className="flex-1 flex items-end gap-2 h-[240px] px-2">
-            {[40, 75, 45, 95, 65, 85, 50, 90, 100, 60, 80, 100, 70, 90, 55, 80, 45, 70, 95, 60].map((h, i) => (
-              <div key={i} className="flex-1 bg-[#1a1a1a] rounded-t-sm hover:bg-white/20 transition-all cursor-help relative group" style={{ height: `${h}%` }}>
-                 <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black border border-[#222] rounded text-[10px] text-white opacity-0 group-hover:opacity-100 transition-opacity z-10">
-                   Cluster Stability: {h}%
-                 </div>
+
+          {/* Narration */}
+          <div style={{ background: "var(--bg-secondary)", borderRadius: "var(--radius-md)", padding: "16px", marginBottom: "20px", borderLeft: `3px solid ${audience === "learner" ? "var(--accent-learner)" : "var(--accent-instructor)"}` }}>
+            <p style={{ fontSize: "0.875rem", lineHeight: 1.7, whiteSpace: "pre-line", color: "var(--text-secondary)" }}>{narration}</p>
+          </div>
+
+          {/* SHAP Waterfall */}
+          <div className="shap-bar-container">
+            {sorted.slice(0, 8).map(([feat, val]) => (
+              <SHAPBar key={feat} feature={feat} value={val} maxAbs={maxAbs} />
+            ))}
+          </div>
+        </div>
+
+        {/* Concept Level */}
+        <div className="card">
+          <div className="card-header">
+            <div>
+              <div className="card-title">Concept-Level Explanation</div>
+              <div className="card-subtitle">Aggregated feature → concept mapping</div>
+            </div>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            {Object.entries(CONCEPTS).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).map(([concept, score]) => (
+              <div key={concept} style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+                <span style={{ width: "160px", fontWeight: 600, fontSize: "0.875rem" }}>{concept}</span>
+                <div style={{ flex: 1, height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
+                  <div style={{
+                    width: `${Math.abs(score) * 100}%`,
+                    height: "100%",
+                    background: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)",
+                    borderRadius: "4px",
+                    transition: "width 0.6s ease",
+                  }} />
+                </div>
+                <span className="text-mono" style={{ width: "60px", textAlign: "right", color: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)" }}>
+                  {score > 0 ? "+" : ""}{score.toFixed(3)}
+                </span>
               </div>
             ))}
           </div>
 
-          <div className="flex justify-between mt-6 pt-4 border-t border-[#111] text-[11px] text-gray-600 font-mono">
-             <span>MAR 01</span>
-             <span>MAR 15</span>
-             <span>MAR 30</span>
+          {/* Trust Score */}
+          <div style={{ marginTop: "32px", padding: "20px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
+            <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>Trust Score Breakdown</div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
+              {[
+                { label: "Fidelity", value: 0.91 },
+                { label: "Stability", value: 0.82 },
+                { label: "Completeness", value: 0.76 },
+              ].map((t) => (
+                <div key={t.label} style={{ textAlign: "center" }}>
+                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: t.value > 0.7 ? "var(--trust-high)" : "var(--trust-medium)" }}>{t.value.toFixed(2)}</div>
+                  <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", textTransform: "uppercase", letterSpacing: "0.05em" }}>{t.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Counterfactual Cards */}
+          <div style={{ marginTop: "24px" }}>
+            <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>Counterfactual Actions</div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+              {[
+                { action: "Increase sessions to 6/week", impact: "−12% risk", priority: 1 },
+                { action: "Close 5 knowledge gaps", impact: "−8% risk", priority: 2 },
+                { action: "Improve quiz score to 75+", impact: "−6% risk", priority: 3 },
+              ].map((cf) => (
+                <div key={cf.priority} style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px", background: "var(--bg-hover)", borderRadius: "var(--radius-md)", border: "1px solid var(--border-subtle)" }}>
+                  <span style={{ width: "24px", height: "24px", borderRadius: "var(--radius-full)", background: "var(--text-primary)", color: "var(--text-inverse)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.75rem", fontWeight: 700 }}>
+                    {cf.priority}
+                  </span>
+                  <span style={{ flex: 1, fontSize: "0.875rem" }}>{cf.action}</span>
+                  <span className="badge badge-risk-low">{cf.impact}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
-
-        {/* Status / Feed Card */}
-        <div className="p-6 rounded-xl bg-black border border-[#222] flex flex-col space-y-6">
-          <div className="space-y-1">
-            <h3 className="text-sm font-semibold text-white">Recent Neural Activity</h3>
-            <p className="text-[12px] text-gray-500">Latest node updates and sync events.</p>
-          </div>
-
-          <div className="space-y-4 flex-1">
-             {[
-               { t: "Node Revised", d: "Recursive GNN Logic", s: "2m ago", c: "bg-blue-500" },
-               { t: "YouTube Sync", d: "12 liked videos indexed", s: "14m ago", c: "bg-emerald-500" },
-               { t: "Integrity Check", d: "98% Graph Stability", s: "1h ago", c: "bg-orange-500" },
-               { t: "New Cluster", d: "Formed 'XAI Research'", s: "3h ago", c: "bg-purple-500" }
-             ].map((item, i) => (
-               <div key={i} className="flex items-start gap-3">
-                  <div className={`w-1.5 h-1.5 rounded-full mt-1.5 ${item.c}`} />
-                  <div className="space-y-0.5">
-                    <p className="text-[12px] font-medium text-white">{item.t} <span className="text-gray-500">· {item.d}</span></p>
-                    <p className="text-[11px] text-gray-600">{item.s}</p>
-                  </div>
-               </div>
-             ))}
-          </div>
-
-          <button className="w-full py-2.5 rounded-lg bg-[#111] border border-[#222] text-[12px] font-medium text-white hover:bg-[#1a1a1a] transition-colors">
-            View All Events
-          </button>
-        </div>
-
       </div>
-
-      {/* Settings / Footer Area */}
-      <div className="p-8 rounded-xl bg-gradient-to-r from-[#111] to-black border border-[#222] flex items-center justify-between">
-         <div className="space-y-1">
-            <h4 className="text-sm font-semibold text-white italic">Neural Network Ready</h4>
-            <p className="text-[12px] text-gray-500">You are currently running the experimental v4.6 cluster.</p>
-         </div>
-         <div className="flex gap-2">
-            <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[11px] font-medium text-emerald-500 uppercase tracking-widest">Connected</span>
-         </div>
-      </div>
-
     </div>
   );
 }

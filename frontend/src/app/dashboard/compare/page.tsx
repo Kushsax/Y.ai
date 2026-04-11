@@ -1,31 +1,124 @@
 "use client";
 
-import { Columns, GitCompare, Cpu } from "lucide-react";
+const GBT = {
+  name: "Gradient Boosted Trees", version: "v1.0",
+  risk: 0.83, confidence: 0.79,
+  top3: [
+    { feature: "knowledge_gap_count", shap: 0.31 },
+    { feature: "sessions_last_7_days", shap: -0.28 },
+    { feature: "avg_quiz_score", shap: -0.19 },
+  ],
+};
 
-export default function CompareModelsPage() {
+const LR = {
+  name: "Logistic Regression", version: "v1.0",
+  risk: 0.76, confidence: 0.72,
+  top3: [
+    { feature: "sessions_last_7_days", shap: -0.34 },
+    { feature: "knowledge_gap_count", shap: 0.27 },
+    { feature: "streak_days", shap: -0.21 },
+  ],
+};
+
+const DIVERGENCES = [
+  { feature: "sessions_last_7_days", rankA: 2, rankB: 1, delta: 1 },
+  { feature: "knowledge_gap_count", rankA: 1, rankB: 2, delta: 1 },
+  { feature: "streak_days", rankA: 4, rankB: 3, delta: 1 },
+  { feature: "avg_quiz_score", rankA: 3, rankB: 5, delta: 2 },
+];
+
+function ModelCard({ model }: { model: typeof GBT }) {
   return (
-    <div className="flex flex-col items-center justify-center h-full p-8 text-center animate-fade-in">
-      <div className="p-6 rounded-3xl bg-purple-500/10 border border-purple-500/20 mb-8">
-        <GitCompare size={48} className="text-purple-500" />
-      </div>
-      <h1 className="text-4xl font-black italic mb-4">Model Benchmarking</h1>
-      <p className="text-gray-400 max-w-lg mb-10">Compare your Zettelkasten's reasoning capabilities against industry standard LLMs and GNN architectures.</p>
-      
-      <div className="flex gap-4 w-full max-w-2xl px-4 py-3 rounded-2xl bg-white/[0.03] border border-white/[0.05] mb-8">
-         <div className="flex-1 p-4 rounded-xl bg-purple-500/5 border border-purple-500/20 text-left">
-            <Cpu size={14} className="text-purple-400 mb-2" />
-            <p className="text-xs font-bold text-white uppercase">Y.AI Neural v4.6</p>
-         </div>
-         <div className="flex items-center justify-center px-4 font-black italic text-gray-700">VS</div>
-         <div className="flex-1 p-4 rounded-xl bg-white/5 border border-white/10 text-left">
-            <Cpu size={14} className="text-gray-500 mb-2" />
-            <p className="text-xs font-bold text-gray-500 uppercase">External LLM-4</p>
-         </div>
+    <div className="card">
+      <div className="card-header">
+        <div>
+          <div className="card-title">{model.name}</div>
+          <div className="card-subtitle">{model.version}</div>
+        </div>
+        <span className={`badge badge-risk-${model.risk > 0.7 ? "high" : model.risk > 0.4 ? "medium" : "low"}`}>
+          {(model.risk * 100).toFixed(0)}% Risk
+        </span>
       </div>
 
-      <button className="px-8 py-3 rounded-xl bg-purple-600 text-white font-bold text-xs uppercase tracking-widest shadow-[0_0_20px_rgba(168,85,247,0.3)] transition hover:bg-purple-500">
-        Run Benchmark Sync
-      </button>
+      <div style={{ marginBottom: "16px" }}>
+        <div style={{ fontSize: "0.75rem", color: "var(--text-tertiary)", marginBottom: "4px" }}>Confidence</div>
+        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+          <div style={{ flex: 1, height: "6px", background: "var(--bg-tertiary)", borderRadius: "3px" }}>
+            <div style={{ width: `${model.confidence * 100}%`, height: "100%", background: "var(--text-primary)", borderRadius: "3px" }} />
+          </div>
+          <span className="text-mono" style={{ fontSize: "0.8125rem" }}>{(model.confidence * 100).toFixed(0)}%</span>
+        </div>
+      </div>
+
+      <div style={{ fontWeight: 600, fontSize: "0.8125rem", marginBottom: "8px" }}>Top Features</div>
+      {model.top3.map((f, i) => (
+        <div key={f.feature} style={{ display: "flex", alignItems: "center", gap: "8px", padding: "8px 0", borderBottom: "1px solid var(--border-subtle)" }}>
+          <span style={{ width: "20px", height: "20px", borderRadius: "var(--radius-full)", background: "var(--bg-tertiary)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.6875rem", fontWeight: 700 }}>
+            {i + 1}
+          </span>
+          <span style={{ flex: 1, fontSize: "0.8125rem" }}>{f.feature.replace(/_/g, " ")}</span>
+          <span className="text-mono" style={{ color: f.shap > 0 ? "var(--shap-positive)" : "var(--shap-negative)", fontWeight: 600 }}>
+            {f.shap > 0 ? "+" : ""}{f.shap.toFixed(3)}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default function ComparePage() {
+  const predDelta = Math.abs(GBT.risk - LR.risk);
+
+  return (
+    <div className="animate-in">
+      <h1>Model Comparison</h1>
+      <p style={{ fontSize: "0.875rem", marginBottom: "24px" }}>Side-by-side comparison of GBT vs Logistic Regression predictions and explanations</p>
+
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px", marginBottom: "20px" }}>
+        <ModelCard model={GBT} />
+        <ModelCard model={LR} />
+      </div>
+
+      {/* Disagreement Panel */}
+      <div className="card">
+        <div className="card-header">
+          <div className="card-title">Disagreement Analysis</div>
+          <span className="badge badge-trust" style={{ background: predDelta > 0.1 ? "#fee2e2" : "#dcfce7", color: predDelta > 0.1 ? "#dc2626" : "#15803d" }}>
+            {(predDelta * 100).toFixed(1)}% prediction divergence
+          </span>
+        </div>
+
+        <table className="data-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>GBT Rank</th>
+              <th>LR Rank</th>
+              <th>Rank Shift</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            {DIVERGENCES.map((d) => (
+              <tr key={d.feature}>
+                <td style={{ fontWeight: 500 }}>{d.feature.replace(/_/g, " ")}</td>
+                <td className="text-mono">#{d.rankA}</td>
+                <td className="text-mono">#{d.rankB}</td>
+                <td className="text-mono" style={{ color: d.delta >= 2 ? "var(--risk-high)" : "var(--text-secondary)" }}>
+                  ±{d.delta}
+                </td>
+                <td>
+                  {d.delta >= 2 ? (
+                    <span className="badge badge-risk-medium">Divergent</span>
+                  ) : (
+                    <span className="badge badge-risk-low">Aligned</span>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
