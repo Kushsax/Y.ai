@@ -30,7 +30,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     try {
       await fetch("http://localhost:5005/auth/logout", { method: "POST" });
       router.push("/login");
-    } catch(e) {
+    } catch (e) {
       console.error(e);
       router.push("/login"); // Force anyway
     }
@@ -39,10 +39,10 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   return (
     <div style={{ minHeight: "100vh", backgroundColor: "var(--bg-primary)" }}>
       {/* ─── AMS DERIVE STYLE HEADER ─── */}
-      <header className="dashboard-header" style={{ 
-        display: "flex", 
-        justifyContent: "space-between", 
-        alignItems: "center", 
+      <header className="dashboard-header" style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
         padding: "16px 48px",
         borderBottom: "1px solid var(--border-default)",
         backgroundColor: "var(--bg-card)",
@@ -61,25 +61,12 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Link>
 
         {/* NAVIGATION */}
-<<<<<<< HEAD
-        <nav className="dashboard-nav" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-          <Link 
-            href="/dashboard"
-            style={{
-              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-              color: pathname === "/dashboard" ? "var(--accent-gold)" : "var(--text-secondary)",
-              textDecoration: "none", fontWeight: pathname === "/dashboard" ? 700 : 400,
-              transition: "all 0.2s ease"
-            }}
-          >
-            DASHBOARD
-=======
         <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
           {NAV_ITEMS.map((item) => {
             const isActive = pathname === item.href;
             return (
-              <Link 
-                key={item.href} 
+              <Link
+                key={item.href}
                 href={item.href}
                 style={{
                   fontFamily: "var(--font-sans)",
@@ -103,8 +90,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           {YAI_NAV_ITEMS.map((item) => {
             const isActive = pathname === item.href;
             return (
-              <Link 
-                key={item.href} 
+              <Link
+                key={item.href}
                 href={item.href}
                 style={{
                   fontFamily: "var(--font-sans)",
@@ -134,7 +121,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             marginLeft: "16px"
           }}>
             INSTRUCTOR
->>>>>>> 96e0715 (feat: sdk)
           </Link>
 
           {/* Desktop-only items */}
@@ -142,8 +128,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
               const isActive = pathname === item.href;
               return (
-                <Link 
-                  key={item.href} 
+                <Link
+                  key={item.href}
                   href={item.href}
                   style={{
                     fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
@@ -168,7 +154,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
           {/* Mobile dropdown */}
           <div className="mobile-only" style={{ position: "relative" }}>
-            <button 
+            <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               style={{
                 fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
@@ -179,7 +165,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             >
               MENU {mobileMenuOpen ? "▲" : "▼"}
             </button>
-            
+
             {mobileMenuOpen && (
               <div style={{
                 position: "absolute", top: "calc(100% + 8px)", right: 0,
@@ -190,8 +176,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
                   const isActive = pathname === item.href;
                   return (
-                    <Link 
-                      key={item.href} 
+                    <Link
+                      key={item.href}
                       href={item.href}
                       onClick={() => setMobileMenuOpen(false)}
                       style={{
@@ -205,8 +191,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                     </Link>
                   );
                 })}
-                <Link 
-                  href="/instructor/cohort" 
+                <Link
+                  href="/instructor/cohort"
                   onClick={() => setMobileMenuOpen(false)}
                   style={{
                     fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
