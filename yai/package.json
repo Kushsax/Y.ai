@@ -4,13 +4,14 @@
   "private": true,
   "description": "YAI (Why AI) — Explainable AI SDK + Platform",
   "scripts": {
-    "dev": "concurrently \"pnpm dev:python\" \"pnpm dev:api\" \"pnpm dev:web\"",
+    "dev": "concurrently -n \"sidecar,api\" -c \"blue,green\" \"cd python-engines && uv run server.py\" \"turbo run dev --filter=@yai/api\"",
     "dev:api": "turbo run dev --filter=@yai/api",
     "dev:web": "turbo run dev --filter=@yai/web",
     "dev:docs": "turbo run dev --filter=@yai/docs",
     "dev:python": "cd python-engines && python server.py",
     "build": "turbo run build",
     "lint": "turbo run lint",
+    "install:all": "pnpm install",
     "clean": "turbo run clean"
   },
   "devDependencies": {

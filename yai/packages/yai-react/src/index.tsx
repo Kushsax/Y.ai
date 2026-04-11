@@ -498,7 +498,7 @@ export function FeedbackWidget({ explanationId, onSubmit }: FeedbackWidgetProps)
 export function useYAI(apiUrl = 'http://localhost:3100') {
   const [loading, setLoading] = useState(false);
 
-  const api = useCallback(async <T>(path: string, body?: unknown): Promise<T> => {
+  const api = useCallback(async <T,>(path: string, body?: unknown): Promise<T> => {
     setLoading(true);
     try {
       const res = await fetch(`${apiUrl}${path}`, {

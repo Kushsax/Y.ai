@@ -2,8 +2,8 @@
   "name": "@yai/react",
   "version": "1.0.0",
   "description": "YAI React Components — reusable XAI UI primitives",
-  "main": "./src/index.ts",
-  "types": "./src/index.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "type": "module",
   "scripts": { "build": "tsc", "dev": "tsc --watch", "clean": "rm -rf dist" },
   "dependencies": {

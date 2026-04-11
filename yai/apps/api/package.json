@@ -11,18 +11,19 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@yai/core": "workspace:*",
-    "@yai/shap": "workspace:*",
-    "@yai/counterfactual": "workspace:*",
-    "@yai/causal": "workspace:*",
-    "@yai/analytics": "workspace:*",
-    "@yai/visual": "workspace:*",
+    "@fastify/cors": "^11.0.0",
     "@yai/adapters-sklearn": "workspace:*",
-    "fastify": "^5.2.0",
-    "@fastify/cors": "^11.0.0"
+    "@yai/analytics": "workspace:*",
+    "@yai/causal": "workspace:*",
+    "@yai/core": "workspace:*",
+    "@yai/counterfactual": "workspace:*",
+    "@yai/shap": "workspace:*",
+    "@yai/visual": "workspace:*",
+    "fastify": "^5.2.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
-    "tsx": "^4.19.0"
+    "@types/node": "^22.19.17",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
   }
 }

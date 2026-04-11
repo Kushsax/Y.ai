@@ -49,12 +49,12 @@
   },
   "likedVideos": {
     "kind": "youtube#videoListResponse",
-    "etag": "4YE_rRJrawDrtUvdUBA8gyOAKBk",
+    "etag": "klHW-DZNQTrJk_3s2loXyUMetiw",
     "items": [
       {
         "kind": "youtube#video",
-        "etag": "e3GQxhsfqw8SxXZ-T857JFJ7JEg",
-        "id": "ulHcNwK1q_U",
+        "etag": "QPdXnY7MwfJ2USfaCTSnjNVRRm4",
+        "id": "kISrS_TcTiA",
         "snippet": {
           "publishedAt": "2017-04-04T01:43:35Z",
           "channelId": "UCwem2sj-QUJCiWiPAo9JuAw",
@@ -87,7 +87,69 @@
               "height": 720
             }
           },
-          "channelTitle": "Demi Lovato - Topic",
+          "channelTitle": "ThebingebreakCuts",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-US",
+          "localized": {
+            "title": "The doctor could help her, but he didn't want to.#shortsvideo #youtubeshorts #shorts #tvshow",
+            "description": "#DoctorWho #TimeLord #TheDoctor #TARDIS #SciFiSeries #BritishTV #BBCSeries #TimeTravel #Whovian #Daleks #Cybermen #TimeVortex #Gallifrey #SpaceAdventure #AlienEncounters #ClassicSciFi #TVRecap #SeriesRecap #YouTubeShorts #ShortsVideo #ViralShorts #TVClips #SeriesClips #CinematicEdit #IconicScenes #TimeTravelAdventure #FantasySciFi #Regeneration #DoctorWhoFans #Companions #SciFiMoments #EpicScenes #TVHighlights #CinematicStory #SeriesBreakdown #ShowBreakdown #PlotSummary #FanFavorite #LegendarySeries #AdventureTV #SciFiCommunity #BritishSciFi #UniverseExploration #AlienWorlds #EpicJourney #TimeTravelStory #PopCultureTV #TrendingSeries #WhovianLife\n\n\n\n“Doctor Who” is a long-running classic sci-fi series produced by the BBC. Since its debut in 1963, it has captivated audiences worldwide with bold imagination and unique storytelling. At the heart of the story is the Doctor — an alien Time Lord from the planet Gallifrey, gifted with the ability to regenerate, changing appearance and personality when facing mortal danger. This allows the iconic role to pass seamlessly between different actors.\n\nThe Doctor travels in the TARDIS, a time machine disguised as a blue British police box. It can take them to any point in time and space — from Earth’s ancient civilizations to distant future empires, from defining moments in human history to alien societies in uncharted galaxies.\n\nThroughout their journeys, the Doctor is joined by various companions — humans or aliens who offer emotional grounding and witness the Doctor’s brilliance, bravery, and hidden loneliness. Together they confront countless dangers, including iconic villains like the Daleks, the Cybermen, and the Master.\n\nThe series is known for its wide range of storytelling styles — from mystery and horror to epic adventures. It presents a vast cosmic vision while exploring profound themes such as sacrifice, responsibility, moral dilemmas, and the ethical limits of time travel.\n\nWith its unique world-building and decades-long legacy, “Doctor Who” has become not only a cornerstone of British culture but also an influential masterpiece in global science fiction."
+          },
+          "defaultAudioLanguage": "en-US"
+        },
+        "contentDetails": {
+          "duration": "PT54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "118851",
+          "likeCount": "8732",
+          "favoriteCount": "0",
+          "commentCount": "153"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ZNSWsFJMolgTA1Uoqd9zpvDL2iY",
+        "id": "qpgTC9MDx1o",
+        "snippet": {
+          "publishedAt": "2014-09-29T16:00:13Z",
+          "channelId": "UCN1hnUccO4FD5WfM7ithXaw",
+          "title": "Maroon 5 - Animals",
+          "description": "Maroon 5 - Animals\n\nDirector: Samuel Bayer\n\nBuy Now! http://smarturl.it/M5V\n\nSign up for updates: http://smarturl.it/Maroon5.News",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/qpgTC9MDx1o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/qpgTC9MDx1o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/qpgTC9MDx1o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/qpgTC9MDx1o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/qpgTC9MDx1o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Maroon5VEVO",
           "tags": [
             "Demi Lovato",
             "The Angry Birds Movie (Original Motion Picture Soundtrack)",
@@ -228,16 +290,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "33452537",
-          "likeCount": "331606",
+          "viewCount": "990080017",
+          "likeCount": "6909274",
           "favoriteCount": "0",
-          "commentCount": "3921"
+          "commentCount": "203384"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "HJk-xDBXE6TLeSKmyJXL0nkkpp8",
-        "id": "2nP3ElUtFDU",
+        "etag": "DJw6wf3V_3ukSrAcN_ZwkZ005w8",
+        "id": "rAnSFNFjf0g",
         "snippet": {
           "publishedAt": "2022-05-06T13:09:27Z",
           "channelId": "UCpbUMaLFkzYBPH_sla_h7aw",
@@ -290,16 +352,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "5863456",
-          "likeCount": "107491",
+          "viewCount": "3164695",
+          "likeCount": "313853",
           "favoriteCount": "0",
-          "commentCount": "1516"
+          "commentCount": "2728"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "2jaT3vJaiQ2bTrECrFML_Gsck_w",
-        "id": "2g5xkLqIElU",
+        "etag": "AR6cC-QgZe6b-t7lxWbjbSOYN3U",
+        "id": "8CdcCD5V-d8",
         "snippet": {
           "publishedAt": "2020-02-14T05:00:21Z",
           "channelId": "UCEGJtJpwHlpUoMlAOlCWdAA",
@@ -627,16 +689,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "107998815",
-          "likeCount": "1123314",
+          "viewCount": "919632080",
+          "likeCount": "11330294",
           "favoriteCount": "0",
           "commentCount": "16865"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "d1DHVMNigW8YOHb6o_u3jWU_TJc",
-        "id": "2SUwOgmvzK4",
+        "etag": "Hp14452_mY5GYJji4hGixjEkwG0",
+        "id": "KRaWnd3LJfs",
         "snippet": {
           "publishedAt": "2020-08-17T20:15:00Z",
           "channelId": "UCEGJtJpwHlpUoMlAOlCWdAA",
@@ -963,16 +1025,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "268025571",
-          "likeCount": "2073048",
+          "viewCount": "977648092",
+          "likeCount": "6335473",
           "favoriteCount": "0",
-          "commentCount": "25208"
+          "commentCount": "257720"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "EJwKlX0gvMSL3FKxXk2E1Hfqv6E",
-        "id": "9wYNlYSqiVs",
+        "etag": "UmjGbv-lgTumrbmnc0SzydCnwh0",
+        "id": "Q-vBzxOWHTQ",
         "snippet": {
           "publishedAt": "2022-05-10T22:04:34Z",
           "channelId": "UCRsu1a0LmvEip0mOQmyBxWw",
@@ -1028,16 +1090,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "2912178",
-          "likeCount": "66916",
+          "viewCount": "1111810",
+          "likeCount": "61048",
           "favoriteCount": "0",
-          "commentCount": "1663"
+          "commentCount": "397"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "-ygFx5srCfvXoX_YeOuTxke4LHA",
-        "id": "IZF-rOe9u-g",
+        "etag": "-G9y5u5oltUNvNPHWTZeGA4FVUQ",
+        "id": "BPgEgaPk62M",
         "snippet": {
           "publishedAt": "2022-11-21T06:15:56Z",
           "channelId": "UC56gTxNs4f9xZ7Pa2i5xNzg",
@@ -1342,8 +1404,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "28335045",
-          "likeCount": "126003",
+          "viewCount": "389010709",
+          "likeCount": "3677112",
           "favoriteCount": "0",
           "commentCount": "1434"
         }
@@ -1508,8 +1570,8 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "Lti5hxgnrit-EO75l-26xEtk6NQ",
-        "id": "IpFX2vq8HKw",
+        "etag": "2YIWTlEk9Gpnv2x912sgLyoaNMM",
+        "id": "LhpZJwUboeI",
         "snippet": {
           "publishedAt": "2024-12-12T02:00:06Z",
           "channelId": "UCy1FLad-XXw7QZGNuNIuMow",
@@ -1754,16 +1816,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "95328191",
-          "likeCount": "605226",
+          "viewCount": "41331342",
+          "likeCount": "3348171",
           "favoriteCount": "0",
-          "commentCount": "8666"
+          "commentCount": "185361"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "EK9TqSZ5B-6_K6rfE4WkFBH2MlA",
-        "id": "5U4WWN7VSqc",
+        "etag": "rGfM5HJuyIBfQh_MyeGaxkxhPRk",
+        "id": "6M6samPEMpM",
         "snippet": {
           "publishedAt": "2022-09-13T12:30:02Z",
           "channelId": "UCBGvEklKdY_bMp90Qf_uI7w",
@@ -2248,16 +2310,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "1958035934",
-          "likeCount": "21755139",
+          "viewCount": "644418174",
+          "likeCount": "3803507",
           "favoriteCount": "0",
           "commentCount": "660270"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "-2qmTNmNy3hVTCff57GqPh_TyOM",
-        "id": "mRNcPbCJNJ8",
+        "etag": "vnpufJntzJcN23fGmNjwSwUWC7U",
+        "id": "4fndeDfaWCg",
         "snippet": {
           "publishedAt": "2020-07-23T19:44:06Z",
           "channelId": "UCgxBu-PnULL4WRG7HcNpRvg",
@@ -2444,16 +2506,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "122926926",
-          "likeCount": "1268670",
+          "viewCount": "1729408104",
+          "likeCount": "8688267",
           "favoriteCount": "0",
-          "commentCount": "4069"
+          "commentCount": "328261"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "gpzjfJi34gJ9DIGtJTVwNTsGQgI",
-        "id": "5yb2N3pnztU",
+        "etag": "xBP15b2QJdlZwoKUb_KupmvrX5o",
+        "id": "VHAK-gU9gi0",
         "snippet": {
           "publishedAt": "2023-08-31T15:23:49Z",
           "channelId": "UC14Yc2Qv92DMuyNRlHvpo2Q",
@@ -2559,14 +2621,16 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "150549960",
-          "favoriteCount": "0"
+          "viewCount": "58308162",
+          "likeCount": "520441",
+          "favoriteCount": "0",
+          "commentCount": "10094"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "bS3zqlpPz2zqv_vRoVNZrmDw6zg",
-        "id": "2ODmjWh4b3U",
+        "etag": "RErhBEqsLZWDagcZC0-sU4WDB2Y",
+        "id": "nF1QI_strwg",
         "snippet": {
           "publishedAt": "2026-02-28T06:43:58Z",
           "channelId": "UC_wlqlntpI2GoGlqTts02YA",
@@ -2589,7 +2653,79 @@
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/2ODmjWh4b3U/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/nF1QI_strwg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            }
+          },
+          "channelTitle": "TheGaroStudios",
+          "tags": [
+            "Doctor",
+            "Doctor Who",
+            "Doctor Who blank space",
+            "eleventh doctor",
+            "tenth doctor",
+            "ninth doctor",
+            "doctor regenerations",
+            "doctor companions",
+            "clara oswald",
+            "rose tyler",
+            "martha jones",
+            "donna noble",
+            "Tardis"
+          ],
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "Doctor Who | Blank Space",
+            "description": "*Music:  (Taylor Swift - Blank Space Cello Cover)"
+          },
+          "defaultAudioLanguage": "en-GB"
+        },
+        "contentDetails": {
+          "duration": "PT3M9S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "343689",
+          "likeCount": "6143",
+          "favoriteCount": "0",
+          "commentCount": "183"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "hY633zUszZcI9gix5CyQxw5nCd4",
+        "id": "IGobDVUShwc",
+        "snippet": {
+          "publishedAt": "2026-04-06T22:49:57Z",
+          "channelId": "UCMEjcuXvs8zVyGjSKunz0Mw",
+          "title": "Georgia Teaches Marcus The 'Door Method' 😂 #ginnyandgeorgia #funnymoment #motherhood #respect #edit",
+          "description": "Georgia (Brianne Howey) lecturing Marcus (Felix Mallard) on how to use a door, and NOT her daughter Ginny's (Antonia Gentry) window 😂\n\nSeries: Ginny and Georgia\n\n⚠️ Fair Use Disclaimer:\nThis video contains copyrighted content, including images, video clips, and music owned by their respective creators. All rights to the content, including but not limited to images, music, and video clips, are reserved by their respective copyright holders. No ownership is claimed.  \nThe content is used under Section 107 of the Copyright Act of 1976, allowing ‘fair use’ for purposes such as commentary, criticism, education, and non-commercial use.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/IGobDVUShwc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/IGobDVUShwc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/IGobDVUShwc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/IGobDVUShwc/sddefault.jpg",
               "width": 640,
               "height": 480
             },
@@ -2619,10 +2755,445 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "31371",
-          "likeCount": "562",
+          "viewCount": "715537",
+          "likeCount": "39975",
           "favoriteCount": "0",
-          "commentCount": "17"
+          "commentCount": "126"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "FuUEdYLrk-O9zgEjLvM5aSzC8dI",
+        "id": "yuMKoXmjtNg",
+        "snippet": {
+          "publishedAt": "2026-04-05T18:00:49Z",
+          "channelId": "UCW1svfGxG4ADnbc1HCH6dqA",
+          "title": "How to Live According to Math",
+          "description": "*🚀 Master Quantitative Skills with Quant Guild*\nhttps://quantguild.com\n\n*📈 Interactive Brokers for Algorithmic Trading*\nhttps://www.interactivebrokers.com/mkt/?src=quantguildY&url=%2Fen%2Fwhyib%2Foverview.php\n\n*👾 Join the Quant Guild Discord server here*\nhttps://discord.com/invite/MJ4FU2c6c3\n___________________________________________\n*🪐 Quant Guild Library*\nhttps://github.com/romanmichaelpaolucci/Quant-Guild-Library/tree/main\n\nI hope you enjoyed, and I hope you learned something!\n\n- Roman\n___________________________________________\n*📖 Chapters:*\n00:00 - What I've Observed Over the Years\n01:05 - Necessary Mathematical Objects\n03:58 - Visual Representation of Learning\n06:51 - Visualizing Utility, Drive, and Action\n08:24 - Principles Drive Your Policy and Utility\n11:24 - Why Growth and Progress is Painful\n14:35 - Exploration, Risk, Utility Loss, and Tradeoffs\n17:08 - Why Don't We All Just Do This?\n19:25 - Why Do We Settle on Principles?\n22:36 - My Principles and Objectives\n24:29 - My Current Explorative Actions\n25:17 - Takeaway and My Experience Exploring\n___________________________________________\n*🗣️ Shout Outs*\n\nA special thank you to my members on YouTube for supporting my channel and enabling me to continue to create videos just like this one!\n\n*⭐ Quant Guild Directors*\nDr. Jason Pirozzolo\n___________________________________________\n*▶️ Related Videos*\n\nQuant Derives Volterra Process Discretization and Simulation in Python\nhttps://youtu.be/ifwhZDCjAgo\n\nThe 5 Papers That Built Modern Quant Finance\nhttps://youtu.be/ZwS1gMGegrM\n\nI Bet You've Never Found Alpha (and I Can Prove It)\nhttps://youtu.be/UzTJHs3-eT0\n\nQuant Ranks Retail Trading Mistakes that Blow Up Your Account\nhttps://youtu.be/1mpNxBaBeOw\n\nNon-Stationarity and Why Market Timing Fails\nhttps://youtu.be/7nvjrgqKjJE\n\nQuant Busts 3 Trading Myths with Math\nhttps://youtu.be/wJfIk3VnubE\n\nHow a Quant Manages a Portfolio\nhttps://youtu.be/mZLNzqDZHbA\n\n*Quant Builds 🔨*\nHow to Build a Markov Chain Regime Switching Bot in Python with Interactive Brokers | Part 1\nhttps://youtu.be/GZnCiXMNZcQ\n\nHow to Build a Markov Chain Regime Switching Bot in Python with Interactive Brokers | Part 2\nhttps://youtu.be/CkXljL6eI5A\n___________________________________________\n*🗂️ Resources*\n\n*📚 Quant Guild Library:*\nhttps://github.com/romanmichaelpaolucci/Quant-Guild-Library\n\n*🌎 GitHub:*\nhttps://github.com/RomanMichaelPaolucci\nhttps://github.com/Quant-Guild\n\n*📝 Medium (Blog):*\nhttps://quantguild.medium.com/\nhttps://medium.com/quant-guild\n___________________________________________\n*🛠️ Projects*\n\n*The Gaussian Cookbook:*\nhttps://gaussiancookbook.com\n\n*Recipes for simulating stochastic processes:*\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=5332011\n___________________________________________\n*💬 Socials*\n\n*TikTok:* https://www.tiktok.com/@quantguild\n\n*Instagram:* https://www.instagram.com/quantguild/\n\n*X/Twitter:* https://x.com/quantguild/\n\n*LinkedIn (personal):* https://www.linkedin.com/in/rmp99/\n\n*LinkedIn (company):* https://www.linkedin.com/company/quant-guild\n___________________________________________",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yuMKoXmjtNg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yuMKoXmjtNg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yuMKoXmjtNg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yuMKoXmjtNg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yuMKoXmjtNg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Roman Paolucci",
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "How to Live According to Math",
+            "description": "*🚀 Master Quantitative Skills with Quant Guild*\nhttps://quantguild.com\n\n*📈 Interactive Brokers for Algorithmic Trading*\nhttps://www.interactivebrokers.com/mkt/?src=quantguildY&url=%2Fen%2Fwhyib%2Foverview.php\n\n*👾 Join the Quant Guild Discord server here*\nhttps://discord.com/invite/MJ4FU2c6c3\n___________________________________________\n*🪐 Quant Guild Library*\nhttps://github.com/romanmichaelpaolucci/Quant-Guild-Library/tree/main\n\nI hope you enjoyed, and I hope you learned something!\n\n- Roman\n___________________________________________\n*📖 Chapters:*\n00:00 - What I've Observed Over the Years\n01:05 - Necessary Mathematical Objects\n03:58 - Visual Representation of Learning\n06:51 - Visualizing Utility, Drive, and Action\n08:24 - Principles Drive Your Policy and Utility\n11:24 - Why Growth and Progress is Painful\n14:35 - Exploration, Risk, Utility Loss, and Tradeoffs\n17:08 - Why Don't We All Just Do This?\n19:25 - Why Do We Settle on Principles?\n22:36 - My Principles and Objectives\n24:29 - My Current Explorative Actions\n25:17 - Takeaway and My Experience Exploring\n___________________________________________\n*🗣️ Shout Outs*\n\nA special thank you to my members on YouTube for supporting my channel and enabling me to continue to create videos just like this one!\n\n*⭐ Quant Guild Directors*\nDr. Jason Pirozzolo\n___________________________________________\n*▶️ Related Videos*\n\nQuant Derives Volterra Process Discretization and Simulation in Python\nhttps://youtu.be/ifwhZDCjAgo\n\nThe 5 Papers That Built Modern Quant Finance\nhttps://youtu.be/ZwS1gMGegrM\n\nI Bet You've Never Found Alpha (and I Can Prove It)\nhttps://youtu.be/UzTJHs3-eT0\n\nQuant Ranks Retail Trading Mistakes that Blow Up Your Account\nhttps://youtu.be/1mpNxBaBeOw\n\nNon-Stationarity and Why Market Timing Fails\nhttps://youtu.be/7nvjrgqKjJE\n\nQuant Busts 3 Trading Myths with Math\nhttps://youtu.be/wJfIk3VnubE\n\nHow a Quant Manages a Portfolio\nhttps://youtu.be/mZLNzqDZHbA\n\n*Quant Builds 🔨*\nHow to Build a Markov Chain Regime Switching Bot in Python with Interactive Brokers | Part 1\nhttps://youtu.be/GZnCiXMNZcQ\n\nHow to Build a Markov Chain Regime Switching Bot in Python with Interactive Brokers | Part 2\nhttps://youtu.be/CkXljL6eI5A\n___________________________________________\n*🗂️ Resources*\n\n*📚 Quant Guild Library:*\nhttps://github.com/romanmichaelpaolucci/Quant-Guild-Library\n\n*🌎 GitHub:*\nhttps://github.com/RomanMichaelPaolucci\nhttps://github.com/Quant-Guild\n\n*📝 Medium (Blog):*\nhttps://quantguild.medium.com/\nhttps://medium.com/quant-guild\n___________________________________________\n*🛠️ Projects*\n\n*The Gaussian Cookbook:*\nhttps://gaussiancookbook.com\n\n*Recipes for simulating stochastic processes:*\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=5332011\n___________________________________________\n*💬 Socials*\n\n*TikTok:* https://www.tiktok.com/@quantguild\n\n*Instagram:* https://www.instagram.com/quantguild/\n\n*X/Twitter:* https://x.com/quantguild/\n\n*LinkedIn (personal):* https://www.linkedin.com/in/rmp99/\n\n*LinkedIn (company):* https://www.linkedin.com/company/quant-guild\n___________________________________________"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT28M10S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4846",
+          "likeCount": "424",
+          "favoriteCount": "0",
+          "commentCount": "72"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "MrstiYAduje11ay9-pBswOW0_wU",
+        "id": "Cb3be8wnyZY",
+        "snippet": {
+          "publishedAt": "2026-03-23T15:23:09Z",
+          "channelId": "UC6cz0wnI6QTxL4eOk8FtnBw",
+          "title": "#Shorts “Is Dad More Fun?” 😅 Kids: “DEFINITELY.” ➜ Phil Tears Up 🥲 ➜ Family Damage Control ❤️✨",
+          "description": "Claire is fishing for honesty… and the kids deliver it with zero mercy 😅🎣. She asks the question every parent secretly fears: “Do you guys think Dad is more fun?” And they don’t even hesitate—“Definitely.” 💀😂\n\nThey try to soften the punch by saying she’s “nice,” but that compliment instantly backfires because everyone knows what it really means:\nMom = rules + responsibility ✅📋\nDad = jokes + fun ✅🎉\nAnd Claire can feel the truth hitting her right in the soul 😭.\n\nThen the real confession drops: the kids admit they don’t want to go to family camp this year 🏕️🙅‍♀️. Claire pushes them to say it out loud to Phil—because she wants it honest, not whispered.\n\nThe second Phil hears it… his whole vibe changes 🥲. He insists he’s fine, but the little sniff gives him away. He tries to play it off like he’s relieved—like he’s calmly accepting this “inevitable day” when his kids finally outgrow him… while he’s clearly falling apart inside 😭💔.\n\nAnd then the emotions become contagious FAST.\n\nPhil swears he’s not crying. The kids swear he’s not crying. Everyone starts panicking because Dad crying is basically a family emergency 🚨😂. Someone blurts out “Daddy,” and Phil latches onto it like a lifeline—suddenly he’s thrilled again because it proves he’s still their dad, still needed, still their guy ❤️🥹.\n\nTo stop the emotional avalanche, the kids immediately pivot into full damage-control mode:\n“No, Mom, you’re fun too!” 😅✨\nAnd then one of them drops the sweetest twist—part of the reason they rode with Phil is because they thought he’d need them more 🥹🚗.\n\nSo it ends as this perfect mix of comedy + heart: Claire gets roasted, Phil gets sensitive, everyone scrambles… and you realize the kids aren’t rejecting their parents at all. They’re just learning who in the family is secretly the biggest softie ❤️😂✨.\n\nHashtags:\n#shorts #youtubeshorts #comedy #sitcom #family #parenting #momvsdad #dadlife #momlife #honesty #kids #feelings #tears #familycamp #wholesome #emotional #funny #relatable #claire #phil #damagecontrol #viral #trending #mustwatch 😅❤️✨🥲🏕️🚗😂😭🎉📋",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Cb3be8wnyZY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Cb3be8wnyZY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Cb3be8wnyZY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Cb3be8wnyZY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Cb3be8wnyZY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "lacklove12",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "#Shorts “Is Dad More Fun?” 😅 Kids: “DEFINITELY.” ➜ Phil Tears Up 🥲 ➜ Family Damage Control ❤️✨",
+            "description": "Claire is fishing for honesty… and the kids deliver it with zero mercy 😅🎣. She asks the question every parent secretly fears: “Do you guys think Dad is more fun?” And they don’t even hesitate—“Definitely.” 💀😂\n\nThey try to soften the punch by saying she’s “nice,” but that compliment instantly backfires because everyone knows what it really means:\nMom = rules + responsibility ✅📋\nDad = jokes + fun ✅🎉\nAnd Claire can feel the truth hitting her right in the soul 😭.\n\nThen the real confession drops: the kids admit they don’t want to go to family camp this year 🏕️🙅‍♀️. Claire pushes them to say it out loud to Phil—because she wants it honest, not whispered.\n\nThe second Phil hears it… his whole vibe changes 🥲. He insists he’s fine, but the little sniff gives him away. He tries to play it off like he’s relieved—like he’s calmly accepting this “inevitable day” when his kids finally outgrow him… while he’s clearly falling apart inside 😭💔.\n\nAnd then the emotions become contagious FAST.\n\nPhil swears he’s not crying. The kids swear he’s not crying. Everyone starts panicking because Dad crying is basically a family emergency 🚨😂. Someone blurts out “Daddy,” and Phil latches onto it like a lifeline—suddenly he’s thrilled again because it proves he’s still their dad, still needed, still their guy ❤️🥹.\n\nTo stop the emotional avalanche, the kids immediately pivot into full damage-control mode:\n“No, Mom, you’re fun too!” 😅✨\nAnd then one of them drops the sweetest twist—part of the reason they rode with Phil is because they thought he’d need them more 🥹🚗.\n\nSo it ends as this perfect mix of comedy + heart: Claire gets roasted, Phil gets sensitive, everyone scrambles… and you realize the kids aren’t rejecting their parents at all. They’re just learning who in the family is secretly the biggest softie ❤️😂✨.\n\nHashtags:\n#shorts #youtubeshorts #comedy #sitcom #family #parenting #momvsdad #dadlife #momlife #honesty #kids #feelings #tears #familycamp #wholesome #emotional #funny #relatable #claire #phil #damagecontrol #viral #trending #mustwatch 😅❤️✨🥲🏕️🚗😂😭🎉📋"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1M",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "387039",
+          "likeCount": "15708",
+          "favoriteCount": "0",
+          "commentCount": "65"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "KMabJVsfbRVGOjva_lInLuHPfBc",
+        "id": "B9BQWspx6Lk",
+        "snippet": {
+          "publishedAt": "2025-02-24T13:31:00Z",
+          "channelId": "UC_7SR20ovhbKc-k3NwMcgWQ",
+          "title": "I made a suit that lets you feel your thoughts",
+          "description": "I made a suit that lets you feel your thoughts. Thank you so much to bhaptics for sponsoring this video and letting me use their kit for my whims. Check them out here: https://www.bhaptics.com/en/\n\nMake sure to subscribe if you wanna see more cool tech projects\n\nIf you have any questions about this, other, or future projects, email perrikaryal@notmanagement.no\n\nThis video was magnificently edited by Okense: https://twitter.com/okenseTM\n\n----------------------------------------------------------------\nI stream 5 times a week so catch me then\nTwitch: https://www.twitch.tv/perrikaryal\nYouTube: www.youtube.com/@perrikaryallive\n----------------------------------------------------------------\n\n----------------------------------------------------------------\nJoin the community\nDiscord: https://discord.gg/ZsTkzrq6\n----------------------------------------------------------------\n\n----------------------------------------------------------------\nFollow my socials\nTwitter: https://www.twitter.com/perrikaryal\nInstagram: https://www.instagram.com/perrikaryal\nTikTok: https://www.tiktok.com/@perrikaryal\n----------------------------------------------------------------",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/B9BQWspx6Lk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/B9BQWspx6Lk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/B9BQWspx6Lk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/B9BQWspx6Lk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/B9BQWspx6Lk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "PerriKaryal",
+          "tags": [
+            "haptic feedback",
+            "haptic suit",
+            "haptic vr",
+            "vr",
+            "biofeedback",
+            "biofeedback therapy",
+            "neurofeedback",
+            "perrikaryal",
+            "tech",
+            "technology",
+            "science",
+            "science experiments",
+            "bhaptics",
+            "haptics",
+            "neuroscience",
+            "mind control"
+          ],
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "I made a suit that lets you feel your thoughts",
+            "description": "I made a suit that lets you feel your thoughts. Thank you so much to bhaptics for sponsoring this video and letting me use their kit for my whims. Check them out here: https://www.bhaptics.com/en/\n\nMake sure to subscribe if you wanna see more cool tech projects\n\nIf you have any questions about this, other, or future projects, email perrikaryal@notmanagement.no\n\nThis video was magnificently edited by Okense: https://twitter.com/okenseTM\n\n----------------------------------------------------------------\nI stream 5 times a week so catch me then\nTwitch: https://www.twitch.tv/perrikaryal\nYouTube: www.youtube.com/@perrikaryallive\n----------------------------------------------------------------\n\n----------------------------------------------------------------\nJoin the community\nDiscord: https://discord.gg/ZsTkzrq6\n----------------------------------------------------------------\n\n----------------------------------------------------------------\nFollow my socials\nTwitter: https://www.twitter.com/perrikaryal\nInstagram: https://www.instagram.com/perrikaryal\nTikTok: https://www.tiktok.com/@perrikaryal\n----------------------------------------------------------------"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT17M5S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9268",
+          "likeCount": "668",
+          "favoriteCount": "0",
+          "commentCount": "95"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6guWS0FsfOMqEN2JpxYs926E7-A",
+        "id": "rvu9eA07Eq8",
+        "snippet": {
+          "publishedAt": "2026-04-01T15:17:37Z",
+          "channelId": "UC_7SR20ovhbKc-k3NwMcgWQ",
+          "title": "what's the best food to eat sexily?",
+          "description": "it's impossible to eat a burger in an attractive way and you can't prove me wrong though you may try\n\nno matter how many women unhinge their jaws like snake in these burger commercials\n\nwhat's the best food to eat sexily?\n\n#livestream #streamer",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/rvu9eA07Eq8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/rvu9eA07Eq8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/rvu9eA07Eq8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/rvu9eA07Eq8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/rvu9eA07Eq8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "PerriKaryal",
+          "tags": [
+            "perrikaryal",
+            "burger",
+            "food commercials",
+            "nostalgia",
+            "livestream",
+            "twitch",
+            "twitch stream",
+            "streamer",
+            "english",
+            "british"
+          ],
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "what's the best food to eat sexily?",
+            "description": "it's impossible to eat a burger in an attractive way and you can't prove me wrong though you may try\n\nno matter how many women unhinge their jaws like snake in these burger commercials\n\nwhat's the best food to eat sexily?\n\n#livestream #streamer"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT47S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1291",
+          "likeCount": "83",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "xgzsKLbu_TjYlmZdIXRwmR4f50Q",
+        "id": "VtK_GQow-2I",
+        "snippet": {
+          "publishedAt": "2026-03-30T15:30:49Z",
+          "channelId": "UC_7SR20ovhbKc-k3NwMcgWQ",
+          "title": "I travelled from London to Texas to hack my friends' balance",
+          "description": "I travelled from London to Texas to hack my friends' balance\n\nIn the 1830s, Purkinje put electrodes in their ears and reported spinning sensations. 170 years later, Japanese researchers tried to make \"remote control\" humans\n\nGVS can make you fall in the direction of the current that passes through your head, which you can connect to a joystick\n\nOnce I figured it out on myself, @gingasvr was the next obvious target\n\nThanks so much Gingas for letting me do this to you!\n\n#gvs #technology #science",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VtK_GQow-2I/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VtK_GQow-2I/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VtK_GQow-2I/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/VtK_GQow-2I/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/VtK_GQow-2I/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "PerriKaryal",
+          "tags": [
+            "perrikaryal",
+            "gingasvr",
+            "vr",
+            "haptic suit",
+            "gvs",
+            "balance",
+            "psychology",
+            "neuroscience",
+            "tech",
+            "technology",
+            "electronics",
+            "coding",
+            "programming",
+            "science",
+            "science experiment"
+          ],
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "I travelled from London to Texas to hack my friends' balance",
+            "description": "I travelled from London to Texas to hack my friends' balance\n\nIn the 1830s, Purkinje put electrodes in their ears and reported spinning sensations. 170 years later, Japanese researchers tried to make \"remote control\" humans\n\nGVS can make you fall in the direction of the current that passes through your head, which you can connect to a joystick\n\nOnce I figured it out on myself, @gingasvr was the next obvious target\n\nThanks so much Gingas for letting me do this to you!\n\n#gvs #technology #science"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT52S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9289",
+          "likeCount": "1236",
+          "favoriteCount": "0",
+          "commentCount": "28"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "3_ooR4r3Tt8vjCWQivqQ3uOIoLI",
+        "id": "D2AmopIf13o",
+        "snippet": {
+          "publishedAt": "2026-03-27T01:41:26Z",
+          "channelId": "UC_7SR20ovhbKc-k3NwMcgWQ",
+          "title": "I travelled from London to Texas to hack my friends' balance",
+          "description": "I travelled from London to Texas to hack my friends' balance\n\nIn the 1830s, Purkinje put electrodes in their ears and reported spinning sensations. 170 years later, Japanese researchers tried to make \"remote control\" humans\n\nGVS can make you fall in the direction of the current that passes through your head, which you can connect to a joystick\n\nOnce I figured it out on myself, @zoilbtw was the next obvious target\n\nThanks so much Zoil for letting me do this to you!\n\n#gvs #technology #science",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/D2AmopIf13o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/D2AmopIf13o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/D2AmopIf13o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/D2AmopIf13o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/D2AmopIf13o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "PerriKaryal",
+          "tags": [
+            "perrikaryal",
+            "zoil",
+            "stream",
+            "streamer",
+            "livestream",
+            "gvs",
+            "tech",
+            "technology",
+            "balance",
+            "psychology",
+            "neuroscience",
+            "science",
+            "sceince experiment",
+            "british"
+          ],
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "I travelled from London to Texas to hack my friends' balance",
+            "description": "I travelled from London to Texas to hack my friends' balance\n\nIn the 1830s, Purkinje put electrodes in their ears and reported spinning sensations. 170 years later, Japanese researchers tried to make \"remote control\" humans\n\nGVS can make you fall in the direction of the current that passes through your head, which you can connect to a joystick\n\nOnce I figured it out on myself, @zoilbtw was the next obvious target\n\nThanks so much Zoil for letting me do this to you!\n\n#gvs #technology #science"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1M23S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "16119",
+          "likeCount": "1505",
+          "favoriteCount": "0",
+          "commentCount": "20"
         }
       }
     ],

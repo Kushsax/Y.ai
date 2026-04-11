@@ -86,59 +86,51 @@ export default function TimelinePage() {
       {/* Consistency Table */}
       <div className="card">
         <div className="card-title" style={{ marginBottom: "16px" }}>Feature Consistency History</div>
-<<<<<<< HEAD
         <div className="table-responsive" style={{ overflowX: "auto", width: "100%" }}>
           <table className="data-table">
             <thead>
               <tr>
                 <th>Session</th>
-                <th>Date</th>
-              <th>Top 3 Features</th>
-              <th>Jaccard Score</th>
-              <th>Status</th>
-=======
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>Session</th><th>Top 3 Features</th><th>Jaccard Score</th><th>Status</th>
->>>>>>> 96e0715 (feat: sdk)
-            </tr>
-          </thead>
-          <tbody>
-            {timeline.entries.map((h, i) => (
-              <tr key={i}>
-                <td style={{ fontWeight: 600 }}>#{i + 1}</td>
-                <td>
-                  <div style={{ display: "flex", gap: "4px", flexWrap: "wrap" }}>
-                    {h.top3Features.map((feat, j) => (
-                      <span key={j} style={{
-                        padding: "2px 8px", borderRadius: "var(--radius-full)", fontSize: "0.75rem", fontWeight: 500,
-                        background: `${FEATURES_COLORS[feat] || "#525252"}15`, color: FEATURES_COLORS[feat] || "#525252"
-                      }}>
-                        {feat.replace(/_/g, " ")}
-                      </span>
-                    ))}
-                  </div>
-                </td>
-                <td>
-                  <span className="text-mono" style={{
-                    fontWeight: 600,
-                    color: h.consistencyScore >= 0.6 ? "var(--trust-high)" : h.consistencyScore >= 0.4 ? "var(--trust-medium)" : "var(--trust-low)"
-                  }}>
-                    {h.consistencyScore.toFixed(2)}
-                  </span>
-                </td>
-                <td>
-                  {h.driftFlag ? (
-                    <span className="badge badge-risk-high">⚠ Shifted</span>
-                  ) : (
-                    <span className="badge badge-risk-low">✓ Stable</span>
-                  )}
-                </td>
+                <th>Top 3 Features</th>
+                <th>Jaccard Score</th>
+                <th>Status</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {timeline.entries.map((h, i) => (
+                <tr key={i}>
+                  <td style={{ fontWeight: 600 }}>#{i + 1}</td>
+                  <td>
+                    <div style={{ display: "flex", gap: "4px", flexWrap: "wrap" }}>
+                      {h.top3Features.map((feat, j) => (
+                        <span key={j} style={{
+                          padding: "2px 8px", borderRadius: "var(--radius-full)", fontSize: "0.75rem", fontWeight: 500,
+                          background: `${FEATURES_COLORS[feat] || "#525252"}15`, color: FEATURES_COLORS[feat] || "#525252"
+                        }}>
+                          {feat.replace(/_/g, " ")}
+                        </span>
+                      ))}
+                    </div>
+                  </td>
+                  <td>
+                    <span className="text-mono" style={{
+                      fontWeight: 600,
+                      color: h.consistencyScore >= 0.6 ? "var(--trust-high)" : h.consistencyScore >= 0.4 ? "var(--trust-medium)" : "var(--trust-low)"
+                    }}>
+                      {h.consistencyScore.toFixed(2)}
+                    </span>
+                  </td>
+                  <td>
+                    {h.driftFlag ? (
+                      <span className="badge badge-risk-high">⚠ Shifted</span>
+                    ) : (
+                      <span className="badge badge-risk-low">✓ Stable</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
