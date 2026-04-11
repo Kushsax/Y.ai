@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 
 interface GraphNode {
   id: string;
@@ -8,6 +8,11 @@ interface GraphNode {
   domain?: string;
   group?: string;
   mastery?: number;
+  type?: "topic" | "video";
+  val?: number;
+  url?: string;
+  thumbnail?: string;
+  channel?: string;
   x?: number;
   y?: number;
   vx?: number;
@@ -27,13 +32,20 @@ interface GraphData {
 
 const DOMAIN_COLORS: Record<string, string> = {
   "Computer Science": "#7c3aed",
+  "Algorithms": "#7c3aed",
   "Mathematics": "#2563eb",
+  "DevOps": "#0d9488",
+  "Systems": "#64748b",
   "Science": "#0d9488",
   "Language": "#d97706",
   "Creative": "#dc2626",
   "General": "#525252",
   "Programming": "#7c3aed",
   "Technology": "#2563eb",
+  "Artificial Intelligence": "#ec4899",
+  "WebDev": "#f59e0b",
+  "Security": "#eab308",
+  "Web3": "#3b82f6",
 };
 
 export default function KnowledgeBrainPage() {
@@ -41,6 +53,11 @@ export default function KnowledgeBrainPage() {
   const [graph, setGraph] = useState<GraphData>({ nodes: [], links: [] });
   const [selectedNode, setSelectedNode] = useState<GraphNode | null>(null);
   const [searchTerm, setSearchTerm] = useState("");
+  const [selectedDomain, setSelectedDomain] = useState<string | null>(null);
+  const availableDomains = useMemo(
+    () => Array.from(new Set(graph.nodes.map((n) => n.domain || n.group || "General"))).sort(),
+    [graph.nodes],
+  );
 
   useEffect(() => {
     fetch("/youtube_graph.json")
@@ -59,15 +76,130 @@ export default function KnowledgeBrainPage() {
   useEffect(() => {
     if (!canvasRef.current || graph.nodes.length === 0) return;
     const canvas = canvasRef.current;
+    
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
+    const c = ctx;
 
     const rect = canvas.parentElement?.getBoundingClientRect();
     canvas.width = rect?.width || 800;
-    canvas.height = 600;
+    canvas.height = window.innerHeight ? window.innerHeight - 200 : 600; // Increased height to take up more screen
 
-    // Initialize positions
-    const nodes = graph.nodes.map((n, i) => ({
+    // Viewport / Camera Transform
+    const transform = { x: 0, y: 0, k: 1 };
+    let isDraggingNode: GraphNode | null = null;
+    let isPanning = false;
+
+    // Mouse positions in world space
+    let cursorX = 0;
+    let cursorY = 0;
+
+    // Mouse positions in screen space
+    let screenCursorX = 0;
+    let screenCursorY = 0;
+    
+    // For smooth panning
+    let lastMouseX = 0;
+    let lastMouseY = 0;
+
+    canvas.onmousemove = (e) => {
+      const rect = canvas.getBoundingClientRect();
+      screenCursorX = e.clientX - rect.left;
+      screenCursorY = e.clientY - rect.top;
+      
+      cursorX = (screenCursorX - transform.x) / transform.k;
+      cursorY = (screenCursorY - transform.y) / transform.k;
+
+      if (isDraggingNode) {
+        isDraggingNode.x = cursorX;
+        isDraggingNode.y = cursorY;
+        isDraggingNode.vx = 0;
+        isDraggingNode.vy = 0;
+      } else if (isPanning) {
+        transform.x += (screenCursorX - lastMouseX);
+        transform.y += (screenCursorY - lastMouseY);
+      }
+      
+      lastMouseX = screenCursorX;
+      lastMouseY = screenCursorY;
+    };
+
+    canvas.onmousedown = (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+      
+      lastMouseX = mx;
+      lastMouseY = my;
+      
+      const worldX = (mx - transform.x) / transform.k;
+      const worldY = (my - transform.y) / transform.k;
+
+      let clickedNode = null;
+      // Search in reverse so top nodes are clicked first
+      for (let i = nodes.length - 1; i >= 0; i--) {
+        const n = nodes[i];
+        const r = 6 + (n.mastery || 0.5) * 10;
+        if (Math.sqrt((worldX - n.x!) ** 2 + (worldY - n.y!) ** 2) < r + 10) {
+          clickedNode = n;
+          break;
+        }
+      }
+
+      if (clickedNode) {
+        isDraggingNode = clickedNode;
+        setSelectedNode(clickedNode);
+      } else {
+        isPanning = true;
+        setSelectedNode(null);
+      }
+    };
+
+    canvas.onmouseup = () => {
+      isDraggingNode = null;
+      isPanning = false;
+    };
+
+    // prevent native drag and select on window
+    window.ondragstart = () => false;
+
+    canvas.onmouseleave = () => {
+      isDraggingNode = null;
+      isPanning = false;
+    };
+
+    canvas.onwheel = (e) => {
+      e.preventDefault();
+      const zoomIntensity = 0.003;
+      const wheel = e.deltaY < 0 ? 1 : -1;
+      const zoomFactor = Math.exp(wheel * zoomIntensity * Math.abs(e.deltaY));
+
+      const rect = canvas.getBoundingClientRect();
+      const mouseX = e.clientX - rect.left;
+      const mouseY = e.clientY - rect.top;
+
+      // Limit zoom
+      let newK = transform.k * zoomFactor;
+      if (newK < 0.02) newK = 0.02; // Allow zooming way out
+      if (newK > 10) newK = 10;     // Allow zooming further in
+      
+      const actualZoomFactor = newK / transform.k;
+
+      // Zoom around the pointer
+      transform.x = mouseX - (mouseX - transform.x) * actualZoomFactor;
+      transform.y = mouseY - (mouseY - transform.y) * actualZoomFactor;
+      transform.k = newK;
+    };
+
+    // Filter nodes logic applied to physics simulation
+    const activeNodes = graph.nodes.filter((n) => {
+      if (selectedDomain && (n.domain || n.group || "General") !== selectedDomain) return false;
+      if (searchTerm && !(n.concept || n.label || "").toLowerCase().includes(searchTerm.toLowerCase())) return false;
+      return true;
+    });
+    
+    // We only simulate physics for activeNodes
+    const nodes = activeNodes.map((n, i) => ({
       ...n,
       x: canvas.width / 2 + (Math.random() - 0.5) * 400,
       y: canvas.height / 2 + (Math.random() - 0.5) * 300,
@@ -76,84 +208,126 @@ export default function KnowledgeBrainPage() {
 
     const nodeMap = new Map(nodes.map((n) => [n.id, n]));
 
+    const activeLinks = graph.links.filter(link => {
+       const sid = typeof link.source === "string" ? link.source : (link.source as any).id;
+       const tid = typeof link.target === "string" ? link.target : (link.target as any).id;
+       return nodeMap.has(sid) && nodeMap.has(tid);
+    });
+
     // Simple force simulation
     function tick() {
-      // Repulsion
       for (let i = 0; i < nodes.length; i++) {
         for (let j = i + 1; j < nodes.length; j++) {
           const dx = nodes[j].x! - nodes[i].x!;
           const dy = nodes[j].y! - nodes[i].y!;
-          const dist = Math.sqrt(dx * dx + dy * dy) || 1;
-          const force = 800 / (dist * dist);
-          nodes[i].vx! -= (dx / dist) * force;
-          nodes[i].vy! -= (dy / dist) * force;
-          nodes[j].vx! += (dx / dist) * force;
-          nodes[j].vy! += (dy / dist) * force;
+          const dist = Math.sqrt(dx * dx + dy * dy) || 0.1;
+          const force = 3500 / (dist * dist);
+          
+          if (nodes[i] !== isDraggingNode) {
+             nodes[i].vx! -= (dx / dist) * force;
+             nodes[i].vy! -= (dy / dist) * force;
+          }
+          if (nodes[j] !== isDraggingNode) {
+             nodes[j].vx! += (dx / dist) * force;
+             nodes[j].vy! += (dy / dist) * force;
+          }
         }
       }
 
-      // Attraction (links)
-      for (const link of graph.links) {
+      for (const link of activeLinks) {
         const s = nodeMap.get(typeof link.source === "string" ? link.source : (link.source as any).id);
         const t = nodeMap.get(typeof link.target === "string" ? link.target : (link.target as any).id);
         if (!s || !t) continue;
         const dx = t.x! - s.x!;
         const dy = t.y! - s.y!;
         const dist = Math.sqrt(dx * dx + dy * dy) || 1;
-        const force = (dist - 100) * 0.005;
-        s.vx! += (dx / dist) * force;
-        s.vy! += (dy / dist) * force;
-        t.vx! -= (dx / dist) * force;
-        t.vy! -= (dy / dist) * force;
+        const force = (dist - 70) * 0.015; 
+        
+        if (s !== isDraggingNode) {
+           s.vx! += (dx / dist) * force;
+           s.vy! += (dy / dist) * force;
+        }
+        if (t !== isDraggingNode) {
+           t.vx! -= (dx / dist) * force;
+           t.vy! -= (dy / dist) * force;
+        }
       }
 
-      // Center gravity + damping
       for (const n of nodes) {
-        n.vx! += (canvas.width / 2 - n.x!) * 0.001;
-        n.vy! += (canvas.height / 2 - n.y!) * 0.001;
-        n.vx! *= 0.9;
-        n.vy! *= 0.9;
+        if (n === isDraggingNode) {
+           n.vx = 0; n.vy = 0;
+           continue; 
+        }
+        // Balanced center gravity to keep nodes grouped but not too spread out
+        n.vx! += (canvas.width / 2 - n.x!) * 0.0003;
+        n.vy! += (canvas.height / 2 - n.y!) * 0.0003;
+        n.vx! *= 0.85;
+        n.vy! *= 0.85;
         n.x! += n.vx!;
         n.y! += n.vy!;
       }
     }
 
     function draw() {
-      ctx!.clearRect(0, 0, canvas.width, canvas.height);
+      c.clearRect(0, 0, canvas.width, canvas.height);
+      
+      c.save();
+      c.translate(transform.x, transform.y);
+      c.scale(transform.k, transform.k);
 
       // Links
-      ctx!.strokeStyle = "#e5e5e5";
-      ctx!.lineWidth = 1;
-      for (const link of graph.links) {
+      c.strokeStyle = "rgba(100, 100, 100, 0.4)";
+      c.lineWidth = 1 / transform.k; 
+      for (const link of activeLinks) {
         const s = nodeMap.get(typeof link.source === "string" ? link.source : (link.source as any).id);
         const t = nodeMap.get(typeof link.target === "string" ? link.target : (link.target as any).id);
         if (!s || !t) continue;
-        ctx!.beginPath();
-        ctx!.moveTo(s.x!, s.y!);
-        ctx!.lineTo(t.x!, t.y!);
-        ctx!.stroke();
+        c.beginPath();
+        c.moveTo(s.x!, s.y!);
+        c.lineTo(t.x!, t.y!);
+        c.stroke();
       }
 
       // Nodes
       for (const n of nodes) {
-        const radius = 6 + (n.mastery || 0.5) * 10;
+        const isHovered = Math.sqrt((cursorX - n.x!) ** 2 + (cursorY - n.y!) ** 2) < (4 + (n.mastery || 0.5) * 4) + 5 / transform.k;
+        const isActive = n === selectedNode || isHovered;
+
+        const radius = isActive ? 7 : (4 + (n.mastery || 0.5) * 4); 
         const domain = n.domain || n.group || "General";
-        const color = DOMAIN_COLORS[domain] || "#525252";
+        let color = isActive ? "#ffffff" : (DOMAIN_COLORS[domain] || "#525252");
+        
+        c.beginPath();
+        c.arc(n.x!, n.y!, radius, 0, Math.PI * 2);
+        c.fillStyle = color;
+        c.fill();
+        
+        c.strokeStyle = isActive ? "rgba(255,255,255,1)" : "rgba(255,255,255,0.1)";
+        c.lineWidth = isActive ? 2 / transform.k : 1 / transform.k;
+        c.stroke();
 
-        ctx!.beginPath();
-        ctx!.arc(n.x!, n.y!, radius, 0, Math.PI * 2);
-        ctx!.fillStyle = color;
-        ctx!.fill();
-        ctx!.strokeStyle = "#fff";
-        ctx!.lineWidth = 2;
-        ctx!.stroke();
+        if (isActive || transform.k > 1.5) {
+          c.fillStyle = isActive ? "rgba(255, 255, 255, 1)" : "rgba(160, 160, 160, 0.7)";
+          let scaledFont = Math.max(8, 11 / transform.k);
+          c.font = (isActive ? "bold " : "") + scaledFont + "px Inter, sans-serif";
+          
+          c.textAlign = "center";
+          let contentStr = n.concept || n.label || n.id;
+          if (contentStr.length > 25 && !isActive) {
+            contentStr = contentStr.substring(0, 22) + "...";
+          }
+          c.fillText(contentStr, n.x!, n.y! + radius + (12 / transform.k));
 
-        // Label
-        ctx!.fillStyle = "#0a0a0a";
-        ctx!.font = "11px Inter, sans-serif";
-        ctx!.textAlign = "center";
-        ctx!.fillText(n.concept || n.label || n.id, n.x!, n.y! + radius + 14);
+          if (isActive) {
+            c.fillStyle = DOMAIN_COLORS[domain] || "rgba(200, 200, 200, 0.8)";
+            let subFont = Math.max(6, 9 / transform.k);
+            c.font = subFont + "px Inter, sans-serif";
+            c.fillText(domain, n.x!, n.y! + radius + (26 / transform.k));
+          }
+        }
       }
+      
+      c.restore();
     }
 
     let frame: number;
@@ -164,26 +338,15 @@ export default function KnowledgeBrainPage() {
     }
     animate();
 
-    // Click handler
-    canvas.onclick = (e) => {
-      const rect = canvas.getBoundingClientRect();
-      const mx = e.clientX - rect.left;
-      const my = e.clientY - rect.top;
-      for (const n of nodes) {
-        const r = 6 + (n.mastery || 0.5) * 10;
-        if (Math.sqrt((mx - n.x!) ** 2 + (my - n.y!) ** 2) < r) {
-          setSelectedNode(n);
-          return;
-        }
-      }
-      setSelectedNode(null);
-    };
-
     return () => cancelAnimationFrame(frame);
-  }, [graph]);
+  }, [graph, searchTerm, selectedDomain]);
 
-  const filteredNodes = searchTerm
-    ? graph.nodes.filter((n) => (n.concept || n.label || "").toLowerCase().includes(searchTerm.toLowerCase()))
+  const filteredNodes = searchTerm || selectedDomain
+    ? graph.nodes.filter((n) => {
+        if (selectedDomain && (n.domain || n.group || "General") !== selectedDomain) return false;
+        if (searchTerm && !(n.concept || n.label || "").toLowerCase().includes(searchTerm.toLowerCase())) return false;
+        return true;
+      })
     : graph.nodes;
 
   return (
@@ -194,12 +357,49 @@ export default function KnowledgeBrainPage() {
           <p style={{ fontSize: "0.875rem" }}>Your Zettelkasten-style knowledge graph from YouTube learning</p>
         </div>
         <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
-          <span style={{ fontSize: "0.8125rem", color: "var(--text-tertiary)" }}>{graph.nodes.length} nodes · {graph.links.length} connections</span>
+          <span style={{ fontSize: "0.8125rem", color: "var(--text-tertiary)" }}>{filteredNodes.length} nodes · {graph.links.filter(l => filteredNodes.some(n => n.id === l.source || n.id === (l.source as any).id) && filteredNodes.some(n => n.id === l.target || n.id === (l.target as any).id)).length} connections</span>
         </div>
       </div>
 
       <div style={{ display: "grid", gridTemplateColumns: "1fr 300px", gap: "20px" }}>
-        <div className="graph-container">
+        <div className="graph-container" style={{ position: "relative" }}>
+          {/* Domain Filter Overlay */}
+          <div style={{ position: "absolute", top: "16px", left: "16px", display: "flex", gap: "8px", flexWrap: "wrap", maxWidth: "80%" }}>
+             <button
+                onClick={() => setSelectedDomain(null)}
+                style={{
+                  background: selectedDomain === null ? "var(--accent-gold)" : "rgba(255, 255, 255, 0.05)",
+                  color: selectedDomain === null ? "#0a0a0a" : "var(--text-secondary)",
+                  border: "1px solid rgba(255, 255, 255, 0.1)",
+                  padding: "4px 12px",
+                  borderRadius: "16px",
+                  fontSize: "0.75rem",
+                  cursor: "pointer",
+                  transition: "all 0.2s"
+                }}
+              >
+                All
+              </button>
+             {availableDomains.map(d => (
+                <button
+                  key={d}
+                  onClick={() => setSelectedDomain(d)}
+                  style={{
+                    background: selectedDomain === d ? (DOMAIN_COLORS[d] || "var(--accent-gold)") : "rgba(255, 255, 255, 0.05)",
+                    color: selectedDomain === d ? "#ffffff" : "var(--text-secondary)",
+                    border: "1px solid rgba(255, 255, 255, 0.1)",
+                    padding: "4px 12px",
+                    borderRadius: "16px",
+                    fontSize: "0.75rem",
+                    cursor: "pointer",
+                    transition: "all 0.2s"
+                  }}
+                >
+                  {d}
+                </button>
+             ))}
+          </div>
+
           <canvas ref={canvasRef} style={{ width: "100%", height: "100%" }} />
         </div>
 
@@ -216,13 +416,41 @@ export default function KnowledgeBrainPage() {
 
           {selectedNode && (
             <div className="card" style={{ padding: "16px" }}>
+              {selectedNode.thumbnail && (
+                <img
+                  src={selectedNode.thumbnail}
+                  alt={selectedNode.concept || selectedNode.label || "Selected concept"}
+                  style={{ width: "100%", height: "140px", objectFit: "cover", borderRadius: "8px", marginBottom: "10px" }}
+                />
+              )}
               <h3 style={{ marginBottom: "8px" }}>{selectedNode.concept || selectedNode.label}</h3>
               <div style={{ fontSize: "0.8125rem", color: "var(--text-tertiary)", marginBottom: "4px" }}>
                 Domain: {selectedNode.domain || selectedNode.group || "General"}
               </div>
+              {selectedNode.channel && (
+                <div style={{ fontSize: "0.8125rem", color: "var(--text-tertiary)", marginBottom: "4px" }}>
+                  Channel: {selectedNode.channel}
+                </div>
+              )}
               <div style={{ fontSize: "0.8125rem", color: "var(--text-tertiary)" }}>
                 Mastery: {((selectedNode.mastery || 0.5) * 100).toFixed(0)}%
               </div>
+              {selectedNode.url && (
+                <a
+                  href={selectedNode.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-block",
+                    marginTop: "10px",
+                    fontSize: "0.8125rem",
+                    color: "var(--accent-gold)",
+                    textDecoration: "underline",
+                  }}
+                >
+                  Open YouTube Video
+                </a>
+              )}
             </div>
           )}
 

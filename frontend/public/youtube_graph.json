@@ -8,7 +8,7 @@
       "group": "Algorithms & Data Structures",
       "mastery": 0.1,
       "type": "topic",
-      "val": 14
+      "val": 20
     },
     {
       "id": "topic_mathematics",
@@ -18,7 +18,7 @@
       "group": "Mathematics",
       "mastery": 0.2,
       "type": "topic",
-      "val": 16
+      "val": 20
     },
     {
       "id": "topic_devops_&_cloud",
@@ -28,7 +28,7 @@
       "group": "DevOps & Cloud",
       "mastery": 0.2,
       "type": "topic",
-      "val": 16
+      "val": 20
     },
     {
       "id": "topic_systems_programming",
@@ -38,128 +38,1929 @@
       "group": "Systems Programming",
       "mastery": 0.2,
       "type": "topic",
-      "val": 16
+      "val": 20
     },
     {
-      "id": "v_s3bnguhHttM",
-      "concept": "A&DS S02E01. Segment Tree",
-      "label": "A&DS S02E01. Segment Tree",
+      "id": "v_alg_01",
+      "concept": "Segment Trees Explained",
+      "label": "Segment Trees Explained",
       "domain": "Algorithms",
       "group": "Algorithms & Data Structures",
-      "mastery": 0.8,
+      "mastery": 0.82,
       "type": "video",
       "val": 5,
+      "url": "https://www.youtube.com/watch?v=s3bnguhHttM",
       "thumbnail": "https://i.ytimg.com/vi/s3bnguhHttM/mqdefault.jpg",
       "channel": "Pavel Mavrin"
     },
     {
-      "id": "v_7p76yYMth5A",
-      "concept": "Ramsey Theory 1: A Motivating Example",
-      "label": "Ramsey Theory 1: A Motivating Example",
-      "domain": "Mathematics",
-      "group": "Mathematics",
-      "mastery": 0.8,
+      "id": "v_alg_02",
+      "concept": "Big O Notation Basics",
+      "label": "Big O Notation Basics",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.74,
       "type": "video",
       "val": 5,
+      "url": "https://www.youtube.com/watch?v=v4cd1O4zkGw",
+      "thumbnail": "https://i.ytimg.com/vi/v4cd1O4zkGw/mqdefault.jpg",
+      "channel": "CS Dojo"
+    },
+    {
+      "id": "v_alg_03",
+      "concept": "Dijkstra Shortest Path",
+      "label": "Dijkstra Shortest Path",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.88,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=GazC3A4OQTE",
+      "thumbnail": "https://i.ytimg.com/vi/GazC3A4OQTE/mqdefault.jpg",
+      "channel": "WilliamFiset"
+    },
+    {
+      "id": "v_alg_04",
+      "concept": "Dynamic Programming Intro",
+      "label": "Dynamic Programming Intro",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.71,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=oBt53YbR9Kk",
+      "thumbnail": "https://i.ytimg.com/vi/oBt53YbR9Kk/mqdefault.jpg",
+      "channel": "freeCodeCamp.org"
+    },
+    {
+      "id": "v_alg_05",
+      "concept": "B-Trees Implementation",
+      "label": "B-Trees Implementation",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.67,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=aPyi06_fI-E",
+      "thumbnail": "https://i.ytimg.com/vi/aPyi06_fI-E/mqdefault.jpg",
+      "channel": "Abdul Bari"
+    },
+    {
+      "id": "v_alg_06",
+      "concept": "Graph BFS and DFS",
+      "label": "Graph BFS and DFS",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=pcKY4hjDrxk",
+      "thumbnail": "https://i.ytimg.com/vi/pcKY4hjDrxk/mqdefault.jpg",
+      "channel": "freeCodeCamp.org"
+    },
+    {
+      "id": "v_alg_07",
+      "concept": "Greedy Algorithms",
+      "label": "Greedy Algorithms",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.73,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=ARvQcqJ_-NY",
+      "thumbnail": "https://i.ytimg.com/vi/ARvQcqJ_-NY/mqdefault.jpg",
+      "channel": "Abdul Bari"
+    },
+    {
+      "id": "v_alg_08",
+      "concept": "Union Find DSU",
+      "label": "Union Find DSU",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.69,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=ibjEGG7ylHk",
+      "thumbnail": "https://i.ytimg.com/vi/ibjEGG7ylHk/mqdefault.jpg",
+      "channel": "WilliamFiset"
+    },
+    {
+      "id": "v_alg_09",
+      "concept": "Fenwick Tree",
+      "label": "Fenwick Tree",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.75,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=CWDQJGaN1gY",
+      "thumbnail": "https://i.ytimg.com/vi/CWDQJGaN1gY/mqdefault.jpg",
+      "channel": "Errichto"
+    },
+    {
+      "id": "v_alg_10",
+      "concept": "Minimum Spanning Tree",
+      "label": "Minimum Spanning Tree",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=4ZlRH0eK-qQ",
+      "thumbnail": "https://i.ytimg.com/vi/4ZlRH0eK-qQ/mqdefault.jpg",
+      "channel": "Abdul Bari"
+    },
+    {
+      "id": "v_alg_11",
+      "concept": "Topological Sort",
+      "label": "Topological Sort",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.66,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=eL-KzMXSXXI",
+      "thumbnail": "https://i.ytimg.com/vi/eL-KzMXSXXI/mqdefault.jpg",
+      "channel": "Back To Back SWE"
+    },
+    {
+      "id": "v_alg_12",
+      "concept": "Sliding Window Technique",
+      "label": "Sliding Window Technique",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.81,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=jM2dhDPYMQM",
+      "thumbnail": "https://i.ytimg.com/vi/jM2dhDPYMQM/mqdefault.jpg",
+      "channel": "NeetCode"
+    },
+    {
+      "id": "v_alg_13",
+      "concept": "Trie Data Structure",
+      "label": "Trie Data Structure",
+      "domain": "Algorithms",
+      "group": "Algorithms & Data Structures",
+      "mastery": 0.7,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=zIjfhVPRZCg",
+      "thumbnail": "https://i.ytimg.com/vi/zIjfhVPRZCg/mqdefault.jpg",
+      "channel": "Tushar Roy"
+    },
+    {
+      "id": "v_math_01",
+      "concept": "Ramsey Theory Basics",
+      "label": "Ramsey Theory Basics",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.84,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=7p76yYMth5A",
       "thumbnail": "https://i.ytimg.com/vi/7p76yYMth5A/mqdefault.jpg",
       "channel": "E. Santiago Beck"
     },
     {
-      "id": "v_eqiqQN1CCmM",
-      "concept": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GIT",
-      "label": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GIT",
-      "domain": "DevOps",
-      "group": "DevOps & Cloud",
-      "mastery": 0.8,
-      "type": "video",
-      "val": 5,
-      "thumbnail": "https://i.ytimg.com/vi/eqiqQN1CCmM/mqdefault.jpg",
-      "channel": "Abhishek.Veeramalla"
-    },
-    {
-      "id": "v_zMSL-kTF8LE",
-      "concept": "\"AirDrop\" for Linux, Android, and Windows? #linux ",
-      "label": "\"AirDrop\" for Linux, Android, and Windows? #linux ",
-      "domain": "DevOps",
-      "group": "DevOps & Cloud",
-      "mastery": 0.8,
-      "type": "video",
-      "val": 5,
-      "thumbnail": "https://i.ytimg.com/vi/zMSL-kTF8LE/mqdefault.jpg",
-      "channel": "bashbunni"
-    },
-    {
-      "id": "v_NtS3gThkbw4",
-      "concept": "Abstract Algebra | General properties of groups.",
-      "label": "Abstract Algebra | General properties of groups.",
+      "id": "v_math_02",
+      "concept": "The Essence of Calculus",
+      "label": "The Essence of Calculus",
       "domain": "Mathematics",
       "group": "Mathematics",
-      "mastery": 0.8,
+      "mastery": 0.91,
       "type": "video",
       "val": 5,
+      "url": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+      "thumbnail": "https://i.ytimg.com/vi/WUvTyaaNkzM/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_math_03",
+      "concept": "Linear Algebra Foundations",
+      "label": "Linear Algebra Foundations",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.86,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "thumbnail": "https://i.ytimg.com/vi/fNk_zzaMoSs/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_math_04",
+      "concept": "Group Theory Intro",
+      "label": "Group Theory Intro",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.78,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=NtS3gThkbw4",
       "thumbnail": "https://i.ytimg.com/vi/NtS3gThkbw4/mqdefault.jpg",
       "channel": "Michael Penn"
     },
     {
-      "id": "v_nNOH-htvNTs",
-      "concept": "The Core Principle in Forensic Science",
-      "label": "The Core Principle in Forensic Science",
+      "id": "v_math_05",
+      "concept": "Fractals and Chaos",
+      "label": "Fractals and Chaos",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=ovJcsL7vyrk",
+      "thumbnail": "https://i.ytimg.com/vi/ovJcsL7vyrk/mqdefault.jpg",
+      "channel": "Veritasium"
+    },
+    {
+      "id": "v_math_06",
+      "concept": "Probability Intuition",
+      "label": "Probability Intuition",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.79,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=uzkc-qNVoOk",
+      "thumbnail": "https://i.ytimg.com/vi/uzkc-qNVoOk/mqdefault.jpg",
+      "channel": "StatQuest"
+    },
+    {
+      "id": "v_math_07",
+      "concept": "Bayes Theorem Explained",
+      "label": "Bayes Theorem Explained",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.74,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+      "thumbnail": "https://i.ytimg.com/vi/HZGCoVF3YvM/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_math_08",
+      "concept": "Eigenvalues and Eigenvectors",
+      "label": "Eigenvalues and Eigenvectors",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.83,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=PFDu9oVAE-g",
+      "thumbnail": "https://i.ytimg.com/vi/PFDu9oVAE-g/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_math_09",
+      "concept": "Combinatorics Essentials",
+      "label": "Combinatorics Essentials",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.68,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=8hly31xKli0",
+      "thumbnail": "https://i.ytimg.com/vi/8hly31xKli0/mqdefault.jpg",
+      "channel": "MIT OpenCourseWare"
+    },
+    {
+      "id": "v_math_10",
+      "concept": "Real Analysis Primer",
+      "label": "Real Analysis Primer",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.66,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=6A87kz4k6A4",
+      "thumbnail": "https://i.ytimg.com/vi/6A87kz4k6A4/mqdefault.jpg",
+      "channel": "MathTheBeautiful"
+    },
+    {
+      "id": "v_math_11",
+      "concept": "Number Theory Concepts",
+      "label": "Number Theory Concepts",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.71,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=Z8jCjZfQ9a4",
+      "thumbnail": "https://i.ytimg.com/vi/Z8jCjZfQ9a4/mqdefault.jpg",
+      "channel": "Michael Penn"
+    },
+    {
+      "id": "v_math_12",
+      "concept": "Complex Numbers Geometry",
+      "label": "Complex Numbers Geometry",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.7,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=5PcpBw5Hbwo",
+      "thumbnail": "https://i.ytimg.com/vi/5PcpBw5Hbwo/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_math_13",
+      "concept": "Differential Equations Intro",
+      "label": "Differential Equations Intro",
+      "domain": "Mathematics",
+      "group": "Mathematics",
+      "mastery": 0.76,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=p_di4Zn4wz4",
+      "thumbnail": "https://i.ytimg.com/vi/p_di4Zn4wz4/mqdefault.jpg",
+      "channel": "Khan Academy"
+    },
+    {
+      "id": "v_dev_01",
+      "concept": "GitOps and ArgoCD",
+      "label": "GitOps and ArgoCD",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.84,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=eqiqQN1CCmM",
+      "thumbnail": "https://i.ytimg.com/vi/eqiqQN1CCmM/mqdefault.jpg",
+      "channel": "Abhishek Veeramalla"
+    },
+    {
+      "id": "v_dev_02",
+      "concept": "Docker Containerization",
+      "label": "Docker Containerization",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.9,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "thumbnail": "https://i.ytimg.com/vi/fqMOX6JJhGo/mqdefault.jpg",
+      "channel": "TechWorld with Nana"
+    },
+    {
+      "id": "v_dev_03",
+      "concept": "Kubernetes Architecture",
+      "label": "Kubernetes Architecture",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.79,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/mqdefault.jpg",
+      "channel": "IBM Technology"
+    },
+    {
+      "id": "v_dev_04",
+      "concept": "Terraform Infrastructure",
+      "label": "Terraform Infrastructure",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.82,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=l5k1ai_GBN8",
+      "thumbnail": "https://i.ytimg.com/vi/l5k1ai_GBN8/mqdefault.jpg",
+      "channel": "HashiCorp"
+    },
+    {
+      "id": "v_dev_05",
+      "concept": "CI CD Pipeline Design",
+      "label": "CI CD Pipeline Design",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.83,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=scEDHsr3APg",
+      "thumbnail": "https://i.ytimg.com/vi/scEDHsr3APg/mqdefault.jpg",
+      "channel": "TechWorld with Nana"
+    },
+    {
+      "id": "v_dev_06",
+      "concept": "Linux AirDrop Alternative",
+      "label": "Linux AirDrop Alternative",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.73,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=zMSL-kTF8LE",
+      "thumbnail": "https://i.ytimg.com/vi/zMSL-kTF8LE/mqdefault.jpg",
+      "channel": "bashbunni"
+    },
+    {
+      "id": "v_dev_07",
+      "concept": "Helm Charts Fundamentals",
+      "label": "Helm Charts Fundamentals",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.68,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=-ykwb1d0DXU",
+      "thumbnail": "https://i.ytimg.com/vi/-ykwb1d0DXU/mqdefault.jpg",
+      "channel": "KodeKloud"
+    },
+    {
+      "id": "v_dev_08",
+      "concept": "Prometheus Monitoring",
+      "label": "Prometheus Monitoring",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.75,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=h4Sl21AKiDg",
+      "thumbnail": "https://i.ytimg.com/vi/h4Sl21AKiDg/mqdefault.jpg",
+      "channel": "TechWorld with Nana"
+    },
+    {
+      "id": "v_dev_09",
+      "concept": "Grafana Dashboards",
+      "label": "Grafana Dashboards",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.71,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=FQXxw6pu8aY",
+      "thumbnail": "https://i.ytimg.com/vi/FQXxw6pu8aY/mqdefault.jpg",
+      "channel": "Grafana"
+    },
+    {
+      "id": "v_dev_10",
+      "concept": "GitHub Actions Workflows",
+      "label": "GitHub Actions Workflows",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=R8_veQiYBjI",
+      "thumbnail": "https://i.ytimg.com/vi/R8_veQiYBjI/mqdefault.jpg",
+      "channel": "GitHub"
+    },
+    {
+      "id": "v_dev_11",
+      "concept": "Nginx Reverse Proxy",
+      "label": "Nginx Reverse Proxy",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=q8OleYuqntY",
+      "thumbnail": "https://i.ytimg.com/vi/q8OleYuqntY/mqdefault.jpg",
+      "channel": "freeCodeCamp.org"
+    },
+    {
+      "id": "v_dev_12",
+      "concept": "AWS IAM Basics",
+      "label": "AWS IAM Basics",
+      "domain": "DevOps",
+      "group": "DevOps & Cloud",
+      "mastery": 0.76,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=ulprqHHWlng",
+      "thumbnail": "https://i.ytimg.com/vi/ulprqHHWlng/mqdefault.jpg",
+      "channel": "AWS"
+    },
+    {
+      "id": "v_sys_01",
+      "concept": "Digital Logic Design",
+      "label": "Digital Logic Design",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.82,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=S5anrrOXV3M",
+      "thumbnail": "https://i.ytimg.com/vi/S5anrrOXV3M/mqdefault.jpg",
+      "channel": "Ross Mcgowan"
+    },
+    {
+      "id": "v_sys_02",
+      "concept": "Memory Management in C",
+      "label": "Memory Management in C",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.9,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=5OJRqkYbK-4",
+      "thumbnail": "https://i.ytimg.com/vi/5OJRqkYbK-4/mqdefault.jpg",
+      "channel": "The Cherno"
+    },
+    {
+      "id": "v_sys_03",
+      "concept": "Linux Kernel Internals",
+      "label": "Linux Kernel Internals",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.79,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=f2vFvW90qLI",
+      "thumbnail": "https://i.ytimg.com/vi/f2vFvW90qLI/mqdefault.jpg",
+      "channel": "Nixie Pixel"
+    },
+    {
+      "id": "v_sys_04",
+      "concept": "Operating System Scheduling",
+      "label": "Operating System Scheduling",
       "domain": "Systems",
       "group": "Systems Programming",
       "mastery": 0.8,
       "type": "video",
       "val": 5,
+      "url": "https://www.youtube.com/watch?v=vX7An30zN94",
+      "thumbnail": "https://i.ytimg.com/vi/vX7An30zN94/mqdefault.jpg",
+      "channel": "Neso Academy"
+    },
+    {
+      "id": "v_sys_05",
+      "concept": "Forensic Data Analysis",
+      "label": "Forensic Data Analysis",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.81,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=nNOH-htvNTs",
       "thumbnail": "https://i.ytimg.com/vi/nNOH-htvNTs/mqdefault.jpg",
       "channel": "The Cyber Mentor"
     },
     {
-      "id": "v_S5anrrOXV3M",
-      "concept": "Design Your Own Computer From Scratch",
-      "label": "Design Your Own Computer From Scratch",
+      "id": "v_sys_06",
+      "concept": "Computer Architecture Basics",
+      "label": "Computer Architecture Basics",
       "domain": "Systems",
       "group": "Systems Programming",
+      "mastery": 0.74,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=Z5JC9Ve1sfI",
+      "thumbnail": "https://i.ytimg.com/vi/Z5JC9Ve1sfI/mqdefault.jpg",
+      "channel": "Ben Eater"
+    },
+    {
+      "id": "v_sys_07",
+      "concept": "Threads and Concurrency",
+      "label": "Threads and Concurrency",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=9RhoqjY94mM",
+      "thumbnail": "https://i.ytimg.com/vi/9RhoqjY94mM/mqdefault.jpg",
+      "channel": "Computerphile"
+    },
+    {
+      "id": "v_sys_08",
+      "concept": "TCP IP Networking",
+      "label": "TCP IP Networking",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=qiQR5rTSshw",
+      "thumbnail": "https://i.ytimg.com/vi/qiQR5rTSshw/mqdefault.jpg",
+      "channel": "Practical Networking"
+    },
+    {
+      "id": "v_sys_09",
+      "concept": "Virtual Memory Explained",
+      "label": "Virtual Memory Explained",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.75,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=qcBIvnQt0Bw",
+      "thumbnail": "https://i.ytimg.com/vi/qcBIvnQt0Bw/mqdefault.jpg",
+      "channel": "Neso Academy"
+    },
+    {
+      "id": "v_sys_10",
+      "concept": "File Systems Design",
+      "label": "File Systems Design",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.7,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=KN8YgJnShPM",
+      "thumbnail": "https://i.ytimg.com/vi/KN8YgJnShPM/mqdefault.jpg",
+      "channel": "CMU"
+    },
+    {
+      "id": "v_sys_11",
+      "concept": "Assembly Language Intro",
+      "label": "Assembly Language Intro",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.69,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=75gBFiFtAb8",
+      "thumbnail": "https://i.ytimg.com/vi/75gBFiFtAb8/mqdefault.jpg",
+      "channel": "Derek Banas"
+    },
+    {
+      "id": "v_sys_12",
+      "concept": "Reverse Engineering Basics",
+      "label": "Reverse Engineering Basics",
+      "domain": "Systems",
+      "group": "Systems Programming",
+      "mastery": 0.73,
+      "type": "video",
+      "val": 5,
+      "url": "https://www.youtube.com/watch?v=3ntP4V3L4wE",
+      "thumbnail": "https://i.ytimg.com/vi/3ntP4V3L4wE/mqdefault.jpg",
+      "channel": "LiveOverflow"
+    },
+    {
+      "id": "topic_ai_machine_learning",
+      "concept": "AI & Machine Learning",
+      "label": "AI & Machine Learning",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.1,
+      "type": "topic",
+      "val": 18
+    },
+    {
+      "id": "topic_web_development",
+      "concept": "Web Development",
+      "label": "Web Development",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.3,
+      "type": "topic",
+      "val": 16
+    },
+    {
+      "id": "topic_cybersecurity",
+      "concept": "Cybersecurity",
+      "label": "Cybersecurity",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.2,
+      "type": "topic",
+      "val": 15
+    },
+    {
+      "id": "v_ai_01",
+      "concept": "Neural Networks Part 1",
+      "label": "Neural Networks Part 1",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.85,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=aircAruvnKk",
+      "thumbnail": "https://i.ytimg.com/vi/aircAruvnKk/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_ai_02",
+      "concept": "Gradient Descent",
+      "label": "Gradient Descent",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=IHZwWFHWa-w",
+      "thumbnail": "https://i.ytimg.com/vi/IHZwWFHWa-w/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_ai_03",
+      "concept": "Backpropagation Calculus",
+      "label": "Backpropagation Calculus",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.65,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=tIeHLnjs5U8",
+      "thumbnail": "https://i.ytimg.com/vi/tIeHLnjs5U8/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_ai_04",
+      "concept": "GPT Architecture Explained",
+      "label": "GPT Architecture",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
       "mastery": 0.8,
       "type": "video",
       "val": 5,
-      "thumbnail": "https://i.ytimg.com/vi/S5anrrOXV3M/mqdefault.jpg",
-      "channel": "Ross Mcgowan"
+      "url": "https://youtube.com/watch?v=b1mJGqkzzZA",
+      "thumbnail": "https://i.ytimg.com/vi/b1mJGqkzzZA/mqdefault.jpg",
+      "channel": "Andrej Karpathy"
+    },
+    {
+      "id": "v_ai_05",
+      "concept": "Transformers from Scratch",
+      "label": "Transformers from Scratch",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.78,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=kCc8FmEb1nY",
+      "thumbnail": "https://i.ytimg.com/vi/kCc8FmEb1nY/mqdefault.jpg",
+      "channel": "Andrej Karpathy"
+    },
+    {
+      "id": "v_ai_06",
+      "concept": "Attention Is All You Need",
+      "label": "Attention Mechanism",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=iDulhoQ2pro",
+      "thumbnail": "https://i.ytimg.com/vi/iDulhoQ2pro/mqdefault.jpg",
+      "channel": "Yannic Kilcher"
+    },
+    {
+      "id": "v_ai_07",
+      "concept": "GANs Explained",
+      "label": "GANs",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.6,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=8L11aMN5KY8",
+      "thumbnail": "https://i.ytimg.com/vi/8L11aMN5KY8/mqdefault.jpg",
+      "channel": "Computerphile"
+    },
+    {
+      "id": "v_ai_08",
+      "concept": "Convolutional Neural Networks",
+      "label": "CNNs",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.88,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=FmpDIaiMIkc",
+      "thumbnail": "https://i.ytimg.com/vi/FmpDIaiMIkc/mqdefault.jpg",
+      "channel": "Lex Fridman"
+    },
+    {
+      "id": "v_ai_09",
+      "concept": "Reinforcement Learning",
+      "label": "Reinforcement Learning",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.71,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=JgvyzIkgxF0",
+      "thumbnail": "https://i.ytimg.com/vi/JgvyzIkgxF0/mqdefault.jpg",
+      "channel": "DeepMind"
+    },
+    {
+      "id": "v_ai_10",
+      "concept": "Diffusion Models",
+      "label": "Diffusion Models",
+      "domain": "Artificial Intelligence",
+      "group": "AI & Machine Learning",
+      "mastery": 0.66,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=yTAMrHVG1ew",
+      "thumbnail": "https://i.ytimg.com/vi/yTAMrHVG1ew/mqdefault.jpg",
+      "channel": "AssemblyAI"
+    },
+    {
+      "id": "v_web_01",
+      "concept": "React in 100 Seconds",
+      "label": "React Basics",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.9,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=Tn6-PIqc4UM",
+      "thumbnail": "https://i.ytimg.com/vi/Tn6-PIqc4UM/mqdefault.jpg",
+      "channel": "Fireship"
+    },
+    {
+      "id": "v_web_02",
+      "concept": "Next.js 14 Full Course",
+      "label": "Next.js 14",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.82,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=wm5gMKuwSYk",
+      "thumbnail": "https://i.ytimg.com/vi/wm5gMKuwSYk/mqdefault.jpg",
+      "channel": "JavaScript Mastery"
+    },
+    {
+      "id": "v_web_03",
+      "concept": "Tailwind CSS Crash Course",
+      "label": "Tailwind CSS",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.85,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=UBOj6rqRUME",
+      "thumbnail": "https://i.ytimg.com/vi/UBOj6rqRUME/mqdefault.jpg",
+      "channel": "Traversy Media"
+    },
+    {
+      "id": "v_web_04",
+      "concept": "TypeScript in 50 Minutes",
+      "label": "TypeScript",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=BwuLxPH8IDs",
+      "thumbnail": "https://i.ytimg.com/vi/BwuLxPH8IDs/mqdefault.jpg",
+      "channel": "Programming with Mosh"
+    },
+    {
+      "id": "v_web_05",
+      "concept": "Redux Toolkit Tutorial",
+      "label": "Redux Toolkit",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.72,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=bbkbuqVR2nU",
+      "thumbnail": "https://i.ytimg.com/vi/bbkbuqVR2nU/mqdefault.jpg",
+      "channel": "Dave Gray"
+    },
+    {
+      "id": "v_web_06",
+      "concept": "GraphQL vs REST",
+      "label": "GraphQL vs REST",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.88,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=yWPe_Pb8XkU",
+      "thumbnail": "https://i.ytimg.com/vi/yWPe_Pb8XkU/mqdefault.jpg",
+      "channel": "Web Dev Simplified"
+    },
+    {
+      "id": "v_web_07",
+      "concept": "Node.js Event Loop",
+      "label": "Node.js Architecture",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.68,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=PNa9OMajw9w",
+      "thumbnail": "https://i.ytimg.com/vi/PNa9OMajw9w/mqdefault.jpg",
+      "channel": "Philip Roberts"
+    },
+    {
+      "id": "v_web_08",
+      "concept": "Docker Configuration for Web",
+      "label": "Dockerize Web Apps",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.81,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=pTFZFxd4hOI",
+      "thumbnail": "https://i.ytimg.com/vi/pTFZFxd4hOI/mqdefault.jpg",
+      "channel": "TechWorld with Nana"
+    },
+    {
+      "id": "v_web_09",
+      "concept": "Server Actions Next.js",
+      "label": "Server Actions",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.73,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=dDpZfOQBMaU",
+      "thumbnail": "https://i.ytimg.com/vi/dDpZfOQBMaU/mqdefault.jpg",
+      "channel": "Theo - t3.gg"
+    },
+    {
+      "id": "v_web_10",
+      "concept": "Modern CSS Layouts",
+      "label": "CSS Grid & Flexbox",
+      "domain": "WebDev",
+      "group": "Web Development",
+      "mastery": 0.87,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=qm0IfG1GyZU",
+      "thumbnail": "https://i.ytimg.com/vi/qm0IfG1GyZU/mqdefault.jpg",
+      "channel": "Kevin Powell"
+    },
+    {
+      "id": "v_sec_01",
+      "concept": "OWASP Top 10",
+      "label": "OWASP Security",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.92,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=2Tso0W4d41M",
+      "thumbnail": "https://i.ytimg.com/vi/2Tso0W4d41M/mqdefault.jpg",
+      "channel": "F5"
+    },
+    {
+      "id": "v_sec_02",
+      "concept": "Cross-site Scripting (XSS)",
+      "label": "XSS Attack",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.86,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=EoaDgUgS6QA",
+      "thumbnail": "https://i.ytimg.com/vi/EoaDgUgS6QA/mqdefault.jpg",
+      "channel": "PwnFunction"
+    },
+    {
+      "id": "v_sec_03",
+      "concept": "SQL Injection Explanation",
+      "label": "SQLi",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.89,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=ciNHn38eyy4",
+      "thumbnail": "https://i.ytimg.com/vi/ciNHn38eyy4/mqdefault.jpg",
+      "channel": "Computerphile"
+    },
+    {
+      "id": "v_sec_04",
+      "concept": "Burp Suite Tutorial",
+      "label": "Burp Suite",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=3Kq1MIfTWCE",
+      "thumbnail": "https://i.ytimg.com/vi/3Kq1MIfTWCE/mqdefault.jpg",
+      "channel": "The Cyber Mentor"
+    },
+    {
+      "id": "v_sec_05",
+      "concept": "Public Key Cryptography",
+      "label": "RSA & PKI",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.82,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=GSIDS_lvRv4",
+      "thumbnail": "https://i.ytimg.com/vi/GSIDS_lvRv4/mqdefault.jpg",
+      "channel": "Computerphile"
+    },
+    {
+      "id": "v_sec_06",
+      "concept": "Zero Trust Architecture",
+      "label": "Zero Trust Intro",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=HivP0hIT3lY",
+      "thumbnail": "https://i.ytimg.com/vi/HivP0hIT3lY/mqdefault.jpg",
+      "channel": "IBM Technology"
+    },
+    {
+      "id": "v_sec_07",
+      "concept": "Man in the Middle Attacks",
+      "label": "MITM",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.88,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=-vYEOO-qmdg",
+      "thumbnail": "https://i.ytimg.com/vi/-vYEOO-qmdg/mqdefault.jpg",
+      "channel": "David Bombal"
+    },
+    {
+      "id": "v_sec_08",
+      "concept": "Nmap Port Scanning",
+      "label": "Nmap Basics",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.75,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=Hk-21cqB5Ck",
+      "thumbnail": "https://i.ytimg.com/vi/Hk-21cqB5Ck/mqdefault.jpg",
+      "channel": "NetworkChuck"
+    },
+    {
+      "id": "v_sec_09",
+      "concept": "Buffer Overflow Explained",
+      "label": "Buffer Overflow",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.69,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=1S0aBV-Waeo",
+      "thumbnail": "https://i.ytimg.com/vi/1S0aBV-Waeo/mqdefault.jpg",
+      "channel": "LiveOverflow"
+    },
+    {
+      "id": "v_sec_10",
+      "concept": "Social Engineering",
+      "label": "Social Engineering",
+      "domain": "Security",
+      "group": "Cybersecurity",
+      "mastery": 0.91,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=vB2n_bE_D3o",
+      "thumbnail": "https://i.ytimg.com/vi/vB2n_bE_D3o/mqdefault.jpg",
+      "channel": "Mark Rober"
+    },
+    {
+      "id": "topic_blockchain",
+      "concept": "Blockchain & Web3",
+      "label": "Blockchain",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.4,
+      "type": "topic",
+      "val": 15
+    },
+    {
+      "id": "v_bc_01",
+      "concept": "Blockchain in 100 Seconds",
+      "label": "Blockchain Basics",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.85,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=yubzJw0uiE4",
+      "thumbnail": "https://i.ytimg.com/vi/yubzJw0uiE4/mqdefault.jpg",
+      "channel": "Fireship"
+    },
+    {
+      "id": "v_bc_02",
+      "concept": "Smart Contracts Explained",
+      "label": "Smart Contracts",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.8,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=ZE2HxTmxzEE",
+      "thumbnail": "https://i.ytimg.com/vi/ZE2HxTmxzEE/mqdefault.jpg",
+      "channel": "MIT OpenCourseWare"
+    },
+    {
+      "id": "v_bc_03",
+      "concept": "Bitcoin Cryptography",
+      "label": "Bitcoin Crypto",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.77,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=bBC-nXj3Ng4",
+      "thumbnail": "https://i.ytimg.com/vi/bBC-nXj3Ng4/mqdefault.jpg",
+      "channel": "3Blue1Brown"
+    },
+    {
+      "id": "v_bc_04",
+      "concept": "Ethereum Virtual Machine",
+      "label": "EVM Internals",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.65,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=kCswGz9naZg",
+      "thumbnail": "https://i.ytimg.com/vi/kCswGz9naZg/mqdefault.jpg",
+      "channel": "EatTheBlocks"
+    },
+    {
+      "id": "v_bc_05",
+      "concept": "Build a Web3 App",
+      "label": "Web3 dApp",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.81,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=Wn_Kb3MR_cU",
+      "thumbnail": "https://i.ytimg.com/vi/Wn_Kb3MR_cU/mqdefault.jpg",
+      "channel": "freeCodeCamp.org"
+    },
+    {
+      "id": "v_bc_06",
+      "concept": "Solidity Tutorial Full Course",
+      "label": "Solidity",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.7,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=ipwxYa-F1uY",
+      "thumbnail": "https://i.ytimg.com/vi/ipwxYa-F1uY/mqdefault.jpg",
+      "channel": "Patrick Collins"
+    },
+    {
+      "id": "v_bc_07",
+      "concept": "Zero Knowledge Proofs",
+      "label": "ZK-SNARKs",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.62,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=fOGdb1CTu5c",
+      "thumbnail": "https://i.ytimg.com/vi/fOGdb1CTu5c/mqdefault.jpg",
+      "channel": "Computerphile"
+    },
+    {
+      "id": "v_bc_08",
+      "concept": "DeFi Architecture",
+      "label": "DeFi Systems",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.74,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=17QRFlml4pA",
+      "thumbnail": "https://i.ytimg.com/vi/17QRFlml4pA/mqdefault.jpg",
+      "channel": "Finematics"
+    },
+    {
+      "id": "v_bc_09",
+      "concept": "Consensus Algorithms",
+      "label": "PoW vs PoS",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.88,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=x7E2gUusn5A",
+      "thumbnail": "https://i.ytimg.com/vi/x7E2gUusn5A/mqdefault.jpg",
+      "channel": "Simply Explained"
+    },
+    {
+      "id": "v_bc_10",
+      "concept": "Tokenomics",
+      "label": "Tokenomics",
+      "domain": "Web3",
+      "group": "Blockchain & Web3",
+      "mastery": 0.68,
+      "type": "video",
+      "val": 5,
+      "url": "https://youtube.com/watch?v=a_bM8nSg1pA",
+      "thumbnail": "https://i.ytimg.com/vi/a_bM8nSg1pA/mqdefault.jpg",
+      "channel": "Whiteboard Crypto"
     }
   ],
   "links": [
     {
       "source": "topic_algorithms_&_data_structures",
-      "target": "v_s3bnguhHttM",
-      "weight": 1.0
+      "target": "v_alg_01",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_02",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_03",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_04",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_05",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_06",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_07",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_08",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_09",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_10",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_11",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_12",
+      "weight": 1
+    },
+    {
+      "source": "topic_algorithms_&_data_structures",
+      "target": "v_alg_13",
+      "weight": 1
     },
     {
       "source": "topic_mathematics",
-      "target": "v_7p76yYMth5A",
-      "weight": 1.0
-    },
-    {
-      "source": "topic_devops_&_cloud",
-      "target": "v_eqiqQN1CCmM",
-      "weight": 1.0
-    },
-    {
-      "source": "topic_devops_&_cloud",
-      "target": "v_zMSL-kTF8LE",
-      "weight": 1.0
+      "target": "v_math_01",
+      "weight": 1
     },
     {
       "source": "topic_mathematics",
-      "target": "v_NtS3gThkbw4",
-      "weight": 1.0
+      "target": "v_math_02",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_03",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_04",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_05",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_06",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_07",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_08",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_09",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_10",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_11",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_12",
+      "weight": 1
+    },
+    {
+      "source": "topic_mathematics",
+      "target": "v_math_13",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_01",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_02",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_03",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_04",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_05",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_06",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_07",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_08",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_09",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_10",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_11",
+      "weight": 1
+    },
+    {
+      "source": "topic_devops_&_cloud",
+      "target": "v_dev_12",
+      "weight": 1
     },
     {
       "source": "topic_systems_programming",
-      "target": "v_nNOH-htvNTs",
-      "weight": 1.0
+      "target": "v_sys_01",
+      "weight": 1
     },
     {
       "source": "topic_systems_programming",
-      "target": "v_S5anrrOXV3M",
-      "weight": 1.0
+      "target": "v_sys_02",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_03",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_04",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_05",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_06",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_07",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_08",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_09",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_10",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_11",
+      "weight": 1
+    },
+    {
+      "source": "topic_systems_programming",
+      "target": "v_sys_12",
+      "weight": 1
+    },
+    {
+      "source": "v_alg_01",
+      "target": "v_alg_02",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_02",
+      "target": "v_alg_03",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_03",
+      "target": "v_alg_04",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_04",
+      "target": "v_alg_05",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_05",
+      "target": "v_alg_06",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_06",
+      "target": "v_alg_07",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_07",
+      "target": "v_alg_08",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_08",
+      "target": "v_alg_09",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_09",
+      "target": "v_alg_10",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_10",
+      "target": "v_alg_11",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_11",
+      "target": "v_alg_12",
+      "weight": 0.7
+    },
+    {
+      "source": "v_alg_12",
+      "target": "v_alg_13",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_01",
+      "target": "v_math_02",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_02",
+      "target": "v_math_03",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_03",
+      "target": "v_math_04",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_04",
+      "target": "v_math_05",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_05",
+      "target": "v_math_06",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_06",
+      "target": "v_math_07",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_07",
+      "target": "v_math_08",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_08",
+      "target": "v_math_09",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_09",
+      "target": "v_math_10",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_10",
+      "target": "v_math_11",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_11",
+      "target": "v_math_12",
+      "weight": 0.7
+    },
+    {
+      "source": "v_math_12",
+      "target": "v_math_13",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_01",
+      "target": "v_dev_02",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_02",
+      "target": "v_dev_03",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_03",
+      "target": "v_dev_04",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_04",
+      "target": "v_dev_05",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_05",
+      "target": "v_dev_06",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_06",
+      "target": "v_dev_07",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_07",
+      "target": "v_dev_08",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_08",
+      "target": "v_dev_09",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_09",
+      "target": "v_dev_10",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_10",
+      "target": "v_dev_11",
+      "weight": 0.7
+    },
+    {
+      "source": "v_dev_11",
+      "target": "v_dev_12",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_01",
+      "target": "v_sys_02",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_02",
+      "target": "v_sys_03",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_03",
+      "target": "v_sys_04",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_04",
+      "target": "v_sys_05",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_05",
+      "target": "v_sys_06",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_06",
+      "target": "v_sys_07",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_07",
+      "target": "v_sys_08",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_08",
+      "target": "v_sys_09",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_09",
+      "target": "v_sys_10",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_10",
+      "target": "v_sys_11",
+      "weight": 0.7
+    },
+    {
+      "source": "v_sys_11",
+      "target": "v_sys_12",
+      "weight": 0.7
+    },
+    {
+      "source": "topic_ai_machine_learning",
+      "target": "v_ai_01",
+      "weight": 1.2
+    },
+    {
+      "source": "v_ai_01",
+      "target": "v_ai_02",
+      "weight": 1
+    },
+    {
+      "source": "v_ai_02",
+      "target": "v_ai_03",
+      "weight": 1.1
+    },
+    {
+      "source": "v_ai_03",
+      "target": "v_ai_04",
+      "weight": 1.2
+    },
+    {
+      "source": "v_ai_04",
+      "target": "v_ai_05",
+      "weight": 1
+    },
+    {
+      "source": "v_ai_05",
+      "target": "v_ai_06",
+      "weight": 1.1
+    },
+    {
+      "source": "v_ai_06",
+      "target": "v_ai_07",
+      "weight": 0.8
+    },
+    {
+      "source": "v_ai_07",
+      "target": "v_ai_08",
+      "weight": 0.9
+    },
+    {
+      "source": "v_ai_08",
+      "target": "v_ai_09",
+      "weight": 0.8
+    },
+    {
+      "source": "v_ai_09",
+      "target": "v_ai_10",
+      "weight": 0.7
+    },
+    {
+      "source": "topic_web_development",
+      "target": "v_web_01",
+      "weight": 1.2
+    },
+    {
+      "source": "v_web_01",
+      "target": "v_web_02",
+      "weight": 1.1
+    },
+    {
+      "source": "v_web_02",
+      "target": "v_web_03",
+      "weight": 1
+    },
+    {
+      "source": "v_web_02",
+      "target": "v_web_04",
+      "weight": 1
+    },
+    {
+      "source": "v_web_01",
+      "target": "v_web_05",
+      "weight": 0.9
+    },
+    {
+      "source": "v_web_05",
+      "target": "v_web_06",
+      "weight": 0.8
+    },
+    {
+      "source": "v_web_06",
+      "target": "v_web_07",
+      "weight": 1.1
+    },
+    {
+      "source": "v_web_07",
+      "target": "v_web_08",
+      "weight": 1
+    },
+    {
+      "source": "v_web_02",
+      "target": "v_web_09",
+      "weight": 1.1
+    },
+    {
+      "source": "v_web_03",
+      "target": "v_web_10",
+      "weight": 1
+    },
+    {
+      "source": "topic_cybersecurity",
+      "target": "v_sec_01",
+      "weight": 1.4
+    },
+    {
+      "source": "v_sec_01",
+      "target": "v_sec_02",
+      "weight": 1.1
+    },
+    {
+      "source": "v_sec_02",
+      "target": "v_sec_03",
+      "weight": 1.1
+    },
+    {
+      "source": "v_sec_01",
+      "target": "v_sec_04",
+      "weight": 0.9
+    },
+    {
+      "source": "v_sec_04",
+      "target": "v_sec_05",
+      "weight": 0.8
+    },
+    {
+      "source": "v_sec_05",
+      "target": "v_sec_06",
+      "weight": 0.9
+    },
+    {
+      "source": "v_sec_02",
+      "target": "v_sec_07",
+      "weight": 1.2
+    },
+    {
+      "source": "v_sec_04",
+      "target": "v_sec_08",
+      "weight": 1
+    },
+    {
+      "source": "v_sec_08",
+      "target": "v_sec_09",
+      "weight": 0.8
+    },
+    {
+      "source": "v_sec_09",
+      "target": "v_sec_10",
+      "weight": 0.7
+    },
+    {
+      "source": "v_web_07",
+      "target": "v_sec_09",
+      "weight": 0.5
+    },
+    {
+      "source": "v_ai_04",
+      "target": "v_web_02",
+      "weight": 0.4
+    },
+    {
+      "source": "v_sec_03",
+      "target": "v_web_06",
+      "weight": 0.6
+    },
+    {
+      "source": "topic_blockchain",
+      "target": "v_bc_01",
+      "weight": 1.5
+    },
+    {
+      "source": "v_bc_01",
+      "target": "v_bc_02",
+      "weight": 1.1
+    },
+    {
+      "source": "v_bc_01",
+      "target": "v_bc_03",
+      "weight": 1.1
+    },
+    {
+      "source": "v_bc_02",
+      "target": "v_bc_04",
+      "weight": 1
+    },
+    {
+      "source": "v_bc_04",
+      "target": "v_bc_05",
+      "weight": 0.9
+    },
+    {
+      "source": "v_bc_02",
+      "target": "v_bc_06",
+      "weight": 1.2
+    },
+    {
+      "source": "v_bc_03",
+      "target": "v_bc_07",
+      "weight": 0.8
+    },
+    {
+      "source": "v_bc_06",
+      "target": "v_bc_08",
+      "weight": 0.9
+    },
+    {
+      "source": "v_bc_04",
+      "target": "v_bc_09",
+      "weight": 1
+    },
+    {
+      "source": "v_bc_08",
+      "target": "v_bc_10",
+      "weight": 1.1
+    },
+    {
+      "source": "v_sec_05",
+      "target": "v_bc_03",
+      "weight": 1.2
+    },
+    {
+      "source": "v_web_05",
+      "target": "v_bc_05",
+      "weight": 0.9
+    },
+    {
+      "source": "v_sec_02",
+      "target": "v_bc_08",
+      "weight": 0.6
     }
   ]
 }
