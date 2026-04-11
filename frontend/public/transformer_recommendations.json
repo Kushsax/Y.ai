@@ -1,0 +1,456 @@
+{
+  "engine": "Two-Stage Transformer RecSys",
+  "architecture": {
+    "stage_1": "SentenceTransformer (all-MiniLM-L6-v2) \u2014 384-dim embedding retrieval",
+    "stage_2": "Decomposable Linear Re-Ranker \u2014 5 signals \u00d7 learned weights",
+    "xai_ready": true,
+    "signals": [
+      "content_similarity",
+      "difficulty_fit",
+      "topic_diversity",
+      "graph_proximity",
+      "novelty"
+    ],
+    "weights": {
+      "content_similarity": 0.4,
+      "difficulty_fit": 0.2,
+      "topic_diversity": 0.15,
+      "graph_proximity": 0.15,
+      "novelty": 0.1
+    }
+  },
+  "user_interests": [
+    "machine learning and neural networks",
+    "algorithms and data structures",
+    "competitive programming",
+    "web development with React",
+    "mathematics and discrete math"
+  ],
+  "preferred_difficulty": 0.4,
+  "n_candidates_retrieved": 50,
+  "n_recommendations": 15,
+  "n_total_videos": 842,
+  "topic_labels": {
+    "0": "chemistry, class, shot",
+    "1": "algorithms, structures, data structures",
+    "2": "learning, deep learning, deep",
+    "3": "react, js, course",
+    "4": "design, interview, interviews",
+    "5": "python, web, framework",
+    "6": "js, backend, development",
+    "7": "market, stock, stock market",
+    "8": "tree, segment, trees",
+    "9": "physics, fundamental, gcse",
+    "10": "options, trading, option",
+    "11": "javascript, javascript tutorial, 00",
+    "12": "programming, language, programming language",
+    "13": "linear, algebra, algebra course",
+    "14": "source, plus, mentorship",
+    "15": "codeforces, solutions, contest",
+    "16": "economy, sign, ee",
+    "17": "docker, complete docker, containers",
+    "18": "probability, rule, overview",
+    "19": "calculus, lecture, 1st",
+    "20": "kubernetes, devops, architecture",
+    "21": "python, learn python, python course",
+    "22": "java, java course, java tutorial",
+    "23": "dynamic, dynamic programming, programming",
+    "24": "quantum, physics, feynman",
+    "25": "discrete, discrete mathematics, mathematics",
+    "26": "competitive, competitive programming, programming",
+    "27": "finance, quant, quantitative",
+    "28": "number, number theory, math"
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "title": "Neural Networks Explained in 5 minutes",
+      "channel": "IBM Technology",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.3198196434187317,
+      "url": "https://youtube.com/watch?v=jmmW0F0biz0",
+      "final_score": 0.7312,
+      "signals": {
+        "content_similarity": 0.5291,
+        "difficulty_fit": 0.8396,
+        "topic_diversity": 1.0,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2116,
+        "difficulty_fit": 0.1679,
+        "topic_diversity": 0.15,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area; closely related to topics you've already explored"
+    },
+    {
+      "rank": 2,
+      "title": "Discrete Mathematics Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "topic": 25,
+      "topic_label": "discrete, discrete mathematics, mathematics",
+      "difficulty": 0.4270348364985047,
+      "url": "https://youtube.com/watch?v=G9JxuWk7BDA",
+      "final_score": 0.729,
+      "signals": {
+        "content_similarity": 0.5352,
+        "difficulty_fit": 0.9459,
+        "topic_diversity": 1.0,
+        "graph_proximity": 0.5052,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2141,
+        "difficulty_fit": 0.1892,
+        "topic_diversity": 0.15,
+        "graph_proximity": 0.0758,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area"
+    },
+    {
+      "rank": 3,
+      "title": "Linear Algebra - Math for Machine Learning",
+      "channel": "Weights & Biases",
+      "topic": 13,
+      "topic_label": "linear, algebra, algebra course",
+      "difficulty": 0.3602151924884678,
+      "url": "https://youtube.com/watch?v=uZeDTwWcnuY",
+      "final_score": 0.7174,
+      "signals": {
+        "content_similarity": 0.4548,
+        "difficulty_fit": 0.9204,
+        "topic_diversity": 1.0,
+        "graph_proximity": 0.676,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1819,
+        "difficulty_fit": 0.1841,
+        "topic_diversity": 0.15,
+        "graph_proximity": 0.1014,
+        "novelty": 0.1
+      },
+      "dominant_signal": "difficulty_fit",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area; closely related to topics you've already explored"
+    },
+    {
+      "rank": 4,
+      "title": "Complete C++ STL in 1 Video | Time Complexity and Notes",
+      "channel": "take U forward",
+      "topic": 14,
+      "topic_label": "source, plus, mentorship",
+      "difficulty": 0.3762343111433638,
+      "url": "https://youtube.com/watch?v=RRVYpIET_RU",
+      "final_score": 0.703,
+      "signals": {
+        "content_similarity": 0.536,
+        "difficulty_fit": 0.9525,
+        "topic_diversity": 1.0,
+        "graph_proximity": 0.3204,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2144,
+        "difficulty_fit": 0.1905,
+        "topic_diversity": 0.15,
+        "graph_proximity": 0.0481,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area"
+    },
+    {
+      "rank": 5,
+      "title": "TREE | BASIC TERMINOLOGIES | Discrete Mathematics | Lecture 01 | All University | Pradeep Giri Sir",
+      "channel": "Pradeep Giri Academy",
+      "topic": 25,
+      "topic_label": "discrete, discrete mathematics, mathematics",
+      "difficulty": 0.4100758804577917,
+      "url": "https://youtube.com/watch?v=jf4rRlu8UZA",
+      "final_score": 0.6892,
+      "signals": {
+        "content_similarity": 0.4721,
+        "difficulty_fit": 0.9798,
+        "topic_diversity": 0.8571,
+        "graph_proximity": 0.5052,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1888,
+        "difficulty_fit": 0.196,
+        "topic_diversity": 0.1286,
+        "graph_proximity": 0.0758,
+        "novelty": 0.1
+      },
+      "dominant_signal": "difficulty_fit",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area"
+    },
+    {
+      "rank": 6,
+      "title": "Lecture 1 | Machine Learning (Stanford)",
+      "channel": "Stanford",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.3316794503723507,
+      "url": "https://youtube.com/watch?v=UzxYlbK2c7E",
+      "final_score": 0.6883,
+      "signals": {
+        "content_similarity": 0.5038,
+        "difficulty_fit": 0.8634,
+        "topic_diversity": 0.75,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2015,
+        "difficulty_fit": 0.1727,
+        "topic_diversity": 0.1125,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area; closely related to topics you've already explored"
+    },
+    {
+      "rank": 7,
+      "title": "1. Artificial Intelligence and Machine Learning",
+      "channel": "MIT OpenCourseWare",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.3808892440923593,
+      "url": "https://youtube.com/watch?v=t4K6lney7Zw",
+      "final_score": 0.6797,
+      "signals": {
+        "content_similarity": 0.5269,
+        "difficulty_fit": 0.9618,
+        "topic_diversity": 0.5,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2108,
+        "difficulty_fit": 0.1924,
+        "topic_diversity": 0.075,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 8,
+      "title": "Lecture 1 - Propositional Logic",
+      "channel": "nptelhrd",
+      "topic": 25,
+      "topic_label": "discrete, discrete mathematics, mathematics",
+      "difficulty": 0.3266282296641998,
+      "url": "https://youtube.com/watch?v=xlUFkMKSB3Y",
+      "final_score": 0.6793,
+      "signals": {
+        "content_similarity": 0.486,
+        "difficulty_fit": 0.8533,
+        "topic_diversity": 0.9231,
+        "graph_proximity": 0.5052,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1944,
+        "difficulty_fit": 0.1707,
+        "topic_diversity": 0.1385,
+        "graph_proximity": 0.0758,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area"
+    },
+    {
+      "rank": 9,
+      "title": "CS50x 2026 - Artificial Intelligence",
+      "channel": "CS50",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.4407483961112888,
+      "url": "https://youtube.com/watch?v=-9bo8HlSxwQ",
+      "final_score": 0.6774,
+      "signals": {
+        "content_similarity": 0.4915,
+        "difficulty_fit": 0.9185,
+        "topic_diversity": 0.6364,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1966,
+        "difficulty_fit": 0.1837,
+        "topic_diversity": 0.0955,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 10,
+      "title": "Introduction to Logic - Logic - Discrete Mathematics",
+      "channel": "Ekeeda",
+      "topic": 25,
+      "topic_label": "discrete, discrete mathematics, mathematics",
+      "difficulty": 0.3842910233658784,
+      "url": "https://youtube.com/watch?v=yGC1weQ1n2o",
+      "final_score": 0.675,
+      "signals": {
+        "content_similarity": 0.4691,
+        "difficulty_fit": 0.9686,
+        "topic_diversity": 0.7857,
+        "graph_proximity": 0.5052,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1876,
+        "difficulty_fit": 0.1937,
+        "topic_diversity": 0.1179,
+        "graph_proximity": 0.0758,
+        "novelty": 0.1
+      },
+      "dominant_signal": "difficulty_fit",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; introduces a fresh topic area"
+    },
+    {
+      "rank": 11,
+      "title": "Complete Machine Learning In 6 Hours| Krish Naik",
+      "channel": "Krish Naik",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.3297369418202094,
+      "url": "https://youtube.com/watch?v=JxgmHe2NyeY",
+      "final_score": 0.6733,
+      "signals": {
+        "content_similarity": 0.4994,
+        "difficulty_fit": 0.8595,
+        "topic_diversity": 0.6667,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1997,
+        "difficulty_fit": 0.1719,
+        "topic_diversity": 0.1,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 12,
+      "title": "The Complete Machine Learning Roadmap",
+      "channel": "Programming with Mosh",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.414439031045331,
+      "url": "https://youtube.com/watch?v=7IgVGSaQPaw",
+      "final_score": 0.6577,
+      "signals": {
+        "content_similarity": 0.4671,
+        "difficulty_fit": 0.9711,
+        "topic_diversity": 0.5,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1868,
+        "difficulty_fit": 0.1942,
+        "topic_diversity": 0.075,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "difficulty_fit",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 13,
+      "title": "\ud83d\udd34 GUIDE for COMPETITIVE PROGRAMMING | RESOURCES | EXCEL YOURSELF",
+      "channel": "take U forward",
+      "topic": 26,
+      "topic_label": "competitive, competitive programming, programming",
+      "difficulty": 0.2809208263634932,
+      "url": "https://youtube.com/watch?v=zZOQVLll9u4",
+      "final_score": 0.6514,
+      "signals": {
+        "content_similarity": 0.5202,
+        "difficulty_fit": 0.7618,
+        "topic_diversity": 0.6667,
+        "graph_proximity": 0.6062,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.2081,
+        "difficulty_fit": 0.1524,
+        "topic_diversity": 0.1,
+        "graph_proximity": 0.0909,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 14,
+      "title": "Lecture 10 - Introduction to Neural Networks | Stanford CS229: Machine Learning (Autumn 2018)",
+      "channel": "Stanford Online",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.2717193964391952,
+      "url": "https://youtube.com/watch?v=MfIjxPh6Pys",
+      "final_score": 0.64,
+      "signals": {
+        "content_similarity": 0.4831,
+        "difficulty_fit": 0.7434,
+        "topic_diversity": 0.6429,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1933,
+        "difficulty_fit": 0.1487,
+        "topic_diversity": 0.0964,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "content_similarity",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    },
+    {
+      "rank": 15,
+      "title": "All Machine Learning algorithms explained in 17 min",
+      "channel": "Infinite Codes",
+      "topic": 2,
+      "topic_label": "learning, deep learning, deep",
+      "difficulty": 0.3733147734163811,
+      "url": "https://youtube.com/watch?v=E0Hmnixke2g",
+      "final_score": 0.6353,
+      "signals": {
+        "content_similarity": 0.4609,
+        "difficulty_fit": 0.9466,
+        "topic_diversity": 0.4,
+        "graph_proximity": 0.6776,
+        "novelty": 1.0
+      },
+      "attribution": {
+        "content_similarity": 0.1844,
+        "difficulty_fit": 0.1893,
+        "topic_diversity": 0.06,
+        "graph_proximity": 0.1016,
+        "novelty": 0.1
+      },
+      "dominant_signal": "difficulty_fit",
+      "explanation": "Aligns with your current study topics; difficulty level is ideal for your current stage; closely related to topics you've already explored"
+    }
+  ]
+}

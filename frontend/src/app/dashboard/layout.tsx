@@ -5,10 +5,11 @@ import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { href: "/dashboard", label: "DASHBOARD" },
+  { href: "/dashboard/ml-models", label: "ML MODELS" },
+  { href: "/dashboard/adaptive-engine", label: "ADAPTIVE ENGINE" },
+  { href: "/dashboard/topic-ranking", label: "TOPIC RANKING" },
   { href: "/dashboard/recommendations", label: "RECOMMENDATIONS" },
   { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
-  { href: "/dashboard/whatif", label: "WHAT-IF" },
-  { href: "/dashboard/compare", label: "COMPARE" },
 ];
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {

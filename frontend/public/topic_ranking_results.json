@@ -1,0 +1,68 @@
+{
+  "model": "LambdaMART (GradientBoosting)",
+  "accuracy": 91.75,
+  "auc_roc": 0.9581,
+  "features": [
+    "user_interest_profile",
+    "topic_similarity_score",
+    "historical_engagement",
+    "difficulty_match",
+    "concept_mastery_level",
+    "diversity_score"
+  ],
+  "feature_importance": {
+    "user_interest_profile": 0.6359,
+    "topic_similarity_score": 0.2094,
+    "historical_engagement": 0.0983,
+    "difficulty_match": 0.0365,
+    "concept_mastery_level": 0.0128,
+    "diversity_score": 0.0072
+  },
+  "sample_predictions": [
+    {
+      "user_interest_profile": -0.252,
+      "topic_similarity_score": -0.539,
+      "historical_engagement": -1.0,
+      "difficulty_match": -0.652,
+      "concept_mastery_level": 0.173,
+      "diversity_score": 0.157,
+      "relevance_score": 0.0192
+    },
+    {
+      "user_interest_profile": 0.439,
+      "topic_similarity_score": 0.269,
+      "historical_engagement": 0.211,
+      "difficulty_match": -0.79,
+      "concept_mastery_level": -0.309,
+      "diversity_score": 0.529,
+      "relevance_score": 0.9239
+    },
+    {
+      "user_interest_profile": 0.037,
+      "topic_similarity_score": -0.187,
+      "historical_engagement": -0.007,
+      "difficulty_match": -0.352,
+      "concept_mastery_level": 0.026,
+      "diversity_score": 0.87,
+      "relevance_score": 0.0316
+    },
+    {
+      "user_interest_profile": 1.0,
+      "topic_similarity_score": 0.547,
+      "historical_engagement": 0.019,
+      "difficulty_match": -0.988,
+      "concept_mastery_level": 0.281,
+      "diversity_score": 0.892,
+      "relevance_score": 0.954
+    },
+    {
+      "user_interest_profile": 0.248,
+      "topic_similarity_score": 0.341,
+      "historical_engagement": 0.742,
+      "difficulty_match": -0.638,
+      "concept_mastery_level": 0.147,
+      "diversity_score": 0.757,
+      "relevance_score": 0.9837
+    }
+  ]
+}

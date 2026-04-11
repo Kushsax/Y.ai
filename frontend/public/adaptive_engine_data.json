@@ -1,0 +1,166 @@
+{
+  "engine": "Adaptive Learning Engine",
+  "modules": [
+    {
+      "name": "Knowledge Graph",
+      "nodes": 871,
+      "edges": 904,
+      "topics": 29
+    },
+    {
+      "name": "Node2Vec Embeddings",
+      "dimensions": 64,
+      "walks": 174200
+    },
+    {
+      "name": "Difficulty Estimation",
+      "videos_scored": 842,
+      "mean": 0.313,
+      "std": 0.176
+    },
+    {
+      "name": "Mastery GRU",
+      "users": 500,
+      "interactions": 22312,
+      "best_auc": 0.6745
+    },
+    {
+      "name": "Mastery Propagation",
+      "decay_alpha": 0.3
+    },
+    {
+      "name": "ZPD Recommender",
+      "zpd_range": "0.1-0.4"
+    }
+  ],
+  "difficulty_distribution": {
+    "easy": 444,
+    "medium": 332,
+    "hard": 59,
+    "expert": 7
+  },
+  "sample_recommendations": [
+    {
+      "title": "C++ Tutorial for Beginners - Learn C++ in 1 Hour",
+      "topic": 14,
+      "difficulty": 0.0,
+      "channel": "Programming with Mosh"
+    },
+    {
+      "title": "C++ FULL COURSE For Beginners (Learn C++ in 10 hours)",
+      "topic": 14,
+      "difficulty": 0.004,
+      "channel": "CodeBeauty"
+    },
+    {
+      "title": "Rust Tutorial #1 - Introduction To Rust Programming",
+      "topic": 12,
+      "difficulty": 0.007,
+      "channel": "Tech With Tim"
+    },
+    {
+      "title": "W3Schools Rust Tutorial in 1 Hour | Learn RUST Programming using W3Sch",
+      "topic": 12,
+      "difficulty": 0.009,
+      "channel": "Learn with W3Schools"
+    },
+    {
+      "title": "Dynamic Programming | Introduction",
+      "topic": 23,
+      "difficulty": 0.01,
+      "channel": "Aditya Verma"
+    },
+    {
+      "title": "Python Django Full Course for Beginners | Complete All-in-One Tutorial",
+      "topic": 5,
+      "difficulty": 0.014,
+      "channel": "Dave Gray"
+    },
+    {
+      "title": "Learn React JS - Full Beginner\u2019s Tutorial & Practice Projects",
+      "topic": 3,
+      "difficulty": 0.017,
+      "channel": "freeCodeCamp.org"
+    },
+    {
+      "title": "Dynamic Programming",
+      "topic": 23,
+      "difficulty": 0.017,
+      "channel": "Dr. Harish Garg"
+    },
+    {
+      "title": "Learn JavaScript - Full Course for Beginners",
+      "topic": 11,
+      "difficulty": 0.023,
+      "channel": "freeCodeCamp.org and Beau Carnes"
+    },
+    {
+      "title": "Python for Beginners \u2013 Full Course [Programming Tutorial]",
+      "topic": 21,
+      "difficulty": 0.026,
+      "channel": "freeCodeCamp.org and Beau Carnes"
+    }
+  ],
+  "top_difficult": [
+    {
+      "title": "MIT Just Found The Cause Of The AI Bubble",
+      "topic": 2,
+      "difficulty": 1.0,
+      "channel": "Economics Explained"
+    },
+    {
+      "title": "Become PRO at Backend and System Design",
+      "topic": 4,
+      "difficulty": 0.919,
+      "channel": "Piyush Garg"
+    },
+    {
+      "title": "6. Behavioral Genetics I",
+      "topic": 0,
+      "difficulty": 0.889,
+      "channel": "Stanford"
+    },
+    {
+      "title": "My $75K YouTube Shorts System - Full Course In 19 Minutes (Copy My 800",
+      "topic": 26,
+      "difficulty": 0.888,
+      "channel": "E'Calm"
+    },
+    {
+      "title": "Everything You Need to Become a Quant in 31 Minutes",
+      "topic": 14,
+      "difficulty": 0.852,
+      "channel": "Aman Manazir"
+    },
+    {
+      "title": "Robert Sapolsky: The Biology of Humans at Our Best and Worst",
+      "topic": 0,
+      "difficulty": 0.817,
+      "channel": "Stanford Iranian Studies Program"
+    },
+    {
+      "title": "What is Abstract Algebra?  (Modern Algebra)",
+      "topic": 25,
+      "difficulty": 0.802,
+      "channel": "Socratica"
+    },
+    {
+      "title": "What is Freezing Point, Melting Point and Boiling Point? | Chemistry L",
+      "topic": 0,
+      "difficulty": 0.797,
+      "channel": "Peekaboo Kidz"
+    },
+    {
+      "title": "Choosing a Database for Systems Design: All you need to know in one vi",
+      "topic": 4,
+      "difficulty": 0.787,
+      "channel": "Jordan has no life"
+    },
+    {
+      "title": "Complete CLASS 11 ZOOLOGY in One Shot! | The FULL Revision You Need! \ud83c\udfaf",
+      "topic": 0,
+      "difficulty": 0.785,
+      "channel": "ALLEN NEET"
+    }
+  ]
+}
