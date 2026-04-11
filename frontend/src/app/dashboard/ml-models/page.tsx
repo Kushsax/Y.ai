@@ -189,14 +189,6 @@ export default function MLModelsPage() {
               onClick={() => setExpandedId(isExpanded ? null : model.id)}
             >
               <div style={{ display: "flex", alignItems: "start", gap: "16px" }}>
-                {/* Icon */}
-                <div style={{
-                  width: "48px", height: "48px", display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "1.5rem", background: `${model.color}15`, borderRadius: "var(--radius-md)", flexShrink: 0
-                }}>
-                  {model.icon}
-                </div>
-
                 {/* Content */}
                 <div style={{ flex: 1 }}>
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>

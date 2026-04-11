@@ -45,19 +45,18 @@ interface RecSysData {
 }
 
 const SIGNAL_META: Record<string, { label: string; icon: string; color: string; desc: string }> = {
-  content_similarity: { label: "Content Match", icon: "🎯", color: "#d4af37", desc: "How well content matches your interests" },
-  difficulty_fit: { label: "Difficulty Fit", icon: "📊", color: "#3b82f6", desc: "How appropriate the difficulty level is" },
-  topic_diversity: { label: "Topic Diversity", icon: "🌿", color: "#10b981", desc: "Reward for exploring new topic areas" },
-  graph_proximity: { label: "Graph Proximity", icon: "🔗", color: "#8b5cf6", desc: "Closeness in the knowledge graph" },
-  novelty: { label: "Novelty", icon: "✨", color: "#ec4899", desc: "Penalizes redundant recommendations" },
+  content_similarity: { label: "Content Match", icon: "", color: "#d4af37", desc: "How well content matches your interests" },
+  difficulty_fit: { label: "Difficulty Fit", icon: "", color: "#3b82f6", desc: "How appropriate the difficulty level is" },
+  topic_diversity: { label: "Topic Diversity", icon: "", color: "#10b981", desc: "Reward for exploring new topic areas" },
+  graph_proximity: { label: "Graph Proximity", icon: "", color: "#8b5cf6", desc: "Closeness in the knowledge graph" },
+  novelty: { label: "Novelty", icon: "", color: "#ec4899", desc: "Penalizes redundant recommendations" },
 };
 
 function SignalBar({ signal, value, attribution, weight }: { signal: string; value: number; attribution: number; weight: number }) {
-  const meta = SIGNAL_META[signal] || { label: signal, icon: "•", color: "#666", desc: "" };
+  const meta = SIGNAL_META[signal] || { label: signal, icon: "", color: "#666", desc: "" };
   const pct = Math.max(0, Math.min(100, value * 100));
   return (
     <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "6px" }}>
-      <span style={{ fontSize: "0.875rem", width: "20px" }}>{meta.icon}</span>
       <span style={{ width: "120px", fontSize: "0.75rem", fontWeight: 500, color: "var(--text-secondary)" }}>{meta.label}</span>
       <div style={{ flex: 1, height: "16px", background: "var(--bg-tertiary)", overflow: "hidden", position: "relative" }}>
         <div style={{
@@ -242,14 +241,12 @@ export default function RecommendationsPage() {
                 border: "1px solid var(--border-subtle)",
                 transition: "border-color 0.2s ease"
               }}>
-                <span style={{ fontSize: "0.875rem" }}>📌</span>
                 <span style={{ fontSize: "0.8125rem", color: "var(--text-secondary)" }}>{interest}</span>
               </div>
             ))}
           </div>
           <div style={{ marginTop: "16px", padding: "12px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.875rem" }}>🎚️</span>
               <span style={{ fontSize: "0.8125rem", color: "var(--text-secondary)" }}>Preferred difficulty:</span>
               <span style={{ fontFamily: "var(--font-mono)", fontWeight: 700, color: "var(--accent-gold)" }}>
                 {data.preferred_difficulty.toFixed(1)}
@@ -312,7 +309,7 @@ export default function RecommendationsPage() {
                     </span>
                     <DifficultyBadge value={rec.difficulty} />
                     <span style={{ fontSize: "0.6875rem", padding: "2px 6px", background: "var(--bg-secondary)", color: "var(--text-tertiary)" }}>
-                      {dominantMeta?.icon} {dominantMeta?.label}
+                      {dominantMeta?.label}
                     </span>
                   </div>
 
@@ -347,7 +344,7 @@ export default function RecommendationsPage() {
 
                       {/* Counterfactual hint */}
                       <div style={{ marginTop: "10px", padding: "10px 12px", background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)", fontSize: "0.75rem", color: "var(--text-tertiary)" }}>
-                        💡 <strong style={{ color: "var(--accent-gold)" }}>xAI Note:</strong> Each signal is independently computed and linearly combined.
+                        <strong style={{ color: "var(--accent-gold)" }}>xAI Note:</strong> Each signal is independently computed and linearly combined.
                         Changing any signal value directly changes the final score — enabling counterfactual explanations.
                       </div>
                     </div>

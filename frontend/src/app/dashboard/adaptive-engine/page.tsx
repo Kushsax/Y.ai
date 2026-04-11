@@ -33,15 +33,6 @@ interface AdaptiveData {
   top_difficult: VideoItem[];
 }
 
-const MODULE_ICONS: Record<string, string> = {
-  "Knowledge Graph": "🕸️",
-  "Node2Vec Embeddings": "📐",
-  "Difficulty Estimation": "📊",
-  "Mastery GRU": "🧠",
-  "Mastery Propagation": "🔗",
-  "ZPD Recommender": "🎯"
-};
-
 const MODULE_COLORS: Record<string, string> = {
   "Knowledge Graph": "#8b5cf6",
   "Node2Vec Embeddings": "#3b82f6",
@@ -122,7 +113,6 @@ export default function AdaptiveEnginePage() {
       {/* Pipeline Modules Grid */}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "12px", marginBottom: "20px" }}>
         {data.modules.map((mod) => {
-          const icon = MODULE_ICONS[mod.name] || "⚙️";
           const color = MODULE_COLORS[mod.name] || "var(--text-secondary)";
 
           // Build metric display
@@ -142,7 +132,6 @@ export default function AdaptiveEnginePage() {
           return (
             <div key={mod.name} className="card" style={{ borderTop: `2px solid ${color}`, padding: "20px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                <span style={{ fontSize: "1.25rem" }}>{icon}</span>
                 <span style={{ fontSize: "0.8125rem", fontWeight: 700, letterSpacing: "0.05em" }}>{mod.name}</span>
               </div>
               <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
