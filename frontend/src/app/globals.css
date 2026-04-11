@@ -3,25 +3,44 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 11, 10, 10;
+  --background-end-rgb: 0, 0, 0;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+.glow-orange {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150vw;
+  height: 60vh;
+  margin-left: -75vw;
+  background: radial-gradient(ellipse at center, rgba(255, 107, 53, 0.4) 0%, rgba(249, 160, 63, 0.1) 40%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(100px);
+}
+
+.glow-arch {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120vw;
+  height: 100vh;
+  border-radius: 50%;
+  box-shadow: 0 -50px 100px 20px rgba(255, 107, 53, 0.2);
+  z-index: -1;
+  pointer-events: none;
 }
