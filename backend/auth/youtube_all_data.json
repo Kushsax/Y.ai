@@ -1,0 +1,2091 @@
+{
+  "profile": {
+    "kind": "youtube#channelListResponse",
+    "etag": "k3gKBrJRRNav9h8iXk5DDoAMbqE",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "tcxO1xxmnydYR36O09NWbHupuGU",
+        "id": "UCRnSwcDfuYfwakHSwPSjNXQ",
+        "snippet": {
+          "title": "Kushagra Saxena",
+          "description": "",
+          "customUrl": "@15kushagrasaxenaxb11",
+          "publishedAt": "2018-11-20T14:10:31Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_m8IZHI8td9XvyFw1IQHURK91qjZZ-14udJtX7p6RLSYXLE=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_m8IZHI8td9XvyFw1IQHURK91qjZZ-14udJtX7p6RLSYXLE=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_m8IZHI8td9XvyFw1IQHURK91qjZZ-14udJtX7p6RLSYXLE=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Kushagra Saxena",
+            "description": ""
+          }
+        },
+        "statistics": {
+          "viewCount": "518",
+          "subscriberCount": "1",
+          "hiddenSubscriberCount": false,
+          "videoCount": "1"
+        }
+      }
+    ]
+  },
+  "likedVideos": {
+    "kind": "youtube#videoListResponse",
+    "etag": "qkiIaJaPblCqvl5AQfZYZUpihwk",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "MH5iivZF9pwdQGsa8X3IRWbdifk",
+        "id": "jFHPEQi55Ko",
+        "snippet": {
+          "publishedAt": "2022-05-04T14:26:16Z",
+          "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+          "title": "What is Explainable AI?",
+          "description": "What is WatsonX: https://ibm.biz/BdPuQX\nWhat is Explainable AI → https://ibm.biz/Explainable_AI\nCreate Data Fabric instead of Data Silos → https://ibm.biz/Create_Data_Fabric\n\nExplainable artificial intelligence (XAI) is a set of processes and methods that allows human users to comprehend and trust the results and output created by machine learning algorithms. Explainable AI is used to describe an AI model, its expected impact and potential biases. Sound complicated? Master Inventor Martin Keen gives you a simple (and fun) explanation on how explainable AI works.\n\nDownload a free AI ebook → https://ibm.biz/FREE_AI-Ebook\n\nGet started for free on IBM Cloud → https://ibm.biz/Cloud-Account-FREE\nSubscribe to see more videos like this in the future → http://ibm.biz/subscribe-now\n\n#AI #Software #ITModernization #ExplainableAI #lightboard #DataFabric #WatsonX",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/jFHPEQi55Ko/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/jFHPEQi55Ko/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/jFHPEQi55Ko/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/jFHPEQi55Ko/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/jFHPEQi55Ko/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "IBM Technology",
+          "tags": [
+            "AI",
+            "Artificial Intelligence",
+            "Explainable AI",
+            "Explainable Artificial Intelligence",
+            "XAI"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "What is Explainable AI?",
+            "description": "What is WatsonX: https://ibm.biz/BdPuQX\nWhat is Explainable AI → https://ibm.biz/Explainable_AI\nCreate Data Fabric instead of Data Silos → https://ibm.biz/Create_Data_Fabric\n\nExplainable artificial intelligence (XAI) is a set of processes and methods that allows human users to comprehend and trust the results and output created by machine learning algorithms. Explainable AI is used to describe an AI model, its expected impact and potential biases. Sound complicated? Master Inventor Martin Keen gives you a simple (and fun) explanation on how explainable AI works.\n\nDownload a free AI ebook → https://ibm.biz/FREE_AI-Ebook\n\nGet started for free on IBM Cloud → https://ibm.biz/Cloud-Account-FREE\nSubscribe to see more videos like this in the future → http://ibm.biz/subscribe-now\n\n#AI #Software #ITModernization #ExplainableAI #lightboard #DataFabric #WatsonX"
+          },
+          "defaultAudioLanguage": "en-US"
+        },
+        "contentDetails": {
+          "duration": "PT7M30S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "58891",
+          "likeCount": "1574",
+          "favoriteCount": "0",
+          "commentCount": "31"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "idP0LCq-djmfiRPFpOzl5y2ybhw",
+        "id": "LhpZJwUboeI",
+        "snippet": {
+          "publishedAt": "2026-04-07T13:45:06Z",
+          "channelId": "UCAov2BBv1ZJav0c_yHEciAw",
+          "title": "Samay Raina - STILL ALIVE (Full Special)",
+          "description": "Samay Raina is back after a year. Watch Samay Raina's debut standup comedy special - Still Alive\n\nFor Business: Contact@samayraina.co\n\nCredits:\nWritten & Performed by Samay Raina\nDirected & Edited by Karan Asnani\nD.O.P.: Gaurav Anand\nVideo Production: Myoho Films x Vision Of GAP\nLine Producer: Anjay Madhan (Take 5 Films)\nLine Production Team: Ayushman Bandhopadhyay & Avi Kathapalia\nProduction Design (Concept): Chayati Kaushik\nStage Art and Set Design: Bhavna Govardhan\nArt Team: Ambari Designs - Balaji & Team\nCamera & Technical Team: Aaditi Hirani (1st Asst. Cinematographer)\nCamera Operators: Sharath, Gireesh, Yashas, Krishna, Maltesh, Durgesh & Pradeep\nFPV Drone Operator: Yamen Akhtar Mohammed (Axiom Aerials)\nGaffer: Dharani & Team\nCamera Assistants: Sachin, Keerthi & Yashwanth\nLight Designers (Live Show): Ashwath & Baby Charles\nTechnical Co-Ordination (Live Show): Gowtham Ganesan\nCamera Rental & Film Lighting: Darshan Gowda - Cams Shades\nLive Sound Recording Engineer: Atanu Sarkar & Team\nSound and Light Technicals (Live Show): Chennai Art Theatre & Medai - The Stage \nAudio Equipment Rental: Arun Vala - Crossfade Productions\nLive Show Producers: Oriole Entertainment, Ankur Bhargava, Yash Tiwari \nBusiness Manager: Shubham Chawla\nLive Tour Manager: Kaustubh Unhale\nDaily Manager: Mayank Jaiswal\nPost Production (Myoho Films): Karan Kundnani, Prince Majithiya & Awais Saeed\nIntro Montage: Perception Media (Team: Saket Shyam, Vinimay Yadav, Sawan Panwar)\nDI & VFX: Doozyworks Studios\nDI Artist: Kshitij Verma\nVFX Team: Anish Kadam, Rahul H. Joshi, Sandip Gediya & Trupti Gangani\nSound Mix & Master: Sreejith Menon\nAssistant Mix Engineer: Meher Anand Tikkas & Hrishikesh Mistry\nSound Mixed at Island City Studios, Mumbai\nMusic: ‘RED’ by Seedhe Maut\nThumbnail: Pulkit Mehta\nGraphics: Sahil Singh & Rishi Sheth\nEnd Animation: Prachi Tembhare\nSubtitles: Verbolabs\nHair & Makeup: Vijayalakshmi V\nDIT: Goutham - Shutter Space Studios\nHard Drive Vendor: Vikas - Ankit Infotech\nSpot Boys: Om, William, Harsha, Aditya, Adarsh, Antony, Tejas, Harsh, Abhijith, Soni, Eshaan & Selvin\nExpendables Vendor: Cinema Angadi & Tapes World, Pradeep & Rajesh - NGM Marketing\nOpening Acts: Nishant Tanwar & Kushal Bhanushali\nVenue: Good Shepherd Auditorium, Bengaluru",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/LhpZJwUboeI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/LhpZJwUboeI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/LhpZJwUboeI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/LhpZJwUboeI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/LhpZJwUboeI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Samay Raina",
+          "tags": [
+            "samay raina",
+            "samay raina comedy",
+            "samay raina chess",
+            "standup comedy",
+            "comedy",
+            "trending",
+            "samay funny",
+            "samay",
+            "comicstaan",
+            "streaming chess",
+            "chess",
+            "chess funny",
+            "indias got latent",
+            "latent season 2",
+            "latent 2",
+            "IGL",
+            "samay raina standup comedy"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Samay Raina - STILL ALIVE (Full Special)",
+            "description": "Samay Raina is back after a year. Watch Samay Raina's debut standup comedy special - Still Alive\n\nFor Business: Contact@samayraina.co\n\nCredits:\nWritten & Performed by Samay Raina\nDirected & Edited by Karan Asnani\nD.O.P.: Gaurav Anand\nVideo Production: Myoho Films x Vision Of GAP\nLine Producer: Anjay Madhan (Take 5 Films)\nLine Production Team: Ayushman Bandhopadhyay & Avi Kathapalia\nProduction Design (Concept): Chayati Kaushik\nStage Art and Set Design: Bhavna Govardhan\nArt Team: Ambari Designs - Balaji & Team\nCamera & Technical Team: Aaditi Hirani (1st Asst. Cinematographer)\nCamera Operators: Sharath, Gireesh, Yashas, Krishna, Maltesh, Durgesh & Pradeep\nFPV Drone Operator: Yamen Akhtar Mohammed (Axiom Aerials)\nGaffer: Dharani & Team\nCamera Assistants: Sachin, Keerthi & Yashwanth\nLight Designers (Live Show): Ashwath & Baby Charles\nTechnical Co-Ordination (Live Show): Gowtham Ganesan\nCamera Rental & Film Lighting: Darshan Gowda - Cams Shades\nLive Sound Recording Engineer: Atanu Sarkar & Team\nSound and Light Technicals (Live Show): Chennai Art Theatre & Medai - The Stage \nAudio Equipment Rental: Arun Vala - Crossfade Productions\nLive Show Producers: Oriole Entertainment, Ankur Bhargava, Yash Tiwari \nBusiness Manager: Shubham Chawla\nLive Tour Manager: Kaustubh Unhale\nDaily Manager: Mayank Jaiswal\nPost Production (Myoho Films): Karan Kundnani, Prince Majithiya & Awais Saeed\nIntro Montage: Perception Media (Team: Saket Shyam, Vinimay Yadav, Sawan Panwar)\nDI & VFX: Doozyworks Studios\nDI Artist: Kshitij Verma\nVFX Team: Anish Kadam, Rahul H. Joshi, Sandip Gediya & Trupti Gangani\nSound Mix & Master: Sreejith Menon\nAssistant Mix Engineer: Meher Anand Tikkas & Hrishikesh Mistry\nSound Mixed at Island City Studios, Mumbai\nMusic: ‘RED’ by Seedhe Maut\nThumbnail: Pulkit Mehta\nGraphics: Sahil Singh & Rishi Sheth\nEnd Animation: Prachi Tembhare\nSubtitles: Verbolabs\nHair & Makeup: Vijayalakshmi V\nDIT: Goutham - Shutter Space Studios\nHard Drive Vendor: Vikas - Ankit Infotech\nSpot Boys: Om, William, Harsha, Aditya, Adarsh, Antony, Tejas, Harsh, Abhijith, Soni, Eshaan & Selvin\nExpendables Vendor: Cinema Angadi & Tapes World, Pradeep & Rajesh - NGM Marketing\nOpening Acts: Nishant Tanwar & Kushal Bhanushali\nVenue: Good Shepherd Auditorium, Bengaluru"
+          },
+          "defaultAudioLanguage": "en-IN"
+        },
+        "contentDetails": {
+          "duration": "PT1H21M1S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "39177965",
+          "likeCount": "3274845",
+          "favoriteCount": "0",
+          "commentCount": "181122"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "oPEgaCzjic8ybwYXLy15KC8wRF8",
+        "id": "yP89YlEGCqA",
+        "snippet": {
+          "publishedAt": "2018-05-08T12:43:21Z",
+          "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+          "title": "L-6.4: FCFS in Disk scheduling with Example | Operating System",
+          "description": "FCFS (First-Come-First-Serve) is the easiest disk scheduling algorithm among all the scheduling algorithms. In the FCFS disk scheduling algorithm, each input/output request is served in the order in which the requests arrive. In this algorithm, starvation does not occur because FCFS address each request. In this video, Varun sir will discuss FCFS in detail. #operatingsystem \n--------------------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n00:00 – Introduction to FCFS Disk Scheduling Algorithm\n00:15 – Problem Statement\n01:18 – Seek Time and How to Calculate Track Movements\n02:24 – Step-by-Step Track Movement Using FCFS\n05:00 – Track Movement \n07:23 – Advantages & Limitations of FCFS\n--------------------------------------------------------------------------------------------------------------------------------------\n👉Subscribe to our new channel:https://www.youtube.com/@varunainashots\n\n►Operating System (Complete Playlist): \nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p\n\nOther subject-wise playlist Links:\n--------------------------------------------------------------------------------------------------------------------------------------\n►Design and Analysis of algorithms (DAA):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHcmS4i14bI0VrMbZTUvlTa\n►Database Management System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y\n► Theory of Computation\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i\n►Artificial Intelligence:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI\n►Computer Networks (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_\n►Computer Architecture (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX\n►Structured Query Language (SQL):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHqU4HKL7-SITyuSIcD93id \n►Discrete Mathematics:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiH2wwES9vPWsEL6ipTaUSl3\n►Compiler Design:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc\n►Number System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFOet6KEEqDff1aXEGLdUzn\n►Cloud Computing & BIG Data:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHRHVUtR-O52MsrdUSrzuy4\n►Software Engineering:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2\n►Data Structure:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT\n►Graph Theory:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiG0M5FqjyoqB20Edk0tyzVt\n►Programming in C:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmiGl_DOuRMJYG8tOVuapB\n►Digital Logic:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmXg4NoX6R31AsC5LeCPHe\n\n---------------------------------------------------------------------------------------------------------------------------------------\nOur social media Links: \n► Subscribe to us on YouTube: https://www.youtube.com/gatesmashers\n►Subscribe to our new channel: https://www.youtube.com/@varunainashots\n► Like our page on Facebook: https://www.facebook.com/gatesmashers\n► Follow us on Instagram: https://www.instagram.com/gate.smashers\n► Follow us on Instagram: https://www.instagram.com/varunainashots\n► Follow us on Telegram: https://t.me/gatesmashersofficial\n► Follow us on Threads: https://www.threads.net/@gate.smashers\n-------------------------------------------------------------------------------------------------------------------------------------- \n►For Any Query, Suggestion or notes contribution:\nEmail us at: gatesmashers2018@gmail.com",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yP89YlEGCqA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yP89YlEGCqA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yP89YlEGCqA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yP89YlEGCqA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yP89YlEGCqA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Gate Smashers",
+          "tags": [
+            "FCFS",
+            "Disk scheduling",
+            "FCFS in Disk scheduling",
+            "gate smashers",
+            "Operating System",
+            "disk scheduling algorithms in operating system",
+            "disk scheduling algorithm in os",
+            "disk scheduling algorithm fcfs",
+            "fcfs disk scheduling algorithm in os",
+            "fcfs disk scheduling in os",
+            "analysis",
+            "Disk scheduling algorithm",
+            "disk scheduling in os",
+            "disk scheduling fcfs",
+            "disk scheduling sstf",
+            "disk scheduling look",
+            "Scheduling",
+            "disk scheduling algorithms",
+            "sst",
+            "os",
+            "disk",
+            "disk scheduling scan",
+            "gate 2025",
+            "ugc net 2025"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "L-6.4: FCFS in Disk scheduling with Example | Operating System",
+            "description": "FCFS (First-Come-First-Serve) is the easiest disk scheduling algorithm among all the scheduling algorithms. In the FCFS disk scheduling algorithm, each input/output request is served in the order in which the requests arrive. In this algorithm, starvation does not occur because FCFS address each request. In this video, Varun sir will discuss FCFS in detail. #operatingsystem \n--------------------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n00:00 – Introduction to FCFS Disk Scheduling Algorithm\n00:15 – Problem Statement\n01:18 – Seek Time and How to Calculate Track Movements\n02:24 – Step-by-Step Track Movement Using FCFS\n05:00 – Track Movement \n07:23 – Advantages & Limitations of FCFS\n--------------------------------------------------------------------------------------------------------------------------------------\n👉Subscribe to our new channel:https://www.youtube.com/@varunainashots\n\n►Operating System (Complete Playlist): \nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p\n\nOther subject-wise playlist Links:\n--------------------------------------------------------------------------------------------------------------------------------------\n►Design and Analysis of algorithms (DAA):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHcmS4i14bI0VrMbZTUvlTa\n►Database Management System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y\n► Theory of Computation\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i\n►Artificial Intelligence:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI\n►Computer Networks (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_\n►Computer Architecture (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX\n►Structured Query Language (SQL):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHqU4HKL7-SITyuSIcD93id \n►Discrete Mathematics:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiH2wwES9vPWsEL6ipTaUSl3\n►Compiler Design:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc\n►Number System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFOet6KEEqDff1aXEGLdUzn\n►Cloud Computing & BIG Data:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHRHVUtR-O52MsrdUSrzuy4\n►Software Engineering:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2\n►Data Structure:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT\n►Graph Theory:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiG0M5FqjyoqB20Edk0tyzVt\n►Programming in C:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmiGl_DOuRMJYG8tOVuapB\n►Digital Logic:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmXg4NoX6R31AsC5LeCPHe\n\n---------------------------------------------------------------------------------------------------------------------------------------\nOur social media Links: \n► Subscribe to us on YouTube: https://www.youtube.com/gatesmashers\n►Subscribe to our new channel: https://www.youtube.com/@varunainashots\n► Like our page on Facebook: https://www.facebook.com/gatesmashers\n► Follow us on Instagram: https://www.instagram.com/gate.smashers\n► Follow us on Instagram: https://www.instagram.com/varunainashots\n► Follow us on Telegram: https://t.me/gatesmashersofficial\n► Follow us on Threads: https://www.threads.net/@gate.smashers\n-------------------------------------------------------------------------------------------------------------------------------------- \n►For Any Query, Suggestion or notes contribution:\nEmail us at: gatesmashers2018@gmail.com"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT8M44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1415000",
+          "likeCount": "22836",
+          "favoriteCount": "0",
+          "commentCount": "421"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "0nKlnL8k-jCYqG_mRuDQKCRaChw",
+        "id": "6oq4z77W8fM",
+        "snippet": {
+          "publishedAt": "2026-02-09T14:01:30Z",
+          "channelId": "UCPzzGwxMgJzs98DG9MKZh6A",
+          "title": "Time Needed To Reach Antarctica From India?✈️🌍#mapanimation #didyouknow",
+          "description": "How long would it take to reach Antarctica from India if you traveled in a straight line?\n\nFrom airplanes to ships — and even extreme ideas — the time difference is shocking. Antarctica may look close on a globe, but reaching the coldest continent takes serious travel time.\n\n🌍 Distance from India to Antarctica: ~14,000 km\n✈️🚢 Different travel methods give very different answers.\n#india \n#antarctica \n#shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6oq4z77W8fM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6oq4z77W8fM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6oq4z77W8fM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6oq4z77W8fM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6oq4z77W8fM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Map Flow",
+          "tags": [
+            "india to antarctica",
+            "how far is antarctica from india",
+            "antarctica travel time",
+            "geography facts shorts",
+            "world distance comparison",
+            "travel facts",
+            "earth facts",
+            "map facts",
+            "how long to reach antarctica",
+            "antarctica distance",
+            "plane vs ship travel time",
+            "map animation",
+            "map flow",
+            "mapped flow",
+            "map motion",
+            "geo globe tales"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Time Needed To Reach Antarctica From India?✈️🌍#mapanimation #didyouknow",
+            "description": "How long would it take to reach Antarctica from India if you traveled in a straight line?\n\nFrom airplanes to ships — and even extreme ideas — the time difference is shocking. Antarctica may look close on a globe, but reaching the coldest continent takes serious travel time.\n\n🌍 Distance from India to Antarctica: ~14,000 km\n✈️🚢 Different travel methods give very different answers.\n#india \n#antarctica \n#shorts"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT28S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "3057510",
+          "likeCount": "128034",
+          "favoriteCount": "0",
+          "commentCount": "1129"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "MhqOvr0imknfF9Lz-7t4z4K7kRo",
+        "id": "9xFhnSEY1vI",
+        "snippet": {
+          "publishedAt": "2026-04-03T07:39:05Z",
+          "channelId": "UCi7wDE2ZTiR5QYYrUY5WhtA",
+          "title": "Answering your AI water questions.. #carterpcs #tech #ai #datacenter",
+          "description": "Answering your AI water questions.. #carterpcs #tech #ai #datacenter",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/9xFhnSEY1vI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/9xFhnSEY1vI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/9xFhnSEY1vI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/9xFhnSEY1vI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/9xFhnSEY1vI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "CarterPCs",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Answering your AI water questions.. #carterpcs #tech #ai #datacenter",
+            "description": "Answering your AI water questions.. #carterpcs #tech #ai #datacenter"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT47S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "2644493",
+          "likeCount": "235483",
+          "favoriteCount": "0",
+          "commentCount": "5584"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "_LdtNQsricqBZBqsda14Pkjcxuc",
+        "id": "s_ZY8jXgkDA",
+        "snippet": {
+          "publishedAt": "2026-03-20T16:57:51Z",
+          "channelId": "UCoGForHQAmk0_9rI9CABeYw",
+          "title": "Can’t believe he went that far! 😂😂😂",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/s_ZY8jXgkDA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/s_ZY8jXgkDA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/s_ZY8jXgkDA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/s_ZY8jXgkDA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/s_ZY8jXgkDA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Woody & Kleiny",
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Can’t believe he went that far! 😂😂😂",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en-GB"
+        },
+        "contentDetails": {
+          "duration": "PT2M59S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "7421834",
+          "likeCount": "351992",
+          "favoriteCount": "0",
+          "commentCount": "1088"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "HTtcCpLsp7icJH7vmXiMPrqHUqQ",
+        "id": "e2_bnaZ0b9Q",
+        "snippet": {
+          "publishedAt": "2026-03-31T15:09:12Z",
+          "channelId": "UC9qoB5JgECKwB4y2oYC712w",
+          "title": "My top 10 designs of all time",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/e2_bnaZ0b9Q/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/e2_bnaZ0b9Q/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/e2_bnaZ0b9Q/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/e2_bnaZ0b9Q/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/e2_bnaZ0b9Q/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ForgeCore",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "My top 10 designs of all time",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1M15S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "18807307",
+          "likeCount": "842786",
+          "favoriteCount": "0",
+          "commentCount": "3699"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "gGCuKzDlYOutF8eCjGdKe9H0OTQ",
+        "id": "Wks96AFuO1c",
+        "snippet": {
+          "publishedAt": "2022-09-13T14:30:06Z",
+          "channelId": "UCfGkxkJDQG7fBbX9mBtYz0A",
+          "title": "Elimination of Useless variables | Simplification of CFG",
+          "description": "Elimination of Useless Variables or Elimination of Useless Symbols in CFG or Elimination of Useless Symbols in Grammar in Hindi is taught in this lecture. This topic is from Simplification of CFG from the subject Theory of Computer Science.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Wks96AFuO1c/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Wks96AFuO1c/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Wks96AFuO1c/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Wks96AFuO1c/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Wks96AFuO1c/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Perfect Computer Engineer",
+          "tags": [
+            "elimination of useless variables",
+            "elimination of useless symbols",
+            "elimination of useless symbols in cfg",
+            "elimination of useless production",
+            "elimination of useless production in cfg",
+            "elimination of useless grammar",
+            "elimination of useless grammar in cfg",
+            "simplification of cfg",
+            "simplification of cfg in hindi"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "Elimination of Useless variables | Simplification of CFG",
+            "description": "Elimination of Useless Variables or Elimination of Useless Symbols in CFG or Elimination of Useless Symbols in Grammar in Hindi is taught in this lecture. This topic is from Simplification of CFG from the subject Theory of Computer Science.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT18M8S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "55157",
+          "likeCount": "1261",
+          "favoriteCount": "0",
+          "commentCount": "84"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "lbpDjbifSCxp-e-DId_FGXyASmk",
+        "id": "Y7lwAMkZvAw",
+        "snippet": {
+          "publishedAt": "2022-09-23T07:36:32Z",
+          "channelId": "UCcOXMFj-H8IUezqIVMb-f2A",
+          "title": "Stop That |  Govinda | Devang Patel | Anu Malik | Gambler (1995)",
+          "description": "Song Credits :\nSong Name : Stop That\nMovie Name : Gambler (1995)\nSinger(s): Devang Patel\nLyricist(s): Vinay Tiwari\nComposer(s): Anu Malik\nMusic Director(s): Anu Malik\n\nMovie Credits : \nCast : Govinda, Shilpa Shetty, Aditya Pancholi\nProducer: Hasmukh Shah, Pravin Shah\nDirector(s): Dayal Nihalani\n\nLyrics : \nMai Apne Sar Par Hath\nRakh Kar Kasam Khata Hu\nKi Main Jo Kuch Kahunga Sch Kahuch\nSach Ke Siwa Kuch Nahi Kahunga\nLekin Main Jab Bhi Kisi Se\nKuch Kahne Jata Hu\nTo Log Kahte Hai\nStop That Stop That\nMeri Bate Sunkar Dekho Hasna Sahi\nUse Juth Mankar Kahi Fasna Nahi\nMai Sab Sach Kahta Hu Aapki Kasam\nMaine Piya Nahi Whisky Bear Ya Rum\nMadhuri Dixir Mili Hame Raste Mein\nKhaye Chale Hamne Saste Mein\nUsne Kaha Tere Sang Shadi Rachau\nGhar Tere Aake Main Parathe Pakau\nMadhuri Ko Kaha Mere Ghar Na Aana\nSabere Ko Bol Diya Na Baba Na\n\nChahe Dahej Mein De\nMujhe Koi Sone Ka Car\nYa Aake De De Mujhe Heero Ka Har\nPar Shadi Ke Liye\nMain To Abhi Kacha Hu\nAbhi So Sal Ka Bacha Hu\nMere Daddu Pahne Dypar\nChasme Par Unke Whiper\nDaddy Ki Tute Haddi\n\nJad Khele Wo Kabaddi\nMaine Awrest Pe Footbal Khela Hai\nDono Hatho Se Train Ko Dhakela Hai\nKusti Me Dara Singh Mera Chela Hai\nMere Ghodo Ka Chat Ek Tabela Hai\n\nDhiru Bhai Ambani Aaye Leke Saaikal\nChay Pi Gaye To Muje Dena Pada Bil\nHarshad Maheta Muje Mila Mandir Ke Dwar\nPaanch Rupe Mange Usne Mujse Udhar\nBlank Chek Deke Maine Saain Kar Di\nHarshad Me Se Usne Sutkesh Kharidi\n\n\nAb Income Pe Koi Tax Nahi Rahega\nOr So Ke Note Pe Mera Photo Chapega\nRiswat Compulsary Karne Ka Abhiyan Hoga\nLetest Feshion Ka Trend Chaddy Baniyan Hoga\nOr Jo Koi Bhi Chunaw Hara Sar Mundwayega Sara\nJo Bhi Dega Jhutha Bhashan\nNa Milega Use Rashan\n\nGharwali Milegi Sabko Gungi\nOfficer Pahnenge Ab Sirf Lungi\nLong Effort Me B Operation Karenge\nSarkari Karamchari Sab Kam Karenge\n\nAndha Kaha Chalo Film Dekhe\nLangada Bola Nahi Aaja Footbal Sikhe\nGanja Puche Kaha Gaya Mera Kangha\nLule Ne Mara Mukka To Hua Danga\nSupari Khake Mare Budha Pichkari\nAndhe Nedekha Use Ek Ankh Mari\n\nGunga Bina Sur Tal Gane Laga Gane\nBahre Ne Sun Ke Band Kiye Apne Kan\nTabhi Ek Tingu Ped Se Giraye Nariyal\nAb Se Jyada Bacho Walo\nKo To Hojayengi Jail\nPagal Beeh Aise Khele\nCricket Khele Ga Pele\nMr India Rakhe Dadi\nRambo Pahnega Sadi\n\nBudhe Hone Pe Sabki Hight Ghategi\nSudh Hawa Pe Arkar Tax Rakhegi\nChote Bono Se Paso Ki Bel Khilegi\nPyar Karne Ki Permit Milegi\n\nAa Raha Hai Mera Ek Pictur Naya\nBachan Hai Villon Meri Heroine Jaya\nShubhash Ghai Ne Jab Mujhe Sign Kiya\nSath Baithke Hum Dono Ne Wine Piya\nJecky Chain Ko Sikhayi Maine Fight Action\nMere Gano Ko Churaye Mikal Jection\nActor Nahi Mai Criketar Bhi Hu\n\nMain To Kapil Se Badiya Hard Haetor Bhi Hu\nTabhi Ghabrake Gumbling Ne Shout Kiya\nJab Sachin Ko Maine Bold Out Kiya\nMain Aur Ratan Tata\nJab Lene Gaye Aata\nChkki Pe Mila Tyson\nSab Ko Bech Raha Tha Besan\n\nPt Usha Ne Mujhko Drinke\nColder Diya Tha\nJab Olympic Ki Daud Mein\nMaine Gold Liya Tha\nEk Jyotish Ne Mera Hath Dekha Tha\nNa Hoga Koi Mere Jaisa Aisa Kaha Tha\n\nMeri Bate Sunkar Dekho Hasna Sahi\nUse Juth Mankar Kahi Fasna Nahi\nMain Sab Sach Kahta Hu Aapki Kasam\nMaine Piya Nahi Whisky Bear Ya Rum\nStop That Stop That\nStop That Stop That\nStop That Stop That\nStop That Stop That\n\n#govinda #shipashetty #bollywoodsongs #90severgreen #shilpashetty \n\nStop That | Govinda | Devang Patel | Anu Malik | Gambler (1995)",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Y7lwAMkZvAw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Y7lwAMkZvAw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Y7lwAMkZvAw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Y7lwAMkZvAw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Y7lwAMkZvAw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Bollywood Classic Hits",
+          "tags": [
+            "stop that song",
+            "stop that song lyrics",
+            "stop that song status",
+            "stop that song govinda reaction",
+            "gambler songs",
+            "gambare song",
+            "gambler stop that song",
+            "gambler movie",
+            "gambler",
+            "gambler full movie",
+            "gambler hindi movie",
+            "gambler hindi film",
+            "gambler hindi song",
+            "gambler hindi movie song",
+            "gambler hindi video song",
+            "govinda stop that",
+            "govinda status video",
+            "stop that govinda remix",
+            "govinda dance",
+            "govinda dance song",
+            "govinda dancer gaan",
+            "govinda gambler all song",
+            "govinda gambler ka gana"
+          ],
+          "categoryId": "10",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Stop That |  Govinda | Devang Patel | Anu Malik | Gambler (1995)",
+            "description": "Song Credits :\nSong Name : Stop That\nMovie Name : Gambler (1995)\nSinger(s): Devang Patel\nLyricist(s): Vinay Tiwari\nComposer(s): Anu Malik\nMusic Director(s): Anu Malik\n\nMovie Credits : \nCast : Govinda, Shilpa Shetty, Aditya Pancholi\nProducer: Hasmukh Shah, Pravin Shah\nDirector(s): Dayal Nihalani\n\nLyrics : \nMai Apne Sar Par Hath\nRakh Kar Kasam Khata Hu\nKi Main Jo Kuch Kahunga Sch Kahuch\nSach Ke Siwa Kuch Nahi Kahunga\nLekin Main Jab Bhi Kisi Se\nKuch Kahne Jata Hu\nTo Log Kahte Hai\nStop That Stop That\nMeri Bate Sunkar Dekho Hasna Sahi\nUse Juth Mankar Kahi Fasna Nahi\nMai Sab Sach Kahta Hu Aapki Kasam\nMaine Piya Nahi Whisky Bear Ya Rum\nMadhuri Dixir Mili Hame Raste Mein\nKhaye Chale Hamne Saste Mein\nUsne Kaha Tere Sang Shadi Rachau\nGhar Tere Aake Main Parathe Pakau\nMadhuri Ko Kaha Mere Ghar Na Aana\nSabere Ko Bol Diya Na Baba Na\n\nChahe Dahej Mein De\nMujhe Koi Sone Ka Car\nYa Aake De De Mujhe Heero Ka Har\nPar Shadi Ke Liye\nMain To Abhi Kacha Hu\nAbhi So Sal Ka Bacha Hu\nMere Daddu Pahne Dypar\nChasme Par Unke Whiper\nDaddy Ki Tute Haddi\n\nJad Khele Wo Kabaddi\nMaine Awrest Pe Footbal Khela Hai\nDono Hatho Se Train Ko Dhakela Hai\nKusti Me Dara Singh Mera Chela Hai\nMere Ghodo Ka Chat Ek Tabela Hai\n\nDhiru Bhai Ambani Aaye Leke Saaikal\nChay Pi Gaye To Muje Dena Pada Bil\nHarshad Maheta Muje Mila Mandir Ke Dwar\nPaanch Rupe Mange Usne Mujse Udhar\nBlank Chek Deke Maine Saain Kar Di\nHarshad Me Se Usne Sutkesh Kharidi\n\n\nAb Income Pe Koi Tax Nahi Rahega\nOr So Ke Note Pe Mera Photo Chapega\nRiswat Compulsary Karne Ka Abhiyan Hoga\nLetest Feshion Ka Trend Chaddy Baniyan Hoga\nOr Jo Koi Bhi Chunaw Hara Sar Mundwayega Sara\nJo Bhi Dega Jhutha Bhashan\nNa Milega Use Rashan\n\nGharwali Milegi Sabko Gungi\nOfficer Pahnenge Ab Sirf Lungi\nLong Effort Me B Operation Karenge\nSarkari Karamchari Sab Kam Karenge\n\nAndha Kaha Chalo Film Dekhe\nLangada Bola Nahi Aaja Footbal Sikhe\nGanja Puche Kaha Gaya Mera Kangha\nLule Ne Mara Mukka To Hua Danga\nSupari Khake Mare Budha Pichkari\nAndhe Nedekha Use Ek Ankh Mari\n\nGunga Bina Sur Tal Gane Laga Gane\nBahre Ne Sun Ke Band Kiye Apne Kan\nTabhi Ek Tingu Ped Se Giraye Nariyal\nAb Se Jyada Bacho Walo\nKo To Hojayengi Jail\nPagal Beeh Aise Khele\nCricket Khele Ga Pele\nMr India Rakhe Dadi\nRambo Pahnega Sadi\n\nBudhe Hone Pe Sabki Hight Ghategi\nSudh Hawa Pe Arkar Tax Rakhegi\nChote Bono Se Paso Ki Bel Khilegi\nPyar Karne Ki Permit Milegi\n\nAa Raha Hai Mera Ek Pictur Naya\nBachan Hai Villon Meri Heroine Jaya\nShubhash Ghai Ne Jab Mujhe Sign Kiya\nSath Baithke Hum Dono Ne Wine Piya\nJecky Chain Ko Sikhayi Maine Fight Action\nMere Gano Ko Churaye Mikal Jection\nActor Nahi Mai Criketar Bhi Hu\n\nMain To Kapil Se Badiya Hard Haetor Bhi Hu\nTabhi Ghabrake Gumbling Ne Shout Kiya\nJab Sachin Ko Maine Bold Out Kiya\nMain Aur Ratan Tata\nJab Lene Gaye Aata\nChkki Pe Mila Tyson\nSab Ko Bech Raha Tha Besan\n\nPt Usha Ne Mujhko Drinke\nColder Diya Tha\nJab Olympic Ki Daud Mein\nMaine Gold Liya Tha\nEk Jyotish Ne Mera Hath Dekha Tha\nNa Hoga Koi Mere Jaisa Aisa Kaha Tha\n\nMeri Bate Sunkar Dekho Hasna Sahi\nUse Juth Mankar Kahi Fasna Nahi\nMain Sab Sach Kahta Hu Aapki Kasam\nMaine Piya Nahi Whisky Bear Ya Rum\nStop That Stop That\nStop That Stop That\nStop That Stop That\nStop That Stop That\n\n#govinda #shipashetty #bollywoodsongs #90severgreen #shilpashetty \n\nStop That | Govinda | Devang Patel | Anu Malik | Gambler (1995)"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT5M39S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "17316757",
+          "likeCount": "91601",
+          "favoriteCount": "0",
+          "commentCount": "2784"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "9wBRatQLfhDgO2hGkQbpifCpBPg",
+        "id": "crdfx2RZbaY",
+        "snippet": {
+          "publishedAt": "2022-09-21T14:30:05Z",
+          "channelId": "UCfGkxkJDQG7fBbX9mBtYz0A",
+          "title": "CFG to CNF Conversion | Context Free Grammar to Chomsky Normal Form Conversion in Hindi",
+          "description": "CFG to CNF Conversion or Context Free Grammar to Chomsky Normal Form Conversion with examples in Hindi is the topic covered in this tutorial. This topic is from the subject Theory of Computer Science or Theoretical Computer Science.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/crdfx2RZbaY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/crdfx2RZbaY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/crdfx2RZbaY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/crdfx2RZbaY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/crdfx2RZbaY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Perfect Computer Engineer",
+          "tags": [
+            "cfg to cnf conversion",
+            "cfg to cnf conversion in hindi",
+            "context free grammar to chomsky normal form conversion",
+            "context free grammar to chomsky normal form conversion in hindi",
+            "cfg to cnf conversion examples",
+            "theory of computer science",
+            "theoretical computer science"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "CFG to CNF Conversion | Context Free Grammar to Chomsky Normal Form Conversion in Hindi",
+            "description": "CFG to CNF Conversion or Context Free Grammar to Chomsky Normal Form Conversion with examples in Hindi is the topic covered in this tutorial. This topic is from the subject Theory of Computer Science or Theoretical Computer Science.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT13M4S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "131993",
+          "likeCount": "2357",
+          "favoriteCount": "0",
+          "commentCount": "87"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6ZXiyQLlEcprtK43ZzFryiwjQVs",
+        "id": "xkyCnzDCfGw",
+        "snippet": {
+          "publishedAt": "2023-11-19T06:30:13Z",
+          "channelId": "UCfGkxkJDQG7fBbX9mBtYz0A",
+          "title": "Check whether the given grammar is ambiguous or not",
+          "description": "Check whether the given grammar is ambiguous or not in theoretical computer science ( TCS ) in Hindi is the topic taught in this lecture.\n\nPurchase notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xkyCnzDCfGw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xkyCnzDCfGw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xkyCnzDCfGw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xkyCnzDCfGw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xkyCnzDCfGw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Perfect Computer Engineer",
+          "tags": [
+            "check whether the given grammar is ambiguous or not",
+            "grammar is ambiguous or not",
+            "theoretical computer science"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "Check whether the given grammar is ambiguous or not",
+            "description": "Check whether the given grammar is ambiguous or not in theoretical computer science ( TCS ) in Hindi is the topic taught in this lecture.\n\nPurchase notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT9M5S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "30824",
+          "likeCount": "581",
+          "favoriteCount": "0",
+          "commentCount": "3"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "8-57J33VrZkIByA4mJ5Vc1IFXhE",
+        "id": "TDoa-UEajYI",
+        "snippet": {
+          "publishedAt": "2022-09-05T14:30:05Z",
+          "channelId": "UCfGkxkJDQG7fBbX9mBtYz0A",
+          "title": "Grammar | LMD | RMD & Parse Tree Generation",
+          "description": "This tutorial is about the generation of LMD, RMD and Parse tree from few given productions. This topic is from the subject Theoretical Computer Science or Theory of Computer Science in Hindi.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/TDoa-UEajYI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/TDoa-UEajYI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/TDoa-UEajYI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/TDoa-UEajYI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/TDoa-UEajYI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Perfect Computer Engineer",
+          "tags": [
+            "context free grammar",
+            "lmd",
+            "rmd",
+            "parse tree generation",
+            "theoretical computer science",
+            "theory of computer science",
+            "mumbai university"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "Grammar | LMD | RMD & Parse Tree Generation",
+            "description": "This tutorial is about the generation of LMD, RMD and Parse tree from few given productions. This topic is from the subject Theoretical Computer Science or Theory of Computer Science in Hindi.\n\nPurchase most updated notes right now, \nmore details below:\nhttps://perfectcomputerengineer.classx.co.in/new-courses/10\n\nPlaylist to Theoretical Computer Science:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vhxM2K0KpKMtRxrG0pYS00c\nPlaylist to Software Engineering:\nhttps://youtube.com/playlist?list=PLPIwNooIb9vgYGBaBDqufEfJC99oD3juf\nInternet of Things ( IoT ) Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viDc9TZ4Kx206NDMmquLlGc\nCryptography and System Security Playlist:\nhttps://youtube.com/playlist?list=PLPIwNooIb9viexdR0fCeMwTThgZBx4lBJ\n\n*Gears I use for this YouTube Channel:\nhttps://linktr.ee/perfectcomputerengineer\n\n*Let's connect:\nInstagram: https://www.instagram.com/planetojas/"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT15M42S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "60187",
+          "likeCount": "1688",
+          "favoriteCount": "0",
+          "commentCount": "43"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "avORueYBfB4c212trobie1q5tIA",
+        "id": "-r9fNoDc7eo",
+        "snippet": {
+          "publishedAt": "2026-03-17T08:37:00Z",
+          "channelId": "UC7sbc0Ed3_yMu-etXVpj7cg",
+          "title": "We talked to @dhruvrathee about the LPG Crisis in India | Khabr-e-Azam w/ Kunal Kamra & ROFL | E39",
+          "description": "Kunal Kamra Bangalore Show: https://in.bookmyshow.com/events/kunal-kamra-live/ET00407891\n\n*Hosted by*\nKunal Kamra: https://www.instagram.com/kuna_kamra/\nROFL Gandhi: https://www.instagram.com/roflgandhi2.0/\n\n*The Panel*\nDhruv Rathee: https://www.instagram.com/dhruvrathee/\nPulkit Mani: https://www.instagram.com/hunnywhoisfunny/\nAmeya Deshpande: https://www.instagram.com/trialdeshpande/\n\n*Editor*\nhttps://www.youtube.com/@VybhavSharma\n\n*Music by*\nhttps://www.youtube.com/@Mahansangeet\n\nCBSE Rick Roll video by:\nhttps://www.instagram.com/allaboutdrishh/\n\n\n0:00 - 4:38 - Intro\n4:39 - 5:25 - Cooking from Naale ki Gas?\n5:26 - 5:43 - Where is Baadshah?\n5:44 - 7:38 - Godi Aunties & LPG\n7:39 - 8:28 - Mazaa nahi aata\n8:29 - 12:40 - Cooking with water?\n12:41 - 14:54 - Kangana is back with her Opinion\n14:55 - 16:09 - Pushup every time Modi tells a lie\n16:10 - 17:52 - Jay Shah, Man of the Series?\n17:53 - 18:53 - CBSE Rick Rolled us?\n18:54 - 23:27 - Dhruv Rathee Hate?\n23:28 - 24:21 - Last Resort \n24:22 - 26:16 - Conclusion",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/-r9fNoDc7eo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/-r9fNoDc7eo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/-r9fNoDc7eo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/-r9fNoDc7eo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/-r9fNoDc7eo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Kunal Kamra",
+          "tags": [
+            "podcast",
+            "education",
+            "science",
+            "social science",
+            "politics",
+            "political",
+            "comedian",
+            "stand up comedy",
+            "stand up comedian",
+            "Indian",
+            "India",
+            "news",
+            "journalism",
+            "educational",
+            "funny"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "We talked to @dhruvrathee about the LPG Crisis in India | Khabr-e-Azam w/ Kunal Kamra & ROFL | E39",
+            "description": "Kunal Kamra Bangalore Show: https://in.bookmyshow.com/events/kunal-kamra-live/ET00407891\n\n*Hosted by*\nKunal Kamra: https://www.instagram.com/kuna_kamra/\nROFL Gandhi: https://www.instagram.com/roflgandhi2.0/\n\n*The Panel*\nDhruv Rathee: https://www.instagram.com/dhruvrathee/\nPulkit Mani: https://www.instagram.com/hunnywhoisfunny/\nAmeya Deshpande: https://www.instagram.com/trialdeshpande/\n\n*Editor*\nhttps://www.youtube.com/@VybhavSharma\n\n*Music by*\nhttps://www.youtube.com/@Mahansangeet\n\nCBSE Rick Roll video by:\nhttps://www.instagram.com/allaboutdrishh/\n\n\n0:00 - 4:38 - Intro\n4:39 - 5:25 - Cooking from Naale ki Gas?\n5:26 - 5:43 - Where is Baadshah?\n5:44 - 7:38 - Godi Aunties & LPG\n7:39 - 8:28 - Mazaa nahi aata\n8:29 - 12:40 - Cooking with water?\n12:41 - 14:54 - Kangana is back with her Opinion\n14:55 - 16:09 - Pushup every time Modi tells a lie\n16:10 - 17:52 - Jay Shah, Man of the Series?\n17:53 - 18:53 - CBSE Rick Rolled us?\n18:54 - 23:27 - Dhruv Rathee Hate?\n23:28 - 24:21 - Last Resort \n24:22 - 26:16 - Conclusion"
+          },
+          "defaultAudioLanguage": "en-IN"
+        },
+        "contentDetails": {
+          "duration": "PT26M17S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1976963",
+          "likeCount": "90309",
+          "favoriteCount": "0",
+          "commentCount": "4811"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "VY_af7ldO8qU4edD3vKEBDtOnEw",
+        "id": "6c-mOFZwP_8",
+        "snippet": {
+          "publishedAt": "2018-04-02T13:36:55Z",
+          "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+          "title": "L-5.9: What is Paging | Memory management |  Operating System",
+          "description": "In this video, you will understand the full concept of Paging which is most popular topic in memory management. Paging is a function of memory management where a computer will store and retrieve data from a device's secondary storage to the primary storage. Memory management is a crucial aspect of any computing device, and paging specifically is important to the implementation of virtual memory. It will be discussed in detail. #operatingsystem \n--------------------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n00:00 - What is Paging?\n08:38 - Page Table\n11:18 - Logical Address\n17:21 - Physical Address\n--------------------------------------------------------------------------------------------------------------------------------------\n👉Subscribe to our new channel:https://www.youtube.com/@varunainashots \n\n►Operating System (Complete Playlist): \nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p\n\nOther subject-wise playlist Links:\n--------------------------------------------------------------------------------------------------------------------------------------\n►Design and Analysis of algorithms (DAA):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHcmS4i14bI0VrMbZTUvlTa\n►Database Management System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y\n► Theory of Computation\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i\n►Artificial Intelligence:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI\n►Computer Networks (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_\n►Computer Architecture (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX\n►Structured Query Language (SQL):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHqU4HKL7-SITyuSIcD93id \n►Discrete Mathematics:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiH2wwES9vPWsEL6ipTaUSl3\n►Compiler Design:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc\n►Number System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFOet6KEEqDff1aXEGLdUzn\n►Cloud Computing & BIG Data:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHRHVUtR-O52MsrdUSrzuy4\n►Software Engineering:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2\n►Data Structure:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT\n►Graph Theory:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiG0M5FqjyoqB20Edk0tyzVt\n►Programming in C:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmiGl_DOuRMJYG8tOVuapB\n►Digital Logic:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmXg4NoX6R31AsC5LeCPHe\n\n---------------------------------------------------------------------------------------------------------------------------------------\nOur social media Links: \n► Subscribe to us on YouTube: https://www.youtube.com/gatesmashers\n►Subscribe to our new channel: https://www.youtube.com/@varunainashots\n► Like our page on Facebook: https://www.facebook.com/gatesmashers\n► Follow us on Instagram: https://www.instagram.com/gate.smashers\n► Follow us on Instagram: https://www.instagram.com/varunainashots\n► Follow us on Telegram: https://t.me/gatesmashersofficial\n► Follow us on Threads: https://www.threads.net/@gate.smashers\n-------------------------------------------------------------------------------------------------------------------------------------- \n►For Any Query, Suggestion or notes contribution:\nEmail us at: gatesmashers2018@gmail.com",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6c-mOFZwP_8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6c-mOFZwP_8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6c-mOFZwP_8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6c-mOFZwP_8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6c-mOFZwP_8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Gate Smashers",
+          "tags": [
+            "paging",
+            "Memory management",
+            "paging in operating system",
+            "paging and segmentation",
+            "paging and segmentation in operating system in hindi",
+            "paging and segmentation in os",
+            "what is paging",
+            "paging full concept",
+            "operating system",
+            "memory management in operating system",
+            "address translation",
+            "segmentation",
+            "virtual memory",
+            "numericals",
+            "knowledge gate",
+            "gate",
+            "Top",
+            "best",
+            "lectures",
+            "tutorials",
+            "videos",
+            "exam",
+            "net",
+            "os",
+            "functionality",
+            "goal",
+            "type",
+            "cpu",
+            "process",
+            "scheduling",
+            "deadlock",
+            "synchronization",
+            "memory management"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "L-5.9: What is Paging | Memory management |  Operating System",
+            "description": "In this video, you will understand the full concept of Paging which is most popular topic in memory management. Paging is a function of memory management where a computer will store and retrieve data from a device's secondary storage to the primary storage. Memory management is a crucial aspect of any computing device, and paging specifically is important to the implementation of virtual memory. It will be discussed in detail. #operatingsystem \n--------------------------------------------------------------------------------------------------------------------------------------\nTimestamps:\n00:00 - What is Paging?\n08:38 - Page Table\n11:18 - Logical Address\n17:21 - Physical Address\n--------------------------------------------------------------------------------------------------------------------------------------\n👉Subscribe to our new channel:https://www.youtube.com/@varunainashots \n\n►Operating System (Complete Playlist): \nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p\n\nOther subject-wise playlist Links:\n--------------------------------------------------------------------------------------------------------------------------------------\n►Design and Analysis of algorithms (DAA):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHcmS4i14bI0VrMbZTUvlTa\n►Database Management System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y\n► Theory of Computation\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i\n►Artificial Intelligence:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI\n►Computer Networks (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_\n►Computer Architecture (Complete Playlist):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX\n►Structured Query Language (SQL):\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHqU4HKL7-SITyuSIcD93id \n►Discrete Mathematics:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiH2wwES9vPWsEL6ipTaUSl3\n►Compiler Design:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc\n►Number System:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiFOet6KEEqDff1aXEGLdUzn\n►Cloud Computing & BIG Data:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiHRHVUtR-O52MsrdUSrzuy4\n►Software Engineering:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2\n►Data Structure:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT\n►Graph Theory:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiG0M5FqjyoqB20Edk0tyzVt\n►Programming in C:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmiGl_DOuRMJYG8tOVuapB\n►Digital Logic:\nhttps://www.youtube.com/playlist?list=PLxCzCOWd7aiGmXg4NoX6R31AsC5LeCPHe\n\n---------------------------------------------------------------------------------------------------------------------------------------\nOur social media Links: \n► Subscribe to us on YouTube: https://www.youtube.com/gatesmashers\n►Subscribe to our new channel: https://www.youtube.com/@varunainashots\n► Like our page on Facebook: https://www.facebook.com/gatesmashers\n► Follow us on Instagram: https://www.instagram.com/gate.smashers\n► Follow us on Instagram: https://www.instagram.com/varunainashots\n► Follow us on Telegram: https://t.me/gatesmashersofficial\n► Follow us on Threads: https://www.threads.net/@gate.smashers\n-------------------------------------------------------------------------------------------------------------------------------------- \n►For Any Query, Suggestion or notes contribution:\nEmail us at: gatesmashers2018@gmail.com"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT25M54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "2449688",
+          "likeCount": "45511",
+          "favoriteCount": "0",
+          "commentCount": "1401"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "XQp63FhCV0l59GQZBWWh03Frk1w",
+        "id": "VHL8hoUIWNw",
+        "snippet": {
+          "publishedAt": "2026-03-31T14:24:06Z",
+          "channelId": "UCoebwHSTvwalADTJhps0emA",
+          "title": "Claude Code LEAKED!",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VHL8hoUIWNw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VHL8hoUIWNw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VHL8hoUIWNw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/VHL8hoUIWNw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/VHL8hoUIWNw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Wes Bos",
+          "tags": [
+            "ES6",
+            "HTML",
+            "CSS",
+            "Javascript",
+            "Web Development",
+            "Coding",
+            "Design",
+            "Dev Tips",
+            "Web Design",
+            "Website",
+            "Web",
+            "Internet",
+            "Internet code",
+            "Tips",
+            "How To",
+            "tutorial",
+            "web design tuts",
+            "net tuts",
+            "web tuts",
+            "coding tutorial",
+            "advice",
+            "development advice",
+            "friendly internet",
+            "programming",
+            "programming help",
+            "html",
+            "css",
+            "javascript",
+            "workflow",
+            "code editing",
+            "design",
+            "graphic design",
+            "graphic designer",
+            "designer who codes",
+            "designers who code",
+            "design prototyping",
+            "Trello",
+            "Mind Maps",
+            "Responsive Web Design (Industry)"
+          ],
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Claude Code LEAKED!",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1M4S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "196497",
+          "likeCount": "6003",
+          "favoriteCount": "0",
+          "commentCount": "141"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "xmFKbDoJ_ewd9SK1AE5NnNE-bVQ",
+        "id": "NKjTajqtytQ",
+        "snippet": {
+          "publishedAt": "2023-06-27T03:39:21Z",
+          "channelId": "UCCKhH1p0tj1frvcD70tEyDg",
+          "title": "Extended Entity Relationship Models (EER diagrams)",
+          "description": "Having covered basic ER models in the previous video, we can now move on to Extended Entity Relationship models. The ability to use a specialization circle to define disjoint subsets, overlapping subsets, and unions is explored.\n\nIncidentally, the diagrams in this video were made using https://www.mural.co/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/NKjTajqtytQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/NKjTajqtytQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/NKjTajqtytQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/NKjTajqtytQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/NKjTajqtytQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Jacob Schrum",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Extended Entity Relationship Models (EER diagrams)",
+            "description": "Having covered basic ER models in the previous video, we can now move on to Extended Entity Relationship models. The ability to use a specialization circle to define disjoint subsets, overlapping subsets, and unions is explored.\n\nIncidentally, the diagrams in this video were made using https://www.mural.co/"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT10M22S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "98105",
+          "likeCount": "1232",
+          "favoriteCount": "0",
+          "commentCount": "18"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "y-SnTFlRG4k7bn8R0I5pXD3su5c",
+        "id": "UecKUN9AUaM",
+        "snippet": {
+          "publishedAt": "2026-03-26T17:07:51Z",
+          "channelId": "UCG7J20LhUeLl6y_Emi7OJrA",
+          "title": "Can MKBHD's Team Make ANY Phone Look Cinematic??",
+          "description": "Get 25% off your first year in Epidemic Sound with code STUDIO25 at https://share.epidemicsound.com/studioMAR26\n\nThe Studio shoots cinematic videos on smartphones... can Marques and Brandon guess what phones they used?\n\n~\nChapters:\n00:00 Shot on a Phone\n00:32 The Editing Team\n03:04 The Audio Team\n07:53 The Design Team\n10:13 The Meme Team\n13:20 The Producer Team\n16:16 The Dream Team\n18:13 Final Guesses\n\nShop the merch:\nhttps://shop.mkbhd.com\n\nJoin the Discord:\nhttps://discord.gg/mkbhd\n\nMusic licensed from Epidemic Sound:\nhttps://share.epidemicsound.com/thestudioGEN25\n\nFollow The Studio:\nhttps://twitter.com/TheStudio\nhttps://www.instagram.com/thestudio/\n\nFollow the staff:\nMarques Brownlee https://twitter.com/MKBHD\nOlivia Bransford https://instagram.com/@livbransford\nAdam Molina https://www.threads.com/@parmesanpapi17\nAlex Wolfe https://bsky.app/profile/alexwolfe.bsky.social\nAndrew Manganelli https://www.instagram.com/andrew_manganelli\nBrandon Havard https://www.instagram.com/havard.jpg/\nDavid Imel https://instagram.com/DurvidImel\nEllis Rovin https://instagram.com/ellisrovin\nEric Villa https://instagram/com/@eric.p.v\nHarper Makowsky https://instagram.com/harper_mak\nJono Tan https://www.instagram.com/burntbanana/\nMariah Zenk https://www.instagram.com/totallynotabusinessacc/\nMichael Emerick https://www.instagram.com/emerickm/\nMiles Somerville https://www.instagram.com/carswithmiles\nRich Ho https://instagram.com/richontrack\nRufus Mullhaput https://www.instagram.com/rmullhaupt/\nTim McMahon https://www.instagram.com/timmcmahonn/\nVinh Dang https://instagram.com/danggvinh\n\n\nEquipment used in this video and others:\nCanon EOS C70: https://geni.us/AtpxW\nCanon RF 15-35mm f/2.8L: https://howl.me/chHqd63eV8A\nCanon RF 28-70mm f/2.8L: https://geni.us/Tbimi\nSennheiser MKH-416: https://geni.us/jYxRVj\nSennheiser ME 2 lav: https://geni.us/0bpKiZX\nPowerDeWise lav: https://geni.us/SRX1Th\nZoom F8n Pro: https://geni.us/tuv7o8\nHollyland Lark Max: https://geni.us/mkJRt7\n\nShot & Edited by Rich Ho & Eric Villa\nTechnical Producer & Colorist - Rich Ho\nContent Strategist & Line Producer - Eric Villa\nAudio by Rufus Mallhalput\nGraphics by Tim McMahon and Michael Emerick",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/UecKUN9AUaM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/UecKUN9AUaM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/UecKUN9AUaM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/UecKUN9AUaM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/UecKUN9AUaM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "The Studio",
+          "tags": [
+            "MKBHD",
+            "The Studio",
+            "Smartphone Video",
+            "How to Shoot CINEMATIC Smartphone Video",
+            "How to Make Cinematic video",
+            "How to make YouTube videos",
+            "Smartphone video challenge",
+            "How to make cinematic smartphone videos"
+          ],
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-US",
+          "localized": {
+            "title": "Can MKBHD's Team Make ANY Phone Look Cinematic??",
+            "description": "Get 25% off your first year in Epidemic Sound with code STUDIO25 at https://share.epidemicsound.com/studioMAR26\n\nThe Studio shoots cinematic videos on smartphones... can Marques and Brandon guess what phones they used?\n\n~\nChapters:\n00:00 Shot on a Phone\n00:32 The Editing Team\n03:04 The Audio Team\n07:53 The Design Team\n10:13 The Meme Team\n13:20 The Producer Team\n16:16 The Dream Team\n18:13 Final Guesses\n\nShop the merch:\nhttps://shop.mkbhd.com\n\nJoin the Discord:\nhttps://discord.gg/mkbhd\n\nMusic licensed from Epidemic Sound:\nhttps://share.epidemicsound.com/thestudioGEN25\n\nFollow The Studio:\nhttps://twitter.com/TheStudio\nhttps://www.instagram.com/thestudio/\n\nFollow the staff:\nMarques Brownlee https://twitter.com/MKBHD\nOlivia Bransford https://instagram.com/@livbransford\nAdam Molina https://www.threads.com/@parmesanpapi17\nAlex Wolfe https://bsky.app/profile/alexwolfe.bsky.social\nAndrew Manganelli https://www.instagram.com/andrew_manganelli\nBrandon Havard https://www.instagram.com/havard.jpg/\nDavid Imel https://instagram.com/DurvidImel\nEllis Rovin https://instagram.com/ellisrovin\nEric Villa https://instagram/com/@eric.p.v\nHarper Makowsky https://instagram.com/harper_mak\nJono Tan https://www.instagram.com/burntbanana/\nMariah Zenk https://www.instagram.com/totallynotabusinessacc/\nMichael Emerick https://www.instagram.com/emerickm/\nMiles Somerville https://www.instagram.com/carswithmiles\nRich Ho https://instagram.com/richontrack\nRufus Mullhaput https://www.instagram.com/rmullhaupt/\nTim McMahon https://www.instagram.com/timmcmahonn/\nVinh Dang https://instagram.com/danggvinh\n\n\nEquipment used in this video and others:\nCanon EOS C70: https://geni.us/AtpxW\nCanon RF 15-35mm f/2.8L: https://howl.me/chHqd63eV8A\nCanon RF 28-70mm f/2.8L: https://geni.us/Tbimi\nSennheiser MKH-416: https://geni.us/jYxRVj\nSennheiser ME 2 lav: https://geni.us/0bpKiZX\nPowerDeWise lav: https://geni.us/SRX1Th\nZoom F8n Pro: https://geni.us/tuv7o8\nHollyland Lark Max: https://geni.us/mkJRt7\n\nShot & Edited by Rich Ho & Eric Villa\nTechnical Producer & Colorist - Rich Ho\nContent Strategist & Line Producer - Eric Villa\nAudio by Rufus Mallhalput\nGraphics by Tim McMahon and Michael Emerick"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT20M22S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "469866",
+          "likeCount": "27270",
+          "favoriteCount": "0",
+          "commentCount": "1170"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ric4zdATkWQ-UtKxAF1ZUPbljvE",
+        "id": "eGSsoSEppNU",
+        "snippet": {
+          "publishedAt": "2026-03-31T15:00:51Z",
+          "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+          "title": "the WORST hack of 2026",
+          "description": "Axios, the most popular HTTP library with over 100 million weekly downloads, was just hijacked in one of the most sophisticated supply chain attacks in history. A hacker took over the lead maintainer's npm account, injected a phantom dependency that deploys a cross-platform remote access trojan in 1.1 seconds, and the malware erases itself leaving no trace. I break down exactly how it happened, explain what a supply chain attack is, and show you how to check if YOUR system is affected.\n\nnpm supply chain attack, axios hacked, axios npm compromised, supply chain attack explained, npm install malware, remote access trojan, axios 1.14.1, plain-crypto-js, npm security, javascript security, open source security, postinstall script attack, supply chain hack 2026\n\nTIMESTAMPS:\n0:00 - npm install just became DANGEROUS\n0:41 - How the attack happened\n0:52 - What is Axios? (and why you probably have it)\n1:39 - The account takeover\n2:20 - The ONE line of code that did it all\n3:06 - How it was discovered\n3:32 - The postinstall dropper\n4:08 - The RAT payload (Mac, Windows, Linux)\n4:28 - The self-destruct (no evidence left)\n4:40 - What IS a supply chain attack?\n4:55 - The coffee analogy\n5:51 - Are YOU affected? Let's check together\n6:34 - Checking for the RAT on your system\n6:51 - What to do if you're compromised\n7:50 - Prayer\n9:19 - BONUS: Pikachu explains supply chain attacks\n\nALL COMMANDS, DETECTION SCRIPTS, IOCs, AND REMEDIATION:\nhttps://github.com/theNetworkChuck/axios-attack-guide\n\nQuick check:\nnpm list axios\nnpm list -g axios\n\nBAD VERSIONS: 1.14.1 and 0.30.4\nSAFE VERSIONS: 1.14.0 and 0.30.3\n\nOne command that would have BLOCKED this attack:\nnpm config set min-release-age 3\n\nRESOURCES:\nSocket.dev (first to detect): https://socket.dev/blog/axios-npm-package-compromised\nStepSecurity deep dive: https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan\nGitHub Issue: https://github.com/axios/axios/issues/10604\nHuntress Blog: https://www.huntress.com/blog/supply-chain-compromise-axios-npm-package\n\nJohn Hammond Video: https://youtu.be/A58cV17avpM\nJohn Hammond Livestream: https://www.youtube.com/watch?v=A-KpP-6Dt8E\n\nSUPPORT NETWORKCHUCK:\nNetworkChuck Academy: https://academy.networkchuck.com\n\nFOLLOW ME EVERYWHERE:\nTwitter: https://twitter.com/networkchuck\nInstagram: https://www.instagram.com/networkchuck\nTikTok: https://www.tiktok.com/@networkchuck\nDiscord: https://discord.gg/networkchuck\n\nREADY TO LEARN??\nNetworkChuck Academy: https://academy.networkchuck.com\nYouTube Membership: https://www.youtube.com/networkchuck/join\n\n#npm #supplychain #cybersecurity",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/eGSsoSEppNU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/eGSsoSEppNU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/eGSsoSEppNU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/eGSsoSEppNU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/eGSsoSEppNU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "NetworkChuck",
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "the WORST hack of 2026",
+            "description": "Axios, the most popular HTTP library with over 100 million weekly downloads, was just hijacked in one of the most sophisticated supply chain attacks in history. A hacker took over the lead maintainer's npm account, injected a phantom dependency that deploys a cross-platform remote access trojan in 1.1 seconds, and the malware erases itself leaving no trace. I break down exactly how it happened, explain what a supply chain attack is, and show you how to check if YOUR system is affected.\n\nnpm supply chain attack, axios hacked, axios npm compromised, supply chain attack explained, npm install malware, remote access trojan, axios 1.14.1, plain-crypto-js, npm security, javascript security, open source security, postinstall script attack, supply chain hack 2026\n\nTIMESTAMPS:\n0:00 - npm install just became DANGEROUS\n0:41 - How the attack happened\n0:52 - What is Axios? (and why you probably have it)\n1:39 - The account takeover\n2:20 - The ONE line of code that did it all\n3:06 - How it was discovered\n3:32 - The postinstall dropper\n4:08 - The RAT payload (Mac, Windows, Linux)\n4:28 - The self-destruct (no evidence left)\n4:40 - What IS a supply chain attack?\n4:55 - The coffee analogy\n5:51 - Are YOU affected? Let's check together\n6:34 - Checking for the RAT on your system\n6:51 - What to do if you're compromised\n7:50 - Prayer\n9:19 - BONUS: Pikachu explains supply chain attacks\n\nALL COMMANDS, DETECTION SCRIPTS, IOCs, AND REMEDIATION:\nhttps://github.com/theNetworkChuck/axios-attack-guide\n\nQuick check:\nnpm list axios\nnpm list -g axios\n\nBAD VERSIONS: 1.14.1 and 0.30.4\nSAFE VERSIONS: 1.14.0 and 0.30.3\n\nOne command that would have BLOCKED this attack:\nnpm config set min-release-age 3\n\nRESOURCES:\nSocket.dev (first to detect): https://socket.dev/blog/axios-npm-package-compromised\nStepSecurity deep dive: https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan\nGitHub Issue: https://github.com/axios/axios/issues/10604\nHuntress Blog: https://www.huntress.com/blog/supply-chain-compromise-axios-npm-package\n\nJohn Hammond Video: https://youtu.be/A58cV17avpM\nJohn Hammond Livestream: https://www.youtube.com/watch?v=A-KpP-6Dt8E\n\nSUPPORT NETWORKCHUCK:\nNetworkChuck Academy: https://academy.networkchuck.com\n\nFOLLOW ME EVERYWHERE:\nTwitter: https://twitter.com/networkchuck\nInstagram: https://www.instagram.com/networkchuck\nTikTok: https://www.tiktok.com/@networkchuck\nDiscord: https://discord.gg/networkchuck\n\nREADY TO LEARN??\nNetworkChuck Academy: https://academy.networkchuck.com\nYouTube Membership: https://www.youtube.com/networkchuck/join\n\n#npm #supplychain #cybersecurity"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT11M",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "446748",
+          "likeCount": "19161",
+          "favoriteCount": "0",
+          "commentCount": "1586"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "bL0K1PU8SOEIQzmOEMJ2QDyahCQ",
+        "id": "VUsHgdv0Phw",
+        "snippet": {
+          "publishedAt": "2026-02-28T06:01:03Z",
+          "channelId": "UCEe4jk7gj4z59VCUQACMbWg",
+          "title": "Macbook charger issue😭 #minivlog #shorts #macbook #apple #youtubeshorts #ytshorts",
+          "description": "My MacBook is working perfectly, but the charger suddenly stopped charging within just one month 😭⚡\nI tried different sockets and checked the cable, but the issue was with the adapter. Thankfully, it’s still under Apple’s 1-year warranty 🙌\nNow heading for a replacement. Always keep your invoice safe!\n\n#MacBook #AppleWarranty #ChargerIssue #TechShorts #StudentLife",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VUsHgdv0Phw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VUsHgdv0Phw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VUsHgdv0Phw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/VUsHgdv0Phw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/VUsHgdv0Phw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "RIITIANS",
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Macbook charger issue😭 #minivlog #shorts #macbook #apple #youtubeshorts #ytshorts",
+            "description": "My MacBook is working perfectly, but the charger suddenly stopped charging within just one month 😭⚡\nI tried different sockets and checked the cable, but the issue was with the adapter. Thankfully, it’s still under Apple’s 1-year warranty 🙌\nNow heading for a replacement. Always keep your invoice safe!\n\n#MacBook #AppleWarranty #ChargerIssue #TechShorts #StudentLife"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT1M",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "500907",
+          "likeCount": "19148",
+          "favoriteCount": "0",
+          "commentCount": "97"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "KndmYcyPolUllTP4TBcb2rKEm40",
+        "id": "aJY_JuGDWSU",
+        "snippet": {
+          "publishedAt": "2026-03-12T22:23:57Z",
+          "channelId": "UCWFKCr40YwOZQx8FHU_ZqqQ",
+          "title": "They didn't mention this... - S26 Ultra Durability Test",
+          "description": "Samsung tried to make the new S26 Ultra more Private. But I'll reveal everything. Get a dbrand case or Prism Screen Protector for your smartphone HERE: https://www.dbrand.com/buy/s26-ultra The new S26 ultra has a new Privacy Screen this year. We will use an angle finder to figure out exactly at what angle that screen is visible from. AND we will see if Samsung fix the camera lenses coming off on the S26 Ultra that we saw on last years smartphone.  They wont come off on their own - the lenses are very secure. \n\nGet my smartphone tool kit here: https://www.ifixit.com/JerryRig\n\nWatch the Samsung S26 Ultra Teardown video here: https://youtu.be/TRW4W7KkJXs",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/aJY_JuGDWSU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/aJY_JuGDWSU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/aJY_JuGDWSU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/aJY_JuGDWSU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/aJY_JuGDWSU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "JerryRigEverything",
+          "tags": [
+            "S26 ultra",
+            "S26",
+            "Samsung S26 ultra",
+            "best android",
+            "iphone",
+            "best smartphone",
+            "smartphone",
+            "technology",
+            "tech",
+            "Mobile phone",
+            "gaming phone",
+            "Professional phone",
+            "samsung galaxy s26 ultra",
+            "galaxy s26",
+            "best phone 2026",
+            "most durable phone"
+          ],
+          "categoryId": "26",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "They didn't mention this... - S26 Ultra Durability Test",
+            "description": "Samsung tried to make the new S26 Ultra more Private. But I'll reveal everything. Get a dbrand case or Prism Screen Protector for your smartphone HERE: https://www.dbrand.com/buy/s26-ultra The new S26 ultra has a new Privacy Screen this year. We will use an angle finder to figure out exactly at what angle that screen is visible from. AND we will see if Samsung fix the camera lenses coming off on the S26 Ultra that we saw on last years smartphone.  They wont come off on their own - the lenses are very secure. \n\nGet my smartphone tool kit here: https://www.ifixit.com/JerryRig\n\nWatch the Samsung S26 Ultra Teardown video here: https://youtu.be/TRW4W7KkJXs"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT8M42S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1154097",
+          "likeCount": "42837",
+          "favoriteCount": "0",
+          "commentCount": "2346"
+        }
+      }
+    ],
+    "nextPageToken": "CBQQAA",
+    "pageInfo": {
+      "totalResults": 5886,
+      "resultsPerPage": 20
+    }
+  },
+  "subscriptions": {
+    "kind": "youtube#SubscriptionListResponse",
+    "etag": "nzbI9-VWr_qd4Vj6sQk_VkS1FJM",
+    "nextPageToken": "CBQQAA",
+    "pageInfo": {
+      "totalResults": 475,
+      "resultsPerPage": 20
+    },
+    "items": [
+      {
+        "kind": "youtube#subscription",
+        "etag": "CR3YjQOL-E40beJjvW1dQw6XRKY",
+        "id": "SZ__Jg81qKyE6xUQ1e0Fag_uCfOdQDCziC-BlyQ73B4",
+        "snippet": {
+          "publishedAt": "2022-02-06T18:00:35.705468Z",
+          "title": "Dhruv Rathee",
+          "description": "I love breaking down complex issues in simple words. \n\nLearning, Awareness and Education is the purpose of this channel. Dhruv Rathee is a Youtube educator whose expertise lies in doing simplified and objective explainers of complex topics. Educate yourself on important things which matter in your life and learn how you can make the world a better place for yourself and for everyone else! \n\nBe the change you want to see. Join in by clicking the Subscribe button! :)",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC-CSyyi47VX1lD9zyeABW3w"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ATJuCH36wHPiFwumVBm423ouLVGQtq2pkPMOlSCclqqXErazOWyl4n07MRmbFnSJTL5P02Fq=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ATJuCH36wHPiFwumVBm423ouLVGQtq2pkPMOlSCclqqXErazOWyl4n07MRmbFnSJTL5P02Fq=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ATJuCH36wHPiFwumVBm423ouLVGQtq2pkPMOlSCclqqXErazOWyl4n07MRmbFnSJTL5P02Fq=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "aCdujMBvXKnoKuHyjrEv_o4BMXM",
+        "id": "SZ__Jg81qKyE6xUQ1e0FatYsjgu-qEQKbai8Ezm2Ad4",
+        "snippet": {
+          "publishedAt": "2025-12-08T14:51:59.901569Z",
+          "title": "Linus Tech Tips",
+          "description": "Linus Tech Tips is a passionate team of \"professionally curious\" experts in consumer technology and video production who aim to educate and entertain.\n\nSponsorship Inquiries: partnerships@linusmediagroup.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "Xz6fhqx62w2QmDamFjlZ2jd3OZM",
+        "id": "SZ__Jg81qKznXZwimqqvbgveNvssIatSpqVF20lZODo",
+        "snippet": {
+          "publishedAt": "2025-04-28T07:46:26.719319Z",
+          "title": "Fireship",
+          "description": "High-intensity ⚡ code tutorials and tech news to help you ship your app faster. New videos every week covering the topics every programmer should know. \n\nThe original home of #100SecondsOfCode #TheCodeReport and #CodeThisNotThat. Created by Jeff Delaney. \n\nWant more Fireship?\n\n🗞️ Newsletter – https://bytes.dev\n🧠 Courses – https://fireship.dev",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCsBjURrPoezykLs9EqgamOA"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "PUJj7Qwm4y51Rm4vUTTBCyBFmvQ",
+        "id": "SZ__Jg81qKznXZwimqqvbv0YOU4K7-3sqFTo4MB06LI",
+        "snippet": {
+          "publishedAt": "2025-06-28T07:29:54.849591Z",
+          "title": "Gaurav Thakur",
+          "description": "This is not a channel.\nIt’s a lens.\n\nGeopolitics, history, and global power — through causal structure.\nThrough the SciCo lens.\n\nWe don’t analyze headlines.\nWe trace incentives.\nWe map geography.\nWe decode structural forces.\n\nWars, alliances, trade routes, demographic shifts — nothing moves in isolation.\n\nThis is about understanding the architecture of power.\n\nIf you want comforting narratives, look elsewhere.\nIf you crave true causality, you’re in the right place.\n\n— Gaurav Thakur\nInstagram: @gauravzthakur",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCRgMIwmmh1-2k5HeTQ2cdkQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nN4JNqHsIvck_6leJoMUWw3PQzNSRXL97ugjAn6_TU7mA=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nN4JNqHsIvck_6leJoMUWw3PQzNSRXL97ugjAn6_TU7mA=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nN4JNqHsIvck_6leJoMUWw3PQzNSRXL97ugjAn6_TU7mA=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "VqLTSl1BchUlSfOZFmFutz9pctg",
+        "id": "SZ__Jg81qKyE6xUQ1e0Fai1ESpEjG2qMB3jw9RMjgb8",
+        "snippet": {
+          "publishedAt": "2023-11-26T05:30:30.155875Z",
+          "title": "JerryRigEverything",
+          "description": "I review technology from the inside. \nEcoFlow Global Ambassador.\n\nSEND ME STUFF: \n125 E Main St. Suite 335\nAmerican Fork, Ut. \n84003\n\nANYTHING SENT TO THE ABOVE ADDRESS will not be returned. \nContact: JerryRigEverything at gmail dot com\n\nVideos are for Entertainment Purposes only.  Attempt any repairs at your own risk. \n\nJerryRigEverything is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to amazon.com.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCWFKCr40YwOZQx8FHU_ZqqQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ebXyJhsgpfIHg4PXw3eSFTeSx6Ud1us26Gwgshe9jPBvSu82SpQkFmc1GK7q2Go2KJePYQ5Icg=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ebXyJhsgpfIHg4PXw3eSFTeSx6Ud1us26Gwgshe9jPBvSu82SpQkFmc1GK7q2Go2KJePYQ5Icg=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ebXyJhsgpfIHg4PXw3eSFTeSx6Ud1us26Gwgshe9jPBvSu82SpQkFmc1GK7q2Go2KJePYQ5Icg=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "G3fnU1dM1bHfEKKyZLSGntCZPZc",
+        "id": "SZ__Jg81qKyE6xUQ1e0FaopVrQHH-svqGGpXesEgp2Q",
+        "snippet": {
+          "publishedAt": "2020-10-14T05:46:38.524823Z",
+          "title": "Marques Brownlee",
+          "description": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!\n\nbusiness@MKBHD.com\n\nNYC",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCBJycsmduvYEL83R_U4JriQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "qqOdHdnWdAuSISdMlYbE7ZUUJuw",
+        "id": "SZ__Jg81qKyE6xUQ1e0FakLAujPceb-5uQ_GtOGT1mA",
+        "snippet": {
+          "publishedAt": "2020-09-22T11:09:27.899812Z",
+          "title": "Mrwhosetheboss",
+          "description": "Let's become the Greatest Tech Community on the Planet 🌍\n\nI'm Arun Maini and I'm on a mission to make the most FUN and USEFUL Tech videos on the Planet! 🙏",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/a_1U9tYmozHPhZhsLiqqQ_XcYbhlmG_X1fsTdBWAHBjLmRN0haiv1xa_owiit7p8xyKDlMF1LXw=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/a_1U9tYmozHPhZhsLiqqQ_XcYbhlmG_X1fsTdBWAHBjLmRN0haiv1xa_owiit7p8xyKDlMF1LXw=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/a_1U9tYmozHPhZhsLiqqQ_XcYbhlmG_X1fsTdBWAHBjLmRN0haiv1xa_owiit7p8xyKDlMF1LXw=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "lkXQMX26XEskeO6_do0Wm38H12M",
+        "id": "SZ__Jg81qKyqw8qxgwgt1BTVr3lpihyZIkF8pXfzU-Y",
+        "snippet": {
+          "publishedAt": "2026-02-12T18:40:58.588024Z",
+          "title": "Vizuara",
+          "description": "We are team Vizuara, a fast-growing AI startup. \n\nwww.vizuara.ai\n\nVizuara is founded by alumni from IIT Madras, MIT, and Purdue University. \n\nFor questions, please email hello@vizuara.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/yntQR4LR2AgPtQk7OyMGxn0-pKyxgaV4NtEWHFf_RTpXC_4BUGSJvzImvFtnform2KVNkzP_iQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/yntQR4LR2AgPtQk7OyMGxn0-pKyxgaV4NtEWHFf_RTpXC_4BUGSJvzImvFtnform2KVNkzP_iQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/yntQR4LR2AgPtQk7OyMGxn0-pKyxgaV4NtEWHFf_RTpXC_4BUGSJvzImvFtnform2KVNkzP_iQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "k_j5UkQdWbw-4pM3ftErZ-osEN0",
+        "id": "SZ__Jg81qKyE6xUQ1e0Fak64zjSJMBdnPaXvkJ0bITI",
+        "snippet": {
+          "publishedAt": "2022-09-14T20:12:21.926266Z",
+          "title": "Biswa Kalyan Rath",
+          "description": "I am Biswa and I am a stand up comedian. This is my stand up comedy channel.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCyOyIUC4bBPjNWkd5gG30TA"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nL4Zms0mlHSqvn3XCTfchOp2JSJn0EYk5S9sNZVgNJiQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nL4Zms0mlHSqvn3XCTfchOp2JSJn0EYk5S9sNZVgNJiQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nL4Zms0mlHSqvn3XCTfchOp2JSJn0EYk5S9sNZVgNJiQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "WkPjOMZ63PDw-7Fs7cjCq0YjzKI",
+        "id": "SZ__Jg81qKyE6xUQ1e0FauFQdbKIpBFBFKvN5Po8saU",
+        "snippet": {
+          "publishedAt": "2023-11-18T19:14:16.294717Z",
+          "title": "NetworkChuck",
+          "description": "Welcome to NetworkChuck!\n\nI LOVE Information Technology!! My goal is to help as MANY PEOPLE AS POSSIBLE jump into a career in the IT field through obtaining IT Certifications. I talk about Cisco Certifications, CompTIA, AWS, Microsoft...pretty much EVERYTHING in IT. As a CBT Nuggets Trainer, it's also my passion to TEACH information technology and to make it FUN. \n\nIf your goals are to obtain your CCNA, CompTIA A+, CompTIA Network+...I'm here to help you with that goal in any way I can!\n\n*****Interested in Sponsoring NetworkChuck? Email chuck@networkchuck.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "YQxISUB2FSxv-0tn74rb2eCFuaY",
+        "id": "SZ__Jg81qKyE6xUQ1e0Fal_A_SRwNN3aGxmvVB9GtLs",
+        "snippet": {
+          "publishedAt": "2025-08-04T15:42:15.912334Z",
+          "title": "Amika Studio",
+          "description": "Welcome to Amika Studio, your ultimate source for all things home design, architecture, and interior inspiration.\n\n🏡 Explore Home Design Brilliance: Dive into the world of innovative home designs, where creativity knows no bounds. Discover the latest trends, breathtaking architectural marvels, and unique interior design ideas that transform houses into homes.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCyO9K3_tU2OTrNljdHm7L_g"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/M6rM1sFagtz4x8yhzwy6seLJ3o--z9i6wprqx3VVysGZ4qAegKqnKKSrUZboSC2A1h5Jqdio=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/M6rM1sFagtz4x8yhzwy6seLJ3o--z9i6wprqx3VVysGZ4qAegKqnKKSrUZboSC2A1h5Jqdio=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/M6rM1sFagtz4x8yhzwy6seLJ3o--z9i6wprqx3VVysGZ4qAegKqnKKSrUZboSC2A1h5Jqdio=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "2ETssnGdTj40ojvnO9LaMCVR00o",
+        "id": "SZ__Jg81qKx1FXTikHMnXW-bWIja2YlBCO6XmX5VvtQ",
+        "snippet": {
+          "publishedAt": "2026-03-06T19:39:38.441862Z",
+          "title": "Rahul Subramanian",
+          "description": "I create comedy. You like comedy?",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCvgMH5bd8JU_3KZ0BnBL4Vg"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/bxVxic_WY1hs-8eT-1F0UyF4I8ihMVt5RIxZ_KUWGo2ESBwI_xvBG7mreIHfYAprretXZm261M0=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/bxVxic_WY1hs-8eT-1F0UyF4I8ihMVt5RIxZ_KUWGo2ESBwI_xvBG7mreIHfYAprretXZm261M0=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/bxVxic_WY1hs-8eT-1F0UyF4I8ihMVt5RIxZ_KUWGo2ESBwI_xvBG7mreIHfYAprretXZm261M0=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "5-hrG9mCQKW_p_BfLUP7O2gBwjw",
+        "id": "SZ__Jg81qKyE6xUQ1e0FaqlEvRC0trhmeUc8pT8AgKY",
+        "snippet": {
+          "publishedAt": "2020-08-05T11:52:47.380712Z",
+          "title": "Tanmay Bhat",
+          "description": "Hi it’s me",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC0rE2qq81of4fojo-KhO5rg"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/kbO4TsJR2jjvQJb3NCo6n4Tyhi54sMgNYvc9WZuRKnmZPxVd6N0altmFS4uZOdYrZ2lecuJQNg=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/kbO4TsJR2jjvQJb3NCo6n4Tyhi54sMgNYvc9WZuRKnmZPxVd6N0altmFS4uZOdYrZ2lecuJQNg=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/kbO4TsJR2jjvQJb3NCo6n4Tyhi54sMgNYvc9WZuRKnmZPxVd6N0altmFS4uZOdYrZ2lecuJQNg=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "LEB_OTSTp_QKfeMCc8Vclvj8Q38",
+        "id": "SZ__Jg81qKyE6xUQ1e0FairqNCLDTR5z5IGjAZb5ug0",
+        "snippet": {
+          "publishedAt": "2020-10-06T06:58:25.540227Z",
+          "title": "Samay Raina",
+          "description": "I do it for the laugh emoji",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCAov2BBv1ZJav0c_yHEciAw"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_msUercxyRDA0NKQsaIS0IXMTCF_GId4oiTzQYyKbP4AI4=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_msUercxyRDA0NKQsaIS0IXMTCF_GId4oiTzQYyKbP4AI4=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_msUercxyRDA0NKQsaIS0IXMTCF_GId4oiTzQYyKbP4AI4=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "Bh7uXepkLWqP-OfQLrLOexEPAPI",
+        "id": "SZ__Jg81qKyE6xUQ1e0FaizRljgyRrD_Gk9DEVDlEko",
+        "snippet": {
+          "publishedAt": "2026-03-05T12:32:05.148266Z",
+          "title": "IBM Technology",
+          "description": "Whether it’s AI, automation, cybersecurity, data science, DevOps, quantum computing or anything in between, we provide educational content on the biggest topics in tech. Subscribe to build your skillset, learn about new trends, and gain insights from IBM experts. \n\nThis channel follows the IBM Social Computing Guidelines.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCKWaEZ-_VweaEx1j62do_vQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "5KbAd9ZqkRU_aZdmNbg1iYidpSA",
+        "id": "SZ__Jg81qKznXZwimqqvbgtEHTEUpCCCdUN0OREHIVo",
+        "snippet": {
+          "publishedAt": "2025-08-21T16:50:37.709942Z",
+          "title": "Perfect Computer Engineer",
+          "description": "Perfect Computer Engineer focusses primarily on Computer Engineering subjects.\nWe have covered subjects like:\n* Theoretical Computer Science \n* Distributed Computing\n* Natural Language Processing\n* Big Data Analytics\n* Artificial Intelligence\n* Mobile Communication & Computing\n* Cryptography & System Security\n* Digital Signal & Image Processing\n* System Programming & Compiler Construction\n* Internet of Things\n* Software Engineering\n* Human Machine Interaction\n* Blockchain Technology \n* Analysis of Algorithms \n* Machine Learning \n* Data Warehouse & Mining \n* Computer Network \nand many many more subjects in Hindi. We also provide E-books/notes so our students could achieve maximum marks in their University Exam.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCfGkxkJDQG7fBbX9mBtYz0A"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mxDKqnkjgRZf95WnSoe8qV8PACjsklmBCdyuHQMoPJZnI=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mxDKqnkjgRZf95WnSoe8qV8PACjsklmBCdyuHQMoPJZnI=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mxDKqnkjgRZf95WnSoe8qV8PACjsklmBCdyuHQMoPJZnI=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "PIlx6OhJzzzWdCNgJrML41p_ym8",
+        "id": "SZ__Jg81qKyE6xUQ1e0FatAjpLsetLrRV02azrV5omM",
+        "snippet": {
+          "publishedAt": "2025-10-14T16:33:46.311412Z",
+          "title": "Johnny Harris",
+          "description": "Independent journalist making videos that help you better understand the world\nJoin our community: https://newpress.com/\nInquiries: newpress@unitedtalent.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCmGSJVG3mCRXVOP4yZrU1Dw"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kswBDn49WW5IneVE-5RlKyud5GvdzyQQ5SJQyVvJ4S3pk=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kswBDn49WW5IneVE-5RlKyud5GvdzyQQ5SJQyVvJ4S3pk=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kswBDn49WW5IneVE-5RlKyud5GvdzyQQ5SJQyVvJ4S3pk=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "FkqyYrhWownRkfrZ5v-9fY0Bvo8",
+        "id": "SZ__Jg81qKyE6xUQ1e0FatLmAjwjuOtPvc8pEJKjn8I",
+        "snippet": {
+          "publishedAt": "2026-03-03T10:55:54.812188Z",
+          "title": "3Blue1Brown",
+          "description": "My name is Grant Sanderson. Videos here cover a variety of topics in math, or adjacent fields like physics and CS, all with an emphasis on visualizing the core ideas. The goal is to use animation to help elucidate and motivate otherwise tricky topics, and for difficult problems to be made simple with changes in perspective.\n\nFor more information, other projects, FAQs, and inquiries see the website: https://www.3blue1brown.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCYO_jab_esuFRV4b17AJtAw"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "FqsNDvYMbDxcSWwWAQMVan8YIL8",
+        "id": "SZ__Jg81qKyE6xUQ1e0Fas4PJmEL9iH_qUJ4QnL7EGU",
+        "snippet": {
+          "publishedAt": "2026-02-15T12:19:18.610966Z",
+          "title": "KnowledgeGATE by Sanchit Sir",
+          "description": "KnowledgeGATE by Sanchit Sir helps students to prepare for GATE, NET, PSU, and University/semester Exams.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCA6yfpYhy5sWMjRGOT-OAIQ"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/HvqQalW-Omtg7BQNp-HRTHBHV1f7sTvNw3T83vwl5yKZuT4NYu9JiAaB7hdlsVlsS0Gd6XtJKQs=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/HvqQalW-Omtg7BQNp-HRTHBHV1f7sTvNw3T83vwl5yKZuT4NYu9JiAaB7hdlsVlsS0Gd6XtJKQs=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/HvqQalW-Omtg7BQNp-HRTHBHV1f7sTvNw3T83vwl5yKZuT4NYu9JiAaB7hdlsVlsS0Gd6XtJKQs=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "8ckra9odtteIZIz7etE9z2goJw0",
+        "id": "SZ__Jg81qKyXiIHGc9sZywPpSgdNLbAndNCFMcewVCU",
+        "snippet": {
+          "publishedAt": "2026-03-16T19:05:34.808807Z",
+          "title": "Megaprojects",
+          "description": "Megaprojects is a program all about humanity's greatest achievements. \n\nWith Simon Whistler.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC0woBco6Dgcxt0h8SwyyOmw"
+          },
+          "channelId": "UCRnSwcDfuYfwakHSwPSjNXQ",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mmp5dIlnI4qdI09LIJnEItS_8bB5T1jUj03kZbIvzH1rE=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mmp5dIlnI4qdI09LIJnEItS_8bB5T1jUj03kZbIvzH1rE=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mmp5dIlnI4qdI09LIJnEItS_8bB5T1jUj03kZbIvzH1rE=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "playlists": {
+    "kind": "youtube#playlistListResponse",
+    "etag": "YfQBHPG9VxJdK3gFnNYwe6JqvhA",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 20
+    },
+    "items": []
+  }
+}
