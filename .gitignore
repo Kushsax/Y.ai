@@ -40,3 +40,10 @@ youtube_profile.json
 # youtube_all_data.json
 backend/youtube_profile.json
 backend/youtube_all_data.json
+
+# YAI Monorepo Build Outputs
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+coverage/

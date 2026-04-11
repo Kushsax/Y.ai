@@ -88,27 +88,29 @@ export default function AttentionPage() {
           <div className="card-title" style={{ marginBottom: "16px" }}>
             Attention Weights — Layer {selectedLayer}, Head {selectedHead}
           </div>
-          <svg width="100%" viewBox={`0 0 600 ${height}`} style={{ overflow: "visible" }}>
-            {attentionData.inputTokens.map((tok, i) => (
-              <text key={`in-${i}`} x={130} y={leftY(i) + 4} textAnchor="end" fill="#a3a3a3"
-                style={{ fontSize: "11px", fontFamily: "monospace" }}>
-                {tok.replace(/_/g, " ")}
-              </text>
-            ))}
-            {attentionData.outputTokens.map((tok, j) => (
-              <text key={`out-${j}`} x={470} y={rightY(j) + 4} textAnchor="start" fill="#a3a3a3"
-                style={{ fontSize: "11px", fontFamily: "Inter, sans-serif" }}>
-                {tok}
-              </text>
-            ))}
-            {activeHead && activeHead.weights.map((row, i) =>
-              row.map((w, j) => w > 0.03 ? (
-                <line key={`${i}-${j}`} x1={140} y1={leftY(i)} x2={460} y2={rightY(j)}
-                  stroke="#d4af37" strokeWidth={w * 6} opacity={Math.min(1, w * 3)}
-                  style={{ transition: "opacity 0.3s" }} />
-              ) : null)
-            )}
-          </svg>
+          <div style={{ overflow: "auto", maxHeight: "600px", width: "100%", paddingRight: "10px" }}>
+            <svg style={{ minWidth: "500px", height: `${height}px`, overflow: "visible" }} viewBox={`0 0 600 ${height}`}>
+              {attentionData.inputTokens.map((tok, i) => (
+                <text key={`in-${i}`} x={130} y={leftY(i) + 4} textAnchor="end" fill="#a3a3a3"
+                  style={{ fontSize: "11px", fontFamily: "monospace" }}>
+                  {tok.replace(/_/g, " ")}
+                </text>
+              ))}
+              {attentionData.outputTokens.map((tok, j) => (
+                <text key={`out-${j}`} x={470} y={rightY(j) + 4} textAnchor="start" fill="#a3a3a3"
+                  style={{ fontSize: "11px", fontFamily: "Inter, sans-serif" }}>
+                  {tok}
+                </text>
+              ))}
+              {activeHead && activeHead.weights.map((row, i) =>
+                row.map((w, j) => w > 0.03 ? (
+                  <line key={`${i}-${j}`} x1={140} y1={leftY(i)} x2={460} y2={rightY(j)}
+                    stroke="#d4af37" strokeWidth={w * 6} opacity={Math.min(1, w * 3)}
+                    style={{ transition: "opacity 0.3s" }} />
+                ) : null)
+              )}
+            </svg>
+          </div>
         </div>
 
         {/* Top Features per Topic */}
