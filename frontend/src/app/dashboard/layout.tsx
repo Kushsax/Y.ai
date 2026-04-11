@@ -13,6 +13,14 @@ const NAV_ITEMS = [
   { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
 ];
 
+const YAI_NAV_ITEMS = [
+  { href: "/dashboard/attention", label: "ATTENTION" },
+  { href: "/dashboard/timeline", label: "TIMELINE" },
+  { href: "/dashboard/causal", label: "CAUSAL DAG" },
+  { href: "/dashboard/whatif", label: "WHAT-IF" },
+  { href: "/dashboard/feedback", label: "FEEDBACK" },
+];
+
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
@@ -53,6 +61,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Link>
 
         {/* NAVIGATION */}
+<<<<<<< HEAD
         <nav className="dashboard-nav" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
           <Link 
             href="/dashboard"
@@ -64,6 +73,68 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             }}
           >
             DASHBOARD
+=======
+        <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+          {NAV_ITEMS.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link 
+                key={item.href} 
+                href={item.href}
+                style={{
+                  fontFamily: "var(--font-sans)",
+                  fontSize: "0.6875rem",
+                  letterSpacing: "0.15em",
+                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                  textDecoration: "none",
+                  fontWeight: isActive ? 700 : 400,
+                  transition: "all 0.2s ease"
+                }}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+
+          {/* YAI SDK Nav Separator */}
+          <span style={{ width: "1px", height: "16px", background: "var(--border-default)" }} />
+          <span style={{ fontFamily: "var(--font-sans)", fontSize: "0.5625rem", letterSpacing: "0.2em", color: "var(--accent-gold)", fontWeight: 700 }}>YAI</span>
+
+          {YAI_NAV_ITEMS.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link 
+                key={item.href} 
+                href={item.href}
+                style={{
+                  fontFamily: "var(--font-sans)",
+                  fontSize: "0.6875rem",
+                  letterSpacing: "0.15em",
+                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                  textDecoration: "none",
+                  fontWeight: isActive ? 700 : 400,
+                  transition: "all 0.2s ease"
+                }}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+
+          <Link href="/instructor/cohort" style={{
+            fontFamily: "var(--font-sans)",
+            fontSize: "0.6875rem",
+            letterSpacing: "0.15em",
+            backgroundColor: "var(--accent-gold)",
+            color: "var(--bg-primary)",
+            padding: "8px 24px",
+            textDecoration: "none",
+            fontWeight: 700,
+            transition: "all 0.2s ease",
+            marginLeft: "16px"
+          }}>
+            INSTRUCTOR
+>>>>>>> 96e0715 (feat: sdk)
           </Link>
 
           {/* Desktop-only items */}

@@ -1,0 +1,17 @@
+{
+  "name": "@yai/core",
+  "version": "1.0.0",
+  "description": "YAI SDK Core — Model registry, trust scoring, explanation store",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

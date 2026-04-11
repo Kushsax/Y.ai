@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { yaiApi } from "@/lib/yai-api";
 
 const FEATURES = [
   { key: "sessions_last_7_days", label: "Sessions / Week", min: 0, max: 14, step: 1, default: 4 },
@@ -28,15 +29,54 @@ function computeRisk(features: Record<string, number>) {
 export default function WhatIfPage() {
   const original = Object.fromEntries(FEATURES.map((f) => [f.key, f.default]));
   const [modified, setModified] = useState({ ...original });
+  const [causalImpacts, setCausalImpacts] = useState<Record<string, number> | null>(null);
+  const [causalDelta, setCausalDelta] = useState<number | null>(null);
+  const [loading, setLoading] = useState(false);
 
   const origRisk = computeRisk(original);
   const modRisk = computeRisk(modified);
   const delta = modRisk - origRisk;
 
+  // Call YAI causal what-if when features change
+  useEffect(() => {
+    const interventions: Record<string, number> = {};
+    for (const f of FEATURES) {
+      if (modified[f.key] !== original[f.key]) {
+        interventions[f.key] = modified[f.key];
+      }
+    }
+    if (Object.keys(interventions).length === 0) {
+      setCausalImpacts(null);
+      setCausalDelta(null);
+      return;
+    }
+
+    setLoading(true);
+    yaiApi.causal.whatif(interventions)
+      .then((res) => {
+        setCausalImpacts(res.causalImpacts);
+        setCausalDelta(res.totalRiskDelta);
+      })
+      .catch(() => {
+        setCausalImpacts(null);
+        setCausalDelta(null);
+      })
+      .finally(() => setLoading(false));
+  }, [modified]);
+
   return (
     <div className="animate-in">
-      <h1>What-If Sandbox</h1>
-      <p style={{ fontSize: "0.875rem", marginBottom: "24px" }}>Adjust features and see how the prediction changes in real-time</p>
+      <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "24px" }}>
+        <div>
+          <h1>What-If Sandbox</h1>
+          <p style={{ fontSize: "0.875rem" }}>Adjust features and see how the prediction changes — with causal impact analysis</p>
+        </div>
+        {causalImpacts && (
+          <span style={{ fontSize: "0.6875rem", padding: "4px 10px", background: "rgba(212,175,55,0.15)", color: "var(--accent-gold)", fontWeight: 700 }}>
+            CAUSAL ENGINE LIVE
+          </span>
+        )}
+      </div>
 
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "24px" }}>
         {/* Original */}
@@ -91,10 +131,7 @@ export default function WhatIfPage() {
                     </span>
                   </div>
                   <input
-                    type="range"
-                    min={f.min}
-                    max={f.max}
-                    step={f.step}
+                    type="range" min={f.min} max={f.max} step={f.step}
                     value={modified[f.key]}
                     onChange={(e) => setModified({ ...modified, [f.key]: parseFloat(e.target.value) })}
                     style={{ width: "100%", accentColor: "var(--text-primary)" }}
@@ -108,6 +145,46 @@ export default function WhatIfPage() {
           </div>
         </div>
       </div>
+
+      {/* Causal Impact Analysis from YAI SDK */}
+      {causalImpacts && Object.keys(causalImpacts).length > 0 && (
+        <div className="card" style={{ marginTop: "20px" }}>
+          <div className="card-header">
+            <div>
+              <div className="card-title">Causal Impact Analysis</div>
+              <div className="card-subtitle">DoWhy-powered do-calculus — causal (not just correlational) effects on dropout risk</div>
+            </div>
+            {causalDelta !== null && (
+              <span style={{ fontSize: "1.25rem", fontWeight: 800, fontFamily: "var(--font-mono)", color: causalDelta < 0 ? "var(--risk-low)" : "var(--risk-high)" }}>
+                {causalDelta > 0 ? "+" : ""}{(causalDelta * 100).toFixed(2)}% risk
+              </span>
+            )}
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "8px" }}>
+            {Object.entries(causalImpacts).map(([feature, impact]) => (
+              <div key={feature} style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 14px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
+                <span style={{ flex: 1, fontSize: "0.875rem", fontWeight: 500 }}>{feature.replace(/_/g, " ")}</span>
+                <div style={{ width: "200px", height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
+                  <div style={{
+                    width: `${Math.min(100, Math.abs(impact) * 500)}%`, height: "100%",
+                    background: impact < 0 ? "var(--risk-low)" : "var(--risk-high)", borderRadius: "4px",
+                    marginLeft: impact < 0 ? "auto" : 0,
+                  }} />
+                </div>
+                <span className="text-mono" style={{ width: "80px", textAlign: "right", fontWeight: 600, color: impact < 0 ? "var(--risk-low)" : "var(--risk-high)" }}>
+                  {impact > 0 ? "+" : ""}{(impact * 100).toFixed(2)}%
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {loading && (
+        <div style={{ textAlign: "center", padding: "12px", color: "var(--text-tertiary)", fontSize: "0.8125rem" }}>
+          Computing causal impacts...
+        </div>
+      )}
     </div>
   );
 }

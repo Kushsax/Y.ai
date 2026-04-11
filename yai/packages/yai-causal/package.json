@@ -1,0 +1,11 @@
+{
+  "name": "@yai/causal",
+  "version": "1.0.0",
+  "description": "YAI Causal Inference — DAG, do-calculus, what-if",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "scripts": { "build": "tsc", "dev": "tsc --watch", "clean": "rm -rf dist" },
+  "dependencies": { "@yai/core": "workspace:*" },
+  "devDependencies": { "typescript": "^5.7.0" }
+}

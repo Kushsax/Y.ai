@@ -1,33 +1,43 @@
 "use client";
-
-const CAUSAL_NODES = [
-  { id: "sessions", label: "Sessions/Week", x: 100, y: 200 },
-  { id: "quiz_score", label: "Quiz Score", x: 300, y: 100 },
-  { id: "streak", label: "Streak Days", x: 100, y: 350 },
-  { id: "knowledge_gaps", label: "Knowledge Gaps", x: 500, y: 200 },
-  { id: "topics_mastered", label: "Topics Mastered", x: 300, y: 300 },
-  { id: "peer_interaction", label: "Peer Interaction", x: 100, y: 500 },
-  { id: "dropout_risk", label: "Dropout Risk", x: 700, y: 300 },
-  { id: "mastery", label: "Mastery Level", x: 500, y: 400 },
-];
-
-const CAUSAL_EDGES = [
-  { from: "sessions", to: "quiz_score", type: "causal", effect: 0.24 },
-  { from: "sessions", to: "streak", type: "causal", effect: 0.38 },
-  { from: "quiz_score", to: "topics_mastered", type: "causal", effect: 0.31 },
-  { from: "knowledge_gaps", to: "dropout_risk", type: "causal", effect: 0.42 },
-  { from: "topics_mastered", to: "mastery", type: "causal", effect: 0.55 },
-  { from: "streak", to: "dropout_risk", type: "causal", effect: -0.28 },
-  { from: "peer_interaction", to: "quiz_score", type: "correlational", effect: 0.15 },
-  { from: "mastery", to: "dropout_risk", type: "causal", effect: -0.35 },
-  { from: "sessions", to: "dropout_risk", type: "causal", effect: -0.22 },
-];
+import { useState, useEffect } from "react";
+import { yaiApi } from "@/lib/yai-api";
+import type { CausalDAG, CausalEdge } from "@/lib/yai-api";
 
 export default function CausalPage() {
-  return (
+  const [dag, setDag] = useState<CausalDAG | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [selectedEdge, setSelectedEdge] = useState<CausalEdge | null>(null);
+
+  useEffect(() => {
+    yaiApi.causal.dag()
+      .then(setDag)
+      .catch(() => setDag(null))
+      .finally(() => setLoading(false));
+  }, []);
+
+  if (loading) return <div className="animate-in" style={{ padding: "48px", color: "var(--accent-gold)" }}>Loading causal graph from YAI SDK...</div>;
+
+  if (!dag) return (
     <div className="animate-in">
       <h1>Causal DAG</h1>
-      <p style={{ fontSize: "0.875rem", marginBottom: "24px" }}>Causal vs correlational relationships between learner features (DoWhy-powered)</p>
+      <div className="card" style={{ textAlign: "center", padding: "48px", marginTop: "24px" }}>
+        <h3>Causal graph unavailable</h3>
+        <p style={{ fontSize: "0.875rem", color: "var(--text-tertiary)", marginTop: "8px" }}>Start the YAI API server.</p>
+      </div>
+    </div>
+  );
+
+  return (
+    <div className="animate-in">
+      <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "24px" }}>
+        <div>
+          <h1>Causal DAG</h1>
+          <p style={{ fontSize: "0.875rem" }}>Causal vs correlational relationships between learner features (DoWhy-powered)</p>
+        </div>
+        <span style={{ fontSize: "0.6875rem", padding: "4px 10px", background: "rgba(212,175,55,0.15)", color: "var(--accent-gold)", fontWeight: 700 }}>
+          YAI SDK LIVE
+        </span>
+      </div>
 
       <div style={{ display: "grid", gridTemplateColumns: "1fr 320px", gap: "20px" }}>
         <div className="card" style={{ padding: 0 }}>
@@ -41,53 +51,35 @@ export default function CausalPage() {
               </marker>
             </defs>
 
-            {/* Edges */}
-            {CAUSAL_EDGES.map((e, i) => {
-              const from = CAUSAL_NODES.find((n) => n.id === e.from)!;
-              const to = CAUSAL_NODES.find((n) => n.id === e.to)!;
+            {dag.edges.map((e, i) => {
+              const from = dag.nodes.find((n) => n.id === e.from);
+              const to = dag.nodes.find((n) => n.id === e.to);
+              if (!from || !to) return null;
               const isCausal = e.type === "causal";
+              const isSelected = selectedEdge === e;
               return (
-                <g key={i}>
-                  <line
-                    x1={from.x + 50} y1={from.y + 15}
-                    x2={to.x - 10} y2={to.y + 15}
-                    stroke={isCausal ? "#7c3aed" : "#d4d4d4"}
-                    strokeWidth={isCausal ? 2 : 1}
+                <g key={i} onClick={() => setSelectedEdge(isSelected ? null : e)} style={{ cursor: "pointer" }}>
+                  <line x1={from.x + 60} y1={from.y + 15} x2={to.x - 5} y2={to.y + 15}
+                    stroke={isSelected ? "#d4af37" : isCausal ? "#7c3aed" : "#d4d4d4"}
+                    strokeWidth={isSelected ? 3 : isCausal ? 2 : 1}
                     strokeDasharray={isCausal ? "none" : "6 4"}
-                    markerEnd={`url(#arrow-${isCausal ? "causal" : "corr"})`}
-                  />
-                  <text
-                    x={(from.x + to.x) / 2 + 30}
-                    y={(from.y + to.y) / 2 + 10}
-                    fontSize="10"
-                    fill={isCausal ? "#7c3aed" : "#a3a3a3"}
-                    fontFamily="JetBrains Mono, monospace"
-                  >
+                    markerEnd={`url(#arrow-${isCausal ? "causal" : "corr"})`} />
+                  <text x={(from.x + to.x) / 2 + 30} y={(from.y + to.y) / 2 + 10}
+                    fontSize="10" fill={isSelected ? "#d4af37" : isCausal ? "#7c3aed" : "#a3a3a3"} fontFamily="JetBrains Mono, monospace">
                     {e.effect > 0 ? "+" : ""}{e.effect.toFixed(2)}
                   </text>
                 </g>
               );
             })}
 
-            {/* Nodes */}
-            {CAUSAL_NODES.map((n) => (
+            {dag.nodes.map((n) => (
               <g key={n.id}>
-                <rect
-                  x={n.x} y={n.y}
-                  width={120} height={30}
-                  rx={6}
-                  fill={n.id === "dropout_risk" ? "#0a0a0a" : "#fff"}
-                  stroke={n.id === "dropout_risk" ? "#0a0a0a" : "#d4d4d4"}
-                  strokeWidth={1.5}
-                />
-                <text
-                  x={n.x + 60} y={n.y + 19}
-                  textAnchor="middle"
-                  fontSize="11"
-                  fontFamily="Inter, sans-serif"
-                  fontWeight={n.id === "dropout_risk" ? 700 : 500}
-                  fill={n.id === "dropout_risk" ? "#fff" : "#0a0a0a"}
-                >
+                <rect x={n.x} y={n.y} width={120} height={30} rx={6}
+                  fill={n.isOutcome ? "#0a0a0a" : "#fff"}
+                  stroke={n.isOutcome ? "#d4af37" : "#d4d4d4"} strokeWidth={1.5} />
+                <text x={n.x + 60} y={n.y + 19} textAnchor="middle" fontSize="11"
+                  fontFamily="Inter, sans-serif" fontWeight={n.isOutcome ? 700 : 500}
+                  fill={n.isOutcome ? "#d4af37" : "#0a0a0a"}>
                   {n.label}
                 </text>
               </g>
@@ -95,7 +87,6 @@ export default function CausalPage() {
           </svg>
         </div>
 
-        {/* Legend + Edge List */}
         <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
           <div className="card" style={{ padding: "16px" }}>
             <div className="card-title" style={{ marginBottom: "12px" }}>Legend</div>
@@ -111,10 +102,27 @@ export default function CausalPage() {
             </div>
           </div>
 
+          {selectedEdge && (
+            <div className="card" style={{ padding: "16px", borderColor: "var(--accent-gold)" }}>
+              <div className="card-title" style={{ marginBottom: "8px" }}>Selected Edge</div>
+              <div style={{ fontSize: "0.875rem", marginBottom: "4px" }}>
+                {selectedEdge.from.replace(/_/g, " ")} → {selectedEdge.to.replace(/_/g, " ")}
+              </div>
+              <div style={{ display: "flex", gap: "8px", marginBottom: "8px" }}>
+                <span className={`badge badge-risk-${selectedEdge.type === "causal" ? "medium" : "low"}`}>{selectedEdge.type}</span>
+                {selectedEdge.isSignificant && <span className="badge badge-risk-high">Significant</span>}
+              </div>
+              <div className="text-mono" style={{ fontSize: "1.25rem", fontWeight: 800, color: selectedEdge.effect > 0 ? "var(--shap-positive)" : "var(--risk-low)" }}>
+                {selectedEdge.effect > 0 ? "+" : ""}{selectedEdge.effect.toFixed(4)}
+              </div>
+            </div>
+          )}
+
           <div className="card" style={{ padding: "16px", flex: 1 }}>
             <div className="card-title" style={{ marginBottom: "12px" }}>Causal Effects</div>
-            {CAUSAL_EDGES.filter((e) => e.type === "causal").sort((a, b) => Math.abs(b.effect) - Math.abs(a.effect)).map((e, i) => (
-              <div key={i} style={{ display: "flex", justifyContent: "space-between", padding: "6px 0", borderBottom: "1px solid var(--border-subtle)", fontSize: "0.8125rem" }}>
+            {dag.edges.filter((e) => e.type === "causal").sort((a, b) => Math.abs(b.effect) - Math.abs(a.effect)).map((e, i) => (
+              <div key={i} style={{ display: "flex", justifyContent: "space-between", padding: "6px 0", borderBottom: "1px solid var(--border-subtle)", fontSize: "0.8125rem", cursor: "pointer" }}
+                onClick={() => setSelectedEdge(e)}>
                 <span>{e.from.replace(/_/g, " ")} → {e.to.replace(/_/g, " ")}</span>
                 <span className="text-mono" style={{ color: e.effect > 0 ? "var(--shap-positive)" : "var(--shap-negative)", fontWeight: 600 }}>
                   {e.effect > 0 ? "+" : ""}{e.effect.toFixed(2)}
