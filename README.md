@@ -4,7 +4,7 @@ An intelligent, self-interpretable, xAI-based learning system designed to empowe
 
 This repository consists of:
 - **Frontend**: A modern, sleek Next.js application tailored for rich user experiences.
-- **Backend**: A robust Node.js Express server handling authentication, YouTube API integrations, and session management.
+* **Backend**: A reliable Node.js Express server that manages authentication, integrates with the YouTube API, and handles user sessions.
 
 ---
 
