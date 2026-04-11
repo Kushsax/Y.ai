@@ -1,0 +1,2164 @@
+{
+  "profile": {
+    "kind": "youtube#channelListResponse",
+    "etag": "iR59a8zrIvfXB5uxfWLR45AQwIU",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "aaGB8tu0zgol2OF8SZZ8u4ssGMQ",
+        "id": "UCluUF7Ez2fHGs5HzBmr-wGA",
+        "snippet": {
+          "title": "Ayush",
+          "description": "",
+          "customUrl": "@ayush-v9d7i",
+          "publishedAt": "2024-01-07T11:26:30.470673Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_lE-2v4pt1Am5Vt4Pedf4xjFjaVCExlg_cJVl7OY2xcwvV1BhXRzUSHIHLwFa5dONFuTw=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_lE-2v4pt1Am5Vt4Pedf4xjFjaVCExlg_cJVl7OY2xcwvV1BhXRzUSHIHLwFa5dONFuTw=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_lE-2v4pt1Am5Vt4Pedf4xjFjaVCExlg_cJVl7OY2xcwvV1BhXRzUSHIHLwFa5dONFuTw=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Ayush",
+            "description": ""
+          }
+        },
+        "statistics": {
+          "viewCount": "0",
+          "subscriberCount": "0",
+          "hiddenSubscriberCount": false,
+          "videoCount": "0"
+        }
+      }
+    ]
+  },
+  "likedVideos": {
+    "kind": "youtube#videoListResponse",
+    "etag": "PwI06RcMuUCONp_WrZW3Ysy6kXY",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "4MwMTzGdGhH9dD10o1JqrHGz8FE",
+        "id": "s3bnguhHttM",
+        "snippet": {
+          "publishedAt": "2021-02-12T23:27:46Z",
+          "channelId": "UC9WDkCyUlNTncq1Y-mFSgLQ",
+          "title": "A&DS S02E01. Segment Tree",
+          "description": "Algorithms and data structures. Semester 2. Lecture 1.\n\nWe start the semester with the Segment Tree data structure.\n\nITMO University, 2021",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/s3bnguhHttM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/s3bnguhHttM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/s3bnguhHttM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/s3bnguhHttM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/s3bnguhHttM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Pavel Mavrin",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "A&DS S02E01. Segment Tree",
+            "description": "Algorithms and data structures. Semester 2. Lecture 1.\n\nWe start the semester with the Segment Tree data structure.\n\nITMO University, 2021"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1H26M34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9709",
+          "likeCount": "266",
+          "favoriteCount": "0",
+          "commentCount": "19"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "RMjZ12cLE42GHF5Rn8jI_Dm6TxQ",
+        "id": "7p76yYMth5A",
+        "snippet": {
+          "publishedAt": "2014-01-08T02:56:01Z",
+          "channelId": "UCvt9VVVN0m_keRMcWG5p6aQ",
+          "title": "Ramsey Theory 1: A Motivating Example",
+          "description": "Part of a series of videos by Kaj Hansen on Ramsey Theory. He's an undergraduate mathematics student at the University of Georgia. He's working to make Ramsey Theory more accessible to a broader audience.\n\nThe next video is at https://www.youtube.com/watch?v=jHX8TGqMkSI",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/7p76yYMth5A/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/7p76yYMth5A/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/7p76yYMth5A/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/7p76yYMth5A/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/7p76yYMth5A/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "E. Santiago Beck",
+          "tags": [
+            "University Of Georgia (Organization)",
+            "UGA",
+            "Ramsey Theory",
+            "Graph Theory",
+            "Ramsey Numbers",
+            "Putnam",
+            "Putnam Problem"
+          ],
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Ramsey Theory 1: A Motivating Example",
+            "description": "Part of a series of videos by Kaj Hansen on Ramsey Theory. He's an undergraduate mathematics student at the University of Georgia. He's working to make Ramsey Theory more accessible to a broader audience.\n\nThe next video is at https://www.youtube.com/watch?v=jHX8TGqMkSI"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT5M20S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "49359",
+          "likeCount": "602",
+          "favoriteCount": "0",
+          "commentCount": "22"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "HbIeV1VcL1Nbyz2wuBjYtgn8wLU",
+        "id": "eqiqQN1CCmM",
+        "snippet": {
+          "publishedAt": "2023-05-18T17:32:28Z",
+          "channelId": "UCnnQ3ybuyFdzvgv2Ky5jnAA",
+          "title": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GITOPS ? |#devops #argocd #gitops #kubernetes #cicd",
+          "description": "Join our 24*7 Doubts clearing group (Discord Server)\nwww.youtube.com/abhishekveeramalla/join\n\nUdemy Course (End to End DevOps Project)\nhttps://www.udemy.com/course/ultimate-devops-project-with-resume-preparation/?referralCode=9F588E43854814744430\n\n--- --- Support my work\nhttps://www.buymeacoffee.com/abhishekprd FREE 45 DAYS COMPLETE DEVOPS COURSE\nhttps://youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n\nHi Everyone, My Name is Abhishek and my channel is focused on delivering Free content on DevOps and Cloud. Follow my channel for practical learning of DevOps and Cloud. Don't miss the FREE DEVOPS COURSE in Playlists.\n\nThis is a GitOps crash course which will be a series of short videos. Each video will enhance your understanding on GitOps. \n\nBook 1:1 with me on TopMate for career guidance\nhttps://topmate.io/abhishek_veeramalla\n\nFollow me on Telegram\nhttps://t.me/abhishekveeramalla\n\nAbout me:\n========\nLinkedIn: https://www.linkedin.com/in/abhishek-veeramalla-77b33996/\nGitHub: https://github.com/iam-veeramalla\nMedium: https://abhishekveeramalla-av.medium.com/\n\n#devops #futureofdevops #kubernetes #sre #aws #azure \nDEVOPS FAQ\nDEVOPS\nWHAT IS DEVOPS ?\nWHY DEVOPS ?\nHOW TO LEARN DEVOPS ?\nLEARN DEVOPS IN 60 DAYS ?\nNON IT TO IT BACKGROUND ?\nIS DEVOPS EASY TO LEARN ?\nBEST DEVOPS COURSE\nFREE DEVOPS COURSE\n#AbhishekVeeramalla\nBEST DEVOPS VIDEOS \nDEVOPS INTERVIEW QUESTIONS\nEASY DEVOPS VIDEOS\nBEST WAY TO LEARN DEVOPS\nPYTHON FOR DEVOPS\nPYTHON PROJECTS FOR DEVOPS\nLEARN PYTHON \nPYTHON PROJECTS FOR AWS\nAWS PYTHON PROJECTS\nAWS LAMBDA FUNCTIONS\nWHAT IS GITOPS ?\nWHY GITOPS ?\nLEARN GITOPS ?\nGITOPS FREE COURSE .\n.\nDisclaimer: Unauthorized copying, reproduction, or distribution of this video content, in whole or in part, is strictly prohibited. Any attempt to upload, share, or use this content for commercial or non-commercial purposes without explicit permission from the owner will be subject to legal action. All rights reserved.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/eqiqQN1CCmM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/eqiqQN1CCmM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/eqiqQN1CCmM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/eqiqQN1CCmM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/eqiqQN1CCmM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Abhishek.Veeramalla",
+          "tags": [
+            "devops mock interview",
+            "devops",
+            "devops round table",
+            "azure",
+            "vmware",
+            "openshift",
+            "gcp",
+            "openstack",
+            "azure git",
+            "bitbucket",
+            "stash",
+            "gitlab",
+            "azure devops interview questions",
+            "Real Time Python Project",
+            "DevOps Python Project",
+            "python videos",
+            "what is devops",
+            "why devops",
+            "how to learn devops",
+            "SRE",
+            "What is SRE ?",
+            "Devops vs SRE",
+            "Devops to SRE",
+            "SRE roadmap",
+            "learn SRE",
+            "Platform Engineering ?",
+            "What is Platform Engineering ?",
+            "Difference Between Platform Engineering and DevOps ?",
+            "Future of Devops"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "EP-1 | GITOPS & ARGO CD CRASH COURSE | WHAT IS GITOPS ? |#devops #argocd #gitops #kubernetes #cicd",
+            "description": "Join our 24*7 Doubts clearing group (Discord Server)\nwww.youtube.com/abhishekveeramalla/join\n\nUdemy Course (End to End DevOps Project)\nhttps://www.udemy.com/course/ultimate-devops-project-with-resume-preparation/?referralCode=9F588E43854814744430\n\n--- --- Support my work\nhttps://www.buymeacoffee.com/abhishekprd FREE 45 DAYS COMPLETE DEVOPS COURSE\nhttps://youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n\nHi Everyone, My Name is Abhishek and my channel is focused on delivering Free content on DevOps and Cloud. Follow my channel for practical learning of DevOps and Cloud. Don't miss the FREE DEVOPS COURSE in Playlists.\n\nThis is a GitOps crash course which will be a series of short videos. Each video will enhance your understanding on GitOps. \n\nBook 1:1 with me on TopMate for career guidance\nhttps://topmate.io/abhishek_veeramalla\n\nFollow me on Telegram\nhttps://t.me/abhishekveeramalla\n\nAbout me:\n========\nLinkedIn: https://www.linkedin.com/in/abhishek-veeramalla-77b33996/\nGitHub: https://github.com/iam-veeramalla\nMedium: https://abhishekveeramalla-av.medium.com/\n\n#devops #futureofdevops #kubernetes #sre #aws #azure \nDEVOPS FAQ\nDEVOPS\nWHAT IS DEVOPS ?\nWHY DEVOPS ?\nHOW TO LEARN DEVOPS ?\nLEARN DEVOPS IN 60 DAYS ?\nNON IT TO IT BACKGROUND ?\nIS DEVOPS EASY TO LEARN ?\nBEST DEVOPS COURSE\nFREE DEVOPS COURSE\n#AbhishekVeeramalla\nBEST DEVOPS VIDEOS \nDEVOPS INTERVIEW QUESTIONS\nEASY DEVOPS VIDEOS\nBEST WAY TO LEARN DEVOPS\nPYTHON FOR DEVOPS\nPYTHON PROJECTS FOR DEVOPS\nLEARN PYTHON \nPYTHON PROJECTS FOR AWS\nAWS PYTHON PROJECTS\nAWS LAMBDA FUNCTIONS\nWHAT IS GITOPS ?\nWHY GITOPS ?\nLEARN GITOPS ?\nGITOPS FREE COURSE .\n.\nDisclaimer: Unauthorized copying, reproduction, or distribution of this video content, in whole or in part, is strictly prohibited. Any attempt to upload, share, or use this content for commercial or non-commercial purposes without explicit permission from the owner will be subject to legal action. All rights reserved."
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT19M54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "135555",
+          "likeCount": "1854",
+          "favoriteCount": "0",
+          "commentCount": "175"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "QOHzjLJ788kQSrvWE0Qcwu5lFyc",
+        "id": "onObkgcjqXY",
+        "snippet": {
+          "publishedAt": "2026-02-20T01:42:02Z",
+          "channelId": "UCc2yGdRM0GV_rFL2D6whWag",
+          "title": "Don't break up with him!",
+          "description": "What exactly did Hayley see on Andy's phone, and why did she hesitate to speak up?",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/onObkgcjqXY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/onObkgcjqXY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/onObkgcjqXY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/onObkgcjqXY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/onObkgcjqXY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Funny Sitcom Sharing",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-US",
+          "localized": {
+            "title": "Don't break up with him!",
+            "description": "What exactly did Hayley see on Andy's phone, and why did she hesitate to speak up?"
+          },
+          "defaultAudioLanguage": "en-US"
+        },
+        "contentDetails": {
+          "duration": "PT2M9S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1720385",
+          "likeCount": "116247",
+          "favoriteCount": "0",
+          "commentCount": "295"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "q8BMpu7ItxRUBTxO_ryaW_uiiNY",
+        "id": "B82jJb9gh78",
+        "snippet": {
+          "publishedAt": "2026-02-17T09:25:21Z",
+          "channelId": "UC6Z0LUZI6YE0xzL0iushjpg",
+          "title": "Why India keeps COPYING tech...",
+          "description": "👉 Microsoft Gen AI Certification by upGrad - 70% off, only ₹299: https://www.upgrad.com/the-u-and-ai-genai-certificate-program-from-microsoft-scholarships-1/?utm_campaign=IND_LEADGEN_APP_lenskart_app_ALL_ALL_ALL_NewInitiative_India_Brandallianceslenskart&utm_medium=Lenskart&utm_source=Lenskart&utm_term=Lenskart&utm_content=Lenskart\n\nEveryone says India’s winning. India talks about becoming a superpower, but the numbers don’t match the hype. In this episode, @openletteryt & Ronnie Screwvala (from upGrad) break down why innovation keeps losing here & what it takes to win.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/B82jJb9gh78/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/B82jJb9gh78/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/B82jJb9gh78/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/B82jJb9gh78/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/B82jJb9gh78/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "upGrad Careers",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Why India keeps COPYING tech...",
+            "description": "👉 Microsoft Gen AI Certification by upGrad - 70% off, only ₹299: https://www.upgrad.com/the-u-and-ai-genai-certificate-program-from-microsoft-scholarships-1/?utm_campaign=IND_LEADGEN_APP_lenskart_app_ALL_ALL_ALL_NewInitiative_India_Brandallianceslenskart&utm_medium=Lenskart&utm_source=Lenskart&utm_term=Lenskart&utm_content=Lenskart\n\nEveryone says India’s winning. India talks about becoming a superpower, but the numbers don’t match the hype. In this episode, @openletteryt & Ronnie Screwvala (from upGrad) break down why innovation keeps losing here & what it takes to win."
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT16M57S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "158698",
+          "likeCount": "5762",
+          "favoriteCount": "0",
+          "commentCount": "794"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "mty9S7jCXrtRhBJTBGNh8dENtJ0",
+        "id": "zMSL-kTF8LE",
+        "snippet": {
+          "publishedAt": "2026-02-20T14:31:37Z",
+          "channelId": "UC9H0HzpKf5JlazkADWnW1Jw",
+          "title": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale #programming",
+          "description": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale #programming #short",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/zMSL-kTF8LE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/zMSL-kTF8LE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/zMSL-kTF8LE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/zMSL-kTF8LE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/zMSL-kTF8LE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "bashbunni",
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "de",
+          "localized": {
+            "title": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale #programming",
+            "description": "\"AirDrop\" for Linux, Android, and Windows? #linux #tailscale #programming #short"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT37S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "27511",
+          "likeCount": "1962",
+          "favoriteCount": "0",
+          "commentCount": "117"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Jup1Z0I4LvlTeyHyDlN6Cbp2uqw",
+        "id": "VSDLx9E968k",
+        "snippet": {
+          "publishedAt": "2014-07-30T10:37:38Z",
+          "channelId": "UCP-AjmI-lO-L-31V0XaioQA",
+          "title": "The Amazing Spider-Man 2 - Gone, Gone, Gone (HD) By Phillip Phillips",
+          "description": "Tribute to the Love of Peter and Gwen Stacy ~",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VSDLx9E968k/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VSDLx9E968k/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VSDLx9E968k/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/VSDLx9E968k/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/VSDLx9E968k/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ordspider",
+          "tags": [
+            "Gone",
+            "Spider",
+            "Man",
+            "Electro",
+            "Parker",
+            "Gwen",
+            "Amazing",
+            "Music",
+            "Marvel",
+            "Superhero",
+            "Phillip",
+            "Superman",
+            "Of",
+            "Steel",
+            "Clark",
+            "Kent",
+            "Lois",
+            "Daily",
+            "Planet",
+            "Krypton",
+            "Kal",
+            "Jor",
+            "At",
+            "The",
+            "and",
+            "Lyrics",
+            "Anastasia",
+            "Fox",
+            "Anya",
+            "Love",
+            "Movie",
+            "Animation",
+            "Song",
+            "Soul",
+            "Fan",
+            "Home",
+            "Video",
+            "Soundtrack",
+            "Tribute",
+            "Fanmade",
+            "Megamind",
+            "You",
+            "Coldplay",
+            "Trust",
+            "Me",
+            "Fray",
+            "Look",
+            "After",
+            "Save",
+            "Life",
+            "lyrics",
+            "movie",
+            "part",
+            "HD",
+            "Interview",
+            "Journey",
+            "Past",
+            "Tangled",
+            "Can",
+            "Be",
+            "Mulan",
+            "Tarzan",
+            "Hercules",
+            "Beauty",
+            "Beast",
+            "Little",
+            "Mermaid",
+            "Ariel",
+            "Dreamworks",
+            "Disney",
+            "Kiss",
+            "Five",
+            "For",
+            "Fighting",
+            "Returns",
+            "Justice",
+            "Smallville",
+            "Melody",
+            "Peter"
+          ],
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "The Amazing Spider-Man 2 - Gone, Gone, Gone (HD) By Phillip Phillips",
+            "description": "Tribute to the Love of Peter and Gwen Stacy ~"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT3M31S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4163363",
+          "likeCount": "72424",
+          "favoriteCount": "0",
+          "commentCount": "2105"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "UPccH4Q2_mNDyJTJ6nCn3kF7oco",
+        "id": "yxXXixuSkhk",
+        "snippet": {
+          "publishedAt": "2026-02-19T10:38:20Z",
+          "channelId": "UCgpuwx-xwIAMVcANdUcwGpw",
+          "title": "Always be the biggest fool",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yxXXixuSkhk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yxXXixuSkhk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yxXXixuSkhk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yxXXixuSkhk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yxXXixuSkhk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Cyber Unkle ",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Always be the biggest fool",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT1M18S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1519",
+          "likeCount": "183",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "NKfmJlrXrjoHbosPTv9qBZQYCFQ",
+        "id": "ctXtMw-ITkw",
+        "snippet": {
+          "publishedAt": "2025-11-30T00:27:56Z",
+          "channelId": "UC9H0HzpKf5JlazkADWnW1Jw",
+          "title": "why aren't you using devdocs?",
+          "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UC9H0HzpKf5JlazkADWnW1Jw/join",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ctXtMw-ITkw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ctXtMw-ITkw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ctXtMw-ITkw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ctXtMw-ITkw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ctXtMw-ITkw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "bashbunni",
+          "tags": [
+            "software development",
+            "programming",
+            "coding",
+            "open source",
+            "git",
+            "github",
+            "self taught",
+            "linux"
+          ],
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-US",
+          "localized": {
+            "title": "why aren't you using devdocs?",
+            "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UC9H0HzpKf5JlazkADWnW1Jw/join"
+          },
+          "defaultAudioLanguage": "en-US"
+        },
+        "contentDetails": {
+          "duration": "PT51S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "83625",
+          "likeCount": "3996",
+          "favoriteCount": "0",
+          "commentCount": "108"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ACvAQ0WXYndIBIkV0rXFTJvqRb4",
+        "id": "iOhpewHfO9E",
+        "snippet": {
+          "publishedAt": "2026-01-13T01:27:01Z",
+          "channelId": "UCkMilwBdl6NYfWitcBT9C-A",
+          "title": "Did Barney find that girl?",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/iOhpewHfO9E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/iOhpewHfO9E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/iOhpewHfO9E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/iOhpewHfO9E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/iOhpewHfO9E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "HubByte",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Did Barney find that girl?",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT2M27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4220823",
+          "likeCount": "247391",
+          "favoriteCount": "0",
+          "commentCount": "341"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "H0BgJzjhoF1AMNlvN3S_vGxuAaQ",
+        "id": "NtS3gThkbw4",
+        "snippet": {
+          "publishedAt": "2020-01-18T15:30:00Z",
+          "channelId": "UC6jM0RFkr4eSkzT5Gx0HOAw",
+          "title": "Abstract Algebra | General properties of groups.",
+          "description": "We prove some elementary statements regarding the structure of groups. These include the uniques of identities and inverses as well as the \"shoes and socks\" theorem.\n\nhttp://www.michael-penn.net\nhttp://www.randolphcollege.edu/mathematics/",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/NtS3gThkbw4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/NtS3gThkbw4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/NtS3gThkbw4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/NtS3gThkbw4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/NtS3gThkbw4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Michael Penn",
+          "tags": [
+            "math",
+            "mathematics",
+            "number theory",
+            "abstract algebra",
+            "Randolph College",
+            "randolph",
+            "Michael Penn",
+            "group theory",
+            "shoes and socks",
+            "inverses unique",
+            "identity unique"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Abstract Algebra | General properties of groups.",
+            "description": "We prove some elementary statements regarding the structure of groups. These include the uniques of identities and inverses as well as the \"shoes and socks\" theorem.\n\nhttp://www.michael-penn.net\nhttp://www.randolphcollege.edu/mathematics/"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT7M27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "8905",
+          "likeCount": "221",
+          "favoriteCount": "0",
+          "commentCount": "12"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "9NASJ6b4ufeL7WNRkAd6dDqTk10",
+        "id": "2wrOfpj9ymI",
+        "snippet": {
+          "publishedAt": "2026-02-18T06:30:01Z",
+          "channelId": "UCa0qt2vS6EQPW9u9L0zYrMg",
+          "title": "\"He Walked Right Through\" ☠️🔥 | Snowden | MATADORA (slowed) #Trending #Shorts",
+          "description": "\"He Walked Right Through\" ☠️🔥 | Snowden | MATADORA (slowed) #Trending #Shorts\n\n🎬 Editor: @Rizer-Edits\n🛠️ Software Used: After Effects 2024\n🎵 Track: MATADORA (Slowed)\n🎥 Series: Snowden\n\n\n⚠️ Fair Use Disclaimer:\nThis video contains copyrighted content, including images, video, and music owned by their respective creators. We do not claim ownership.  \nThis content is used under Section 107 of the Copyright Act 1976, which allows \"fair use\" for commentary, criticism, education, and non-commercial use.\n\n\nHashtags:\n#Snowden #SnowdenEdit #JosephGordonLevitt #CinematicEdit #AfterEffects #PhonkEdit\n#PhonkVibes #FunkEdit #DarkEdit #CoolEdit #SeriesEdit #MovieEdit\n#EditTrend #TrendingEdit #TrendingNow #ViralShorts #YouTubeShorts #YTShorts\n#ForYou #FYP #FYPシ #ReelEdit #MashupEdit #EmotionalScene #CookedEdit\n#VillainArc #HeroEdit #80sVibes #RetroEdit #NetflixSeries #EpicScene",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/2wrOfpj9ymI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/2wrOfpj9ymI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/2wrOfpj9ymI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/2wrOfpj9ymI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/2wrOfpj9ymI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rizer-Edits",
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "\"He Walked Right Through\" ☠️🔥 | Snowden | MATADORA (slowed) #Trending #Shorts",
+            "description": "\"He Walked Right Through\" ☠️🔥 | Snowden | MATADORA (slowed) #Trending #Shorts\n\n🎬 Editor: @Rizer-Edits\n🛠️ Software Used: After Effects 2024\n🎵 Track: MATADORA (Slowed)\n🎥 Series: Snowden\n\n\n⚠️ Fair Use Disclaimer:\nThis video contains copyrighted content, including images, video, and music owned by their respective creators. We do not claim ownership.  \nThis content is used under Section 107 of the Copyright Act 1976, which allows \"fair use\" for commentary, criticism, education, and non-commercial use.\n\n\nHashtags:\n#Snowden #SnowdenEdit #JosephGordonLevitt #CinematicEdit #AfterEffects #PhonkEdit\n#PhonkVibes #FunkEdit #DarkEdit #CoolEdit #SeriesEdit #MovieEdit\n#EditTrend #TrendingEdit #TrendingNow #ViralShorts #YouTubeShorts #YTShorts\n#ForYou #FYP #FYPシ #ReelEdit #MashupEdit #EmotionalScene #CookedEdit\n#VillainArc #HeroEdit #80sVibes #RetroEdit #NetflixSeries #EpicScene"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "5122880",
+          "likeCount": "227613",
+          "favoriteCount": "0",
+          "commentCount": "584"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "BdG7H59H6v5MAZuCZrm_BRJQ3mM",
+        "id": "ZMg2mYR8XqI",
+        "snippet": {
+          "publishedAt": "2026-02-13T14:02:06Z",
+          "channelId": "UC705GmfmWw3wCxyVW2L_mTw",
+          "title": "Sorry PM Modi for Exposing Your God Complex | Is Modi Not Biological?",
+          "description": "Click here to check out Alta School of Technology- https://tinyurl.com/ydseccma\n\nAlta School of Technology is a new-age engineering school designed to prepare students for\nreal tech careers, not just exams.\nIt offers an AI-first Experiential Computer Science through UGC & AICTE-approved partner\nuniversities.\nAlta focuses on:\n● Coding from Day One with personal MacBook\n● Real-world projects & product building\n● Industry-aligned curriculum instead of outdated theory\nEntrance Exam & Important Dates (ASAT)\n● Exam Name: ASAT (Alta Scholastic Aptitude Test)\n● Mode: Online\n● Eligibility: Class 12th (PCM), minimum 50% aggregate\n● ASAT 2026: Conducted in multiple slots\n● Last date for registration is 24th Feb, 2026\n#AltaSchoolOfTechnology\n#ASOT\n#BTechCSE\n#EngineeringAdmissions2026\n#AIFirstEducation\n#NewAgeEngineering\n#TechCareers\n\nIn this video, we break down the growing culture of political worship in India. From massive posters and stadiums to personality cult narratives, are Indian politicians slowly being treated like living gods?\n\nUsing examples from PM Modi, Rahul Gandhi, and Rekha Gupta, this video explores how political branding, public perception, media amplification, and party ecosystems contribute to a larger-than-life image.\n\nIs this strong leadership, or is it the rise of a personality cult in Indian politics?\nIs democracy becoming devotion?\nAnd how does this compare with historical figures like Indira Gandhi?\n\nThis is not about blind support or blind hate. It’s about understanding power, image building, and how political narratives shape public psychology.\n\nTopics covered:\n\nPersonality cult in Indian politics\n\nPM Modi political branding\n\nRahul Gandhi public image\n\nRekha Gupta and regional political narratives\n\nPolitical bhakti culture\n\nDemocracy vs devotion debate\n\nGod complex in politics\n\nWatch till the end and decide for yourself.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZMg2mYR8XqI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZMg2mYR8XqI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZMg2mYR8XqI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZMg2mYR8XqI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZMg2mYR8XqI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Aditya Kakkar",
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Sorry PM Modi for Exposing Your God Complex | Is Modi Not Biological?",
+            "description": "Click here to check out Alta School of Technology- https://tinyurl.com/ydseccma\n\nAlta School of Technology is a new-age engineering school designed to prepare students for\nreal tech careers, not just exams.\nIt offers an AI-first Experiential Computer Science through UGC & AICTE-approved partner\nuniversities.\nAlta focuses on:\n● Coding from Day One with personal MacBook\n● Real-world projects & product building\n● Industry-aligned curriculum instead of outdated theory\nEntrance Exam & Important Dates (ASAT)\n● Exam Name: ASAT (Alta Scholastic Aptitude Test)\n● Mode: Online\n● Eligibility: Class 12th (PCM), minimum 50% aggregate\n● ASAT 2026: Conducted in multiple slots\n● Last date for registration is 24th Feb, 2026\n#AltaSchoolOfTechnology\n#ASOT\n#BTechCSE\n#EngineeringAdmissions2026\n#AIFirstEducation\n#NewAgeEngineering\n#TechCareers\n\nIn this video, we break down the growing culture of political worship in India. From massive posters and stadiums to personality cult narratives, are Indian politicians slowly being treated like living gods?\n\nUsing examples from PM Modi, Rahul Gandhi, and Rekha Gupta, this video explores how political branding, public perception, media amplification, and party ecosystems contribute to a larger-than-life image.\n\nIs this strong leadership, or is it the rise of a personality cult in Indian politics?\nIs democracy becoming devotion?\nAnd how does this compare with historical figures like Indira Gandhi?\n\nThis is not about blind support or blind hate. It’s about understanding power, image building, and how political narratives shape public psychology.\n\nTopics covered:\n\nPersonality cult in Indian politics\n\nPM Modi political branding\n\nRahul Gandhi public image\n\nRekha Gupta and regional political narratives\n\nPolitical bhakti culture\n\nDemocracy vs devotion debate\n\nGod complex in politics\n\nWatch till the end and decide for yourself."
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT21M13S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "671748",
+          "likeCount": "37768",
+          "favoriteCount": "0",
+          "commentCount": "3779"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "I1qtaz33SUoai_D-RJSPaOv8uic",
+        "id": "nNOH-htvNTs",
+        "snippet": {
+          "publishedAt": "2026-02-17T18:08:01Z",
+          "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+          "title": "The Core Principle in Forensic Science",
+          "description": "https://www.tcm.rocks/psap-y - We've got new forensics training on the way! Until then, check out our SOC courses and certifications, like the PSAP (Practical SOC Analyst Professional.)  \n\nThe core principle of forensic science is Locard's Exchange Principle. Dr. Edmond Locard (the Sherlock Holmes of France) created the concept to show how when any two objects come into contact, there's always a transfer of material between each object, like a suspect leaving behind shoe prints at a crime scene. In the digital realm, this exchange happens as well, like registry keys being modified, system logs, evidence of program execution, etc. \n\nAnd this is at the heart of digital forensics. Don't forget to subscribe to never miss a content drop from the TCMS team, like this Intro to Digital Forensics video: https://youtu.be/umB4WlfQ1JY\n\nMore on Locard's Exchange Principle here: https://en.wikipedia.org/wiki/Locard%27s_exchange_principle\n\nCheck out our SOC 201 course: https://www.tcm.rocks/soc201-y\n\nAnd as of February 20th, Practical Window Forensics will be removed from the TCM Security Academy! We will be replacing the material in the near future with different DFIR content. https://www.tcm.rocks/pwf-y\n\n#dfir #forensics #digitalforensics #cybersecurity #incidentresponse \n\nSponsor a Video: https://www.tcm.rocks/Sponsors\nPentests & Security Consulting: https://tcm-sec.com\nGet Trained: https://academy.tcm-sec.com\nGet Certified: https://certifications.tcm-sec.com\nMerch: https://merch.tcm-sec.com\n\n📱Social Media📱\n___________________________________________\nX: https://x.com/TCMSecurity\nTwitch: https://www.twitch.tv/thecybermentor\nInstagram: https://www.instagram.com/tcmsecurity/\nLinkedIn: https://www.linkedin.com/company/tcm-security-inc/\nTikTok: https://www.tiktok.com/@tcmsecurity\nDiscord: https://discord.gg/tcm\nFacebook: https://www.facebook.com/tcmsecure",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/nNOH-htvNTs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/nNOH-htvNTs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/nNOH-htvNTs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/nNOH-htvNTs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/nNOH-htvNTs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "The Cyber Mentor",
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "The Core Principle in Forensic Science",
+            "description": "https://www.tcm.rocks/psap-y - We've got new forensics training on the way! Until then, check out our SOC courses and certifications, like the PSAP (Practical SOC Analyst Professional.)  \n\nThe core principle of forensic science is Locard's Exchange Principle. Dr. Edmond Locard (the Sherlock Holmes of France) created the concept to show how when any two objects come into contact, there's always a transfer of material between each object, like a suspect leaving behind shoe prints at a crime scene. In the digital realm, this exchange happens as well, like registry keys being modified, system logs, evidence of program execution, etc. \n\nAnd this is at the heart of digital forensics. Don't forget to subscribe to never miss a content drop from the TCMS team, like this Intro to Digital Forensics video: https://youtu.be/umB4WlfQ1JY\n\nMore on Locard's Exchange Principle here: https://en.wikipedia.org/wiki/Locard%27s_exchange_principle\n\nCheck out our SOC 201 course: https://www.tcm.rocks/soc201-y\n\nAnd as of February 20th, Practical Window Forensics will be removed from the TCM Security Academy! We will be replacing the material in the near future with different DFIR content. https://www.tcm.rocks/pwf-y\n\n#dfir #forensics #digitalforensics #cybersecurity #incidentresponse \n\nSponsor a Video: https://www.tcm.rocks/Sponsors\nPentests & Security Consulting: https://tcm-sec.com\nGet Trained: https://academy.tcm-sec.com\nGet Certified: https://certifications.tcm-sec.com\nMerch: https://merch.tcm-sec.com\n\n📱Social Media📱\n___________________________________________\nX: https://x.com/TCMSecurity\nTwitch: https://www.twitch.tv/thecybermentor\nInstagram: https://www.instagram.com/tcmsecurity/\nLinkedIn: https://www.linkedin.com/company/tcm-security-inc/\nTikTok: https://www.tiktok.com/@tcmsecurity\nDiscord: https://discord.gg/tcm\nFacebook: https://www.facebook.com/tcmsecure"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT2M16S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1446",
+          "likeCount": "103",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "IM-LJI3d7_9J8ZYSUTX7nYbRdms",
+        "id": "su6OXUUvBUA",
+        "snippet": {
+          "publishedAt": "2026-02-08T01:13:01Z",
+          "channelId": "UCkMilwBdl6NYfWitcBT9C-A",
+          "title": "Is Robin being sent back to Canada?",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/su6OXUUvBUA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/su6OXUUvBUA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/su6OXUUvBUA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/su6OXUUvBUA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/su6OXUUvBUA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "HubByte",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Is Robin being sent back to Canada?",
+            "description": ""
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT2M13S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "420539",
+          "likeCount": "26375",
+          "favoriteCount": "0",
+          "commentCount": "91"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "rFUqVpIZSxkwrtgUhd_olqHFoe8",
+        "id": "Hi-u0xpLpcc",
+        "snippet": {
+          "publishedAt": "2025-12-23T14:17:18Z",
+          "channelId": "UC1XgosSxwK9xtrMLsRzCbHw",
+          "title": "Bro is the best Teacher❤ | Johnny English (2018) - 4k Edit | Charlie Puth - Attention",
+          "description": "Bro is the best Teacher❤ | Johnny English (2018) - 4k Edit | Charlie Puth - Attention",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Hi-u0xpLpcc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Hi-u0xpLpcc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Hi-u0xpLpcc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Hi-u0xpLpcc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Hi-u0xpLpcc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "LaughTrack",
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Bro is the best Teacher❤ | Johnny English (2018) - 4k Edit | Charlie Puth - Attention",
+            "description": "Bro is the best Teacher❤ | Johnny English (2018) - 4k Edit | Charlie Puth - Attention"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT36S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "regionRestriction": {
+            "blocked": [
+              "BY",
+              "RU"
+            ]
+          },
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "7713920",
+          "likeCount": "310130",
+          "favoriteCount": "0",
+          "commentCount": "681"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "qnQnwFBr6vBawJae99Gs5kP430k",
+        "id": "k0WrFiQKy5g",
+        "snippet": {
+          "publishedAt": "2025-02-01T17:00:42Z",
+          "channelId": "UC-d9_J5mdNL2Os4x4B75upQ",
+          "title": "Olivia Rodrigo WON her FIRST GRAMMY🥹",
+          "description": "Music Credit: deja vu by Olivia Rodrigo\n\nediting these shorts takes time and dedication, so i’d love if you could leave a like and subscribe for more Olivia content! 💜\n\nTags & Description Tags:\n#oliviarodrigo #olivia #dejavu #oliviarodrigoguts #oliviarodrigodejavu #pop #music #sour #entertainment #viral #viralshort\n\nOlivia Rodrigo grammy Olivia Rodrigo grammy 2022 Olivia Rodrigo deja vu Olivia Rodrigo sour album Olivia Rodrigo wins grammy Olivia Rodrigo music Olivia Rodrigo do you get deja vu Olivia Rodrigo Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/k0WrFiQKy5g/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/k0WrFiQKy5g/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/k0WrFiQKy5g/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/k0WrFiQKy5g/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/k0WrFiQKy5g/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Olivia’s Guts",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Olivia Rodrigo WON her FIRST GRAMMY🥹",
+            "description": "Music Credit: deja vu by Olivia Rodrigo\n\nediting these shorts takes time and dedication, so i’d love if you could leave a like and subscribe for more Olivia content! 💜\n\nTags & Description Tags:\n#oliviarodrigo #olivia #dejavu #oliviarodrigoguts #oliviarodrigodejavu #pop #music #sour #entertainment #viral #viralshort\n\nOlivia Rodrigo grammy Olivia Rodrigo grammy 2022 Olivia Rodrigo deja vu Olivia Rodrigo sour album Olivia Rodrigo wins grammy Olivia Rodrigo music Olivia Rodrigo do you get deja vu Olivia Rodrigo Shorts"
+          },
+          "defaultAudioLanguage": "en"
+        },
+        "contentDetails": {
+          "duration": "PT23S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "26252909",
+          "likeCount": "931402",
+          "favoriteCount": "0",
+          "commentCount": "1252"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "nnLDEKjBwH6QCr38USZAG_ey1Wk",
+        "id": "S5anrrOXV3M",
+        "snippet": {
+          "publishedAt": "2026-02-15T15:33:11Z",
+          "channelId": "UCdOplKwkhbrJiKSbWpy7o9w",
+          "title": "Design Your Own Computer From Scratch",
+          "description": "START HERE — Design Your Own Computer from Scratch\n\nDesign a 16-bit CPU from simple logic gates to a working compiler. Begin with Design a CPU 1 below , then follow the playlists in order.\n\n\n\nThis channel takes you through the full-stack CPU development , from simple logic gates and CPU architecture, through FPU architecture, assembler, libraries and linker, to a working compiler and high level language along with all the mathematics that makes the entire system work.\n\nIf you’d like access to all the simulation files and more content then get me on patreon:\nhttps://www.patreon.com/RossMcgowanMaths\n\nI built a 16-bit CPU from logic gates all the way up to a working system capable of running real programs.\nIn this video I give a high-level walkthrough of the computer architecture, showing the processor running and explaining how the major components fit together — registers, ALU, control unit, memory, and the instruction cycle.\nThis project covers the full engineering pathway: digital logic, microcode, assembly language, instruction set design, floating-point hardware, and compiler development.\n\nTopics in this video include:\nCPU design\ncomputer architecture\n16-bit processor\nlogic gates and digital design\nmicrocode and control logic\nassembly programming\nfloating point unit (FPU)\nsystem-level hardware design",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/S5anrrOXV3M/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/S5anrrOXV3M/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/S5anrrOXV3M/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/S5anrrOXV3M/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/S5anrrOXV3M/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Ross Mcgowan",
+          "tags": [
+            "rossmcgowanmaths",
+            "ross mcgowan maths",
+            "ross mcgowan",
+            "appliedmathematics",
+            "applied mathematics",
+            "computer science",
+            "STEM",
+            "cpu design",
+            "design a cpu",
+            "computer architecture",
+            "logic gates",
+            "processor design",
+            "custom cpu",
+            "16 bit processor",
+            "design your own cpu",
+            "design your own computer",
+            "alu design",
+            "computer engineering",
+            "instruction set architecture",
+            "how a cpu works"
+          ],
+          "categoryId": "28",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-GB",
+          "localized": {
+            "title": "Design Your Own Computer From Scratch",
+            "description": "START HERE — Design Your Own Computer from Scratch\n\nDesign a 16-bit CPU from simple logic gates to a working compiler. Begin with Design a CPU 1 below , then follow the playlists in order.\n\n\n\nThis channel takes you through the full-stack CPU development , from simple logic gates and CPU architecture, through FPU architecture, assembler, libraries and linker, to a working compiler and high level language along with all the mathematics that makes the entire system work.\n\nIf you’d like access to all the simulation files and more content then get me on patreon:\nhttps://www.patreon.com/RossMcgowanMaths\n\nI built a 16-bit CPU from logic gates all the way up to a working system capable of running real programs.\nIn this video I give a high-level walkthrough of the computer architecture, showing the processor running and explaining how the major components fit together — registers, ALU, control unit, memory, and the instruction cycle.\nThis project covers the full engineering pathway: digital logic, microcode, assembly language, instruction set design, floating-point hardware, and compiler development.\n\nTopics in this video include:\nCPU design\ncomputer architecture\n16-bit processor\nlogic gates and digital design\nmicrocode and control logic\nassembly programming\nfloating point unit (FPU)\nsystem-level hardware design"
+          },
+          "defaultAudioLanguage": "en-GB"
+        },
+        "contentDetails": {
+          "duration": "PT7M35S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1952",
+          "likeCount": "95",
+          "favoriteCount": "0",
+          "commentCount": "13"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "QRiys3lQqkUQJZJzZr5MQGX9Y5w",
+        "id": "YjcEGwO8Iz0",
+        "snippet": {
+          "publishedAt": "2025-05-13T04:30:34Z",
+          "channelId": "UCx8RaonvlQ-BvsM4U0Ciocw",
+          "title": "BADI BADI BAATEIN 🤡",
+          "description": "For Non-Stop Laughter - Subscribe To Shemaroo Trending Memes -  http://bit.ly/3RrIB3d\n\n#Shemaroo #BollywoodMemes #Memes \n\nMovie - GOLMAAL - FUN UNLIMITED\n\nBollywood ENT\nFollow us on:\nFacebook - https://www.facebook.com/ShemarooEnt/\nTwitter - https://twitter.com/ShemarooEnt\nInstagram - https://www.instagram.com/shemarooent/?hl=en\n\nBollywood Comedy\nFollow us on:\nFacebook - Follow us on https://www.facebook.com/Comedywalas/\nTwitter - https://twitter.com/ShemarooComedy\nInstagram - https://www.instagram.com/shemaroocomedy/?hl=en\n\nShemarooMe : https://shemaroome.onelink.me/ilnR/yt5\nFacebook - https://www.facebook.com/ShemarooEnt\nTwitter - https://twitter.com/ShemarooEnt\n\nTo join our Whatsapp community: click here - https://rebrand.ly/WhatsAppCommunity",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/YjcEGwO8Iz0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/YjcEGwO8Iz0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/YjcEGwO8Iz0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/YjcEGwO8Iz0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/YjcEGwO8Iz0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Trending Memes",
+          "tags": [
+            "shemaroo",
+            "shemaroo meme",
+            "bollywood meme",
+            "shemaroo entertainment",
+            "hindi memes",
+            "bollywood funny video",
+            "bollywood comedy",
+            "bollywood meme video",
+            "memes",
+            "Shemaroo trending memes",
+            "Funny memes",
+            "Hilarious jokes",
+            "movies memes",
+            "golmaal",
+            "golmaal fun unlimited",
+            "golmaal comedy",
+            "golmaal comedy scene",
+            "golmaal comedy scenes",
+            "golmaal meme",
+            "golmaal meme template",
+            "arshad warsi golmaal comedy scenes",
+            "golmaal sharman joshi comedy",
+            "ajay devgan golmaal comedy scene",
+            "tusshar kapoor golmaal comedy"
+          ],
+          "categoryId": "24",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "BADI BADI BAATEIN 🤡",
+            "description": "For Non-Stop Laughter - Subscribe To Shemaroo Trending Memes -  http://bit.ly/3RrIB3d\n\n#Shemaroo #BollywoodMemes #Memes \n\nMovie - GOLMAAL - FUN UNLIMITED\n\nBollywood ENT\nFollow us on:\nFacebook - https://www.facebook.com/ShemarooEnt/\nTwitter - https://twitter.com/ShemarooEnt\nInstagram - https://www.instagram.com/shemarooent/?hl=en\n\nBollywood Comedy\nFollow us on:\nFacebook - Follow us on https://www.facebook.com/Comedywalas/\nTwitter - https://twitter.com/ShemarooComedy\nInstagram - https://www.instagram.com/shemaroocomedy/?hl=en\n\nShemarooMe : https://shemaroome.onelink.me/ilnR/yt5\nFacebook - https://www.facebook.com/ShemarooEnt\nTwitter - https://twitter.com/ShemarooEnt\n\nTo join our Whatsapp community: click here - https://rebrand.ly/WhatsAppCommunity"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT41S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1769602",
+          "likeCount": "67087",
+          "favoriteCount": "0",
+          "commentCount": "168"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "A3xvrTGfH8DVZJ0C1cJAeJxyQfY",
+        "id": "LcuIa11VDJU",
+        "snippet": {
+          "publishedAt": "2025-05-27T19:44:59Z",
+          "channelId": "UCTvlQbjmzz-Jn3IBBAs4klw",
+          "title": "Virat Kohli fun with Anushka #facts #cricket #indianbatsman #cricketlover #indiancaptain #kohli",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/LcuIa11VDJU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/LcuIa11VDJU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/LcuIa11VDJU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/LcuIa11VDJU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/LcuIa11VDJU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rohan Bhavsar ",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "Virat Kohli fun with Anushka #facts #cricket #indianbatsman #cricketlover #indiancaptain #kohli",
+            "description": ""
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT48S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "6085972",
+          "likeCount": "230041",
+          "favoriteCount": "0",
+          "commentCount": "310"
+        }
+      }
+    ],
+    "nextPageToken": "CBQQAA",
+    "pageInfo": {
+      "totalResults": 1076,
+      "resultsPerPage": 20
+    }
+  },
+  "subscriptions": {
+    "kind": "youtube#SubscriptionListResponse",
+    "etag": "u_0XAYe0V24VlrFRhAJibOT6XkQ",
+    "nextPageToken": "CBQQAA",
+    "pageInfo": {
+      "totalResults": 220,
+      "resultsPerPage": 20
+    },
+    "items": [
+      {
+        "kind": "youtube#subscription",
+        "etag": "QCanXF2bFs2tU8FIOTWxFuGQjrI",
+        "id": "5A1j40dXRKBLlhuztBA7VvLWrM88W1OR72upwRqwX9o",
+        "snippet": {
+          "publishedAt": "2024-12-10T06:12:51.666785Z",
+          "title": "Tsoding Daily",
+          "description": "\"Daily\" Development Log of Tsoding.\n\nIf you want to repost a clip from this channel, feel free to do so, but please credit the channel and provide the link to the original video. Thank you!",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCrqM0Ym_NbK1fqeQG2VIohg"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/sVrBLZ9iy76XIN5eSdlLqLVQsy60VaQ_YD_Vvu1tTyRIw5Yk9OZK2ZoKhiZh4svRMzm6OZ_M=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/sVrBLZ9iy76XIN5eSdlLqLVQsy60VaQ_YD_Vvu1tTyRIw5Yk9OZK2ZoKhiZh4svRMzm6OZ_M=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/sVrBLZ9iy76XIN5eSdlLqLVQsy60VaQ_YD_Vvu1tTyRIw5Yk9OZK2ZoKhiZh4svRMzm6OZ_M=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "yr5auCZhL8q_7C1QsHCwTDNIxxQ",
+        "id": "5A1j40dXRKDw6cRrU1nwKguZlil-ZxFR5YPt5safNQc",
+        "snippet": {
+          "publishedAt": "2024-09-09T13:22:36.77783Z",
+          "title": "Abhisar Sharma",
+          "description": "सच कठिन होता है। मगर सच सुकून देता है। \n\n\nThis is my official you tube channel. This is the platform where we hold the powerful accountable. The powerful will be questioned when.the Media forgets to do its Dharma.\n\nMy verified twitter handle https://mobile.twitter.com/abhisar_sharma\n\n\nFacebook page :\n https://www.facebook.com/abhisar.sharma.7",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCfA29qhHnOQrEr7yjHsP9Jw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/0fFnvHvW46oGKoTnVoxjXt69eomN7H1lS_qc-09Ku0GNs7xRdYVtuLlEFWZTKQUKCz79B7W5=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/0fFnvHvW46oGKoTnVoxjXt69eomN7H1lS_qc-09Ku0GNs7xRdYVtuLlEFWZTKQUKCz79B7W5=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/0fFnvHvW46oGKoTnVoxjXt69eomN7H1lS_qc-09Ku0GNs7xRdYVtuLlEFWZTKQUKCz79B7W5=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "bkSFGLNU8l4rVUgr2osOMP2OuA8",
+        "id": "5A1j40dXRKAloVrDKFq0wkJh-ETuJ7GFbh5bIZqBrgI",
+        "snippet": {
+          "publishedAt": "2024-12-22T10:15:55.659836Z",
+          "title": "Ravish Kumar Official",
+          "description": "यह मेरा आधिकारिक यू ट्यूब चैनल है। उम्मीद है आप सभी इस चैनल को अपना प्यार देते रहेंगे। एक करोड़ से अधिक सब्सक्राइबर्स की संख्या तो एक पड़ाव भर है। हमारे काम करने का तरीका अलग है। हमें पता है कि लोग छोटे वीडियो देखना पसंद करते हैं। मगर, आपके पास कहां वक्त होता है किसी घटना को समग्रता से जानने का। किसी अख़बार में कुछ, किसी चैनल में कुछ। हम हर पहलुओं को समेटते हुए वीडियो बनाते हैं ताकि ख़बरों को देखने का तरीका बदले। आप सभी दर्शकों ने मेरे लंबे वीडियो को देखकर इस प्रयोग को मज़बूती दी है। ख़बर देखना ज़िम्मेदारी का काम है। मेहनत का काम है। रील या छोटे वीडियो से इसकी भरपाई मत कीजिए। उम्मीद है आप वीडियो शेयर करते होंगे। मेरे चैनल को सपोर्ट भी करते होंगे। सपोर्ट करने वाले सभी साथियों का बहुत आभार। आपकी वजह से हम काफी कुछ कर पाएं हैं। आगे भी करते रहेंगे। चैनलों के संसाधनों से मुक़ाबला नहीं किया जा सकता है लेकिन कोशिश तो की ही जा सकती है- रवीश",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC0yXUUIaPVAqZLgRjvtMftw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/X56fA0bSTvqSEoSIRPzggye_fFdKQQ9IZ8O9hoA5ZaEaSfJsXawGplhVLrhCwuFactWHSX9iBQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/X56fA0bSTvqSEoSIRPzggye_fFdKQQ9IZ8O9hoA5ZaEaSfJsXawGplhVLrhCwuFactWHSX9iBQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/X56fA0bSTvqSEoSIRPzggye_fFdKQQ9IZ8O9hoA5ZaEaSfJsXawGplhVLrhCwuFactWHSX9iBQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "M7RpjioGkUCvxZKnhNOzQ3miD5k",
+        "id": "5A1j40dXRKAloVrDKFq0wlytnrjLkXM95BwBreyHMf8",
+        "snippet": {
+          "publishedAt": "2024-12-04T21:00:35.464504Z",
+          "title": "Low Level Game Dev",
+          "description": "Hipity Hopity your Subscribe is my property!",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UChkC4u4KdnIDFh9hPqExLDg"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/oxuYWv1SQt145hVJGNXiIozIfl37DaTK3ccUcol-vE4cubtslAmeUMMENAJKMXiwpLPbgo4N=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/oxuYWv1SQt145hVJGNXiIozIfl37DaTK3ccUcol-vE4cubtslAmeUMMENAJKMXiwpLPbgo4N=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/oxuYWv1SQt145hVJGNXiIozIfl37DaTK3ccUcol-vE4cubtslAmeUMMENAJKMXiwpLPbgo4N=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "1GYWMjXCSZ1459jaIxIxLNWeInA",
+        "id": "5A1j40dXRKDw6cRrU1nwKjlmycdRwQ4utE9wqJAPz80",
+        "snippet": {
+          "publishedAt": "2025-05-27T03:48:52.225884Z",
+          "title": "Pavel Mavrin",
+          "description": "Hello. I teach algorithms and competitive programming. Welcome to the channel.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC9WDkCyUlNTncq1Y-mFSgLQ"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/NwZnbM1P2WqsEJ83B6iG0jruWGgC0msSjmMd9OQcMKu0-MDBpZJxQ92n4MppKfENKKjEh-v-0NE=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/NwZnbM1P2WqsEJ83B6iG0jruWGgC0msSjmMd9OQcMKu0-MDBpZJxQ92n4MppKfENKKjEh-v-0NE=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/NwZnbM1P2WqsEJ83B6iG0jruWGgC0msSjmMd9OQcMKu0-MDBpZJxQ92n4MppKfENKKjEh-v-0NE=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "8D99--fCAfRozBZQloetgB8pFdc",
+        "id": "5A1j40dXRKDw6cRrU1nwKlkb-3M0p8PSUztAYQ7MOvc",
+        "snippet": {
+          "publishedAt": "2025-01-06T02:53:39.622337Z",
+          "title": "Gaurav Sen",
+          "description": "This channel is for software developers who want to learn artificial intelligence, system design, and algorithms.\n\nYou will find content around LLMs, data structures, algorithms, game-playing AI, and system design.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCRPMAqdtSgd0Ipeef7iFsKw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/XKHaJyZ0UpbcT8j1bxGCq3hk52NWrTklEHnZLALYNdVCsOBue_ml9W8dhCTyp_e2xrfZ-D80SQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/XKHaJyZ0UpbcT8j1bxGCq3hk52NWrTklEHnZLALYNdVCsOBue_ml9W8dhCTyp_e2xrfZ-D80SQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/XKHaJyZ0UpbcT8j1bxGCq3hk52NWrTklEHnZLALYNdVCsOBue_ml9W8dhCTyp_e2xrfZ-D80SQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "G5V6qAYViBejI0ePhEe4nxDoWw0",
+        "id": "5A1j40dXRKCUMEC5oQ2C8brpf0Yx2aE8WZOIo34YZ6k",
+        "snippet": {
+          "publishedAt": "2024-10-26T03:46:49.161765Z",
+          "title": "Abhishek.Veeramalla",
+          "description": "Hi Everyone, My name is Abhishek and welcome to my channel :)\n\nI am an opensource enthusiast and a great believer in sharing knowledge. I have my footprints in popular opensource projects like Argo CD, Argo CD Operator, Argo Rollouts Manager, GitOps Operator, F5 Ingress Controller, Nginx Ingress Controller by Nginx and others. \n\nApart from working with Red Hat as a GitOps product lead, I also hold below positions in OpenSource communities\n- Maintainer of Argo CD Operator\n- Creator of Argo Rollouts Manager\n- Maintainer of RedHat Developer (GitOps operator)\n- Member of Argo Project\n- Member of Argo SIG Security\n\nIf you want to learn complete devops for free with practical projects, checkout the playlist\nhttps://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n\nPlease subscribe to the channel to keep learning and growing together. Thanks :)\n\nFor collaborations & paid promotions email me at : abhishekpromotes@gmail.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCnnQ3ybuyFdzvgv2Ky5jnAA"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/_UK6vFjonYOZkXn6txUMrr4f_E1vBFzcbXVQENAvFrUtaTalpah6NdESZnT0L9w0DlKi0O_DCw=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/_UK6vFjonYOZkXn6txUMrr4f_E1vBFzcbXVQENAvFrUtaTalpah6NdESZnT0L9w0DlKi0O_DCw=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/_UK6vFjonYOZkXn6txUMrr4f_E1vBFzcbXVQENAvFrUtaTalpah6NdESZnT0L9w0DlKi0O_DCw=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "b3KpYMP8p6ibKpHTZ6FfutIbQi4",
+        "id": "5A1j40dXRKDw6cRrU1nwKn0AVjSXBe8s2OqtLH9cGKo",
+        "snippet": {
+          "publishedAt": "2025-03-10T13:35:09.356679Z",
+          "title": "Tanya Khanijow",
+          "description": "Hi, I'm Tanya and I love to travel! I'm a vlogger from India, a digital nomad, a sustainability advocate (as much as possible realistically) and an entrepreneur. Subscribe for the best stories from around the world, that'll make you realise that people all over, are just the same - finding meaning in the mundane rigours of life. :) \n\nContact - business@tanyakhanijow.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCGeGhS_akOxBWQcSmje6B-w"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_ljlLx12VNsirHiq66uuXJUZETPSswAfp-l64zDK1UxuiFq=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_ljlLx12VNsirHiq66uuXJUZETPSswAfp-l64zDK1UxuiFq=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_ljlLx12VNsirHiq66uuXJUZETPSswAfp-l64zDK1UxuiFq=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "4kkP3BkJLwczq8SWO6wDscxcJpY",
+        "id": "5A1j40dXRKCUMEC5oQ2C8fwekOMOGdO8NFv2rPSYu8c",
+        "snippet": {
+          "publishedAt": "2025-01-27T11:01:26.049147Z",
+          "title": "Dragonpool",
+          "description": "Welcome to my channel! Im Stuntman - Action actors\nIf you like.\n - Martial Arts\n - Tutorial\n - Self defence \n - Action scene\n  You might as well subscribe to my channel! Bringing you tutorials and entertaining Martial Arts related videos. Thank you everyone! \n\nHUY NGUYEN from VIETNAM\nInstagram : ragoz_18",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCmM7hCFX8ZZb7hUD_WMwCRw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/gXcX8bH_0oC9F8VdFdU-AnhTCQKXgUDmhCcaJbXbfxEXcA9ahvp4vudTFJ21CbHULqxs0rFCZQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/gXcX8bH_0oC9F8VdFdU-AnhTCQKXgUDmhCcaJbXbfxEXcA9ahvp4vudTFJ21CbHULqxs0rFCZQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/gXcX8bH_0oC9F8VdFdU-AnhTCQKXgUDmhCcaJbXbfxEXcA9ahvp4vudTFJ21CbHULqxs0rFCZQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "xIyfBMQG8L-kkU_v5_CxaA8J9cQ",
+        "id": "5A1j40dXRKBWHRNSPcixwNTRLKYy5tQa4dLBr6wvsu8",
+        "snippet": {
+          "publishedAt": "2025-04-01T14:13:40.292194Z",
+          "title": "GanitAnk",
+          "description": "GanitAnk is for all those willing students who are working hard to seek admission in the best engineering colleges. GanitAnk is built to prepare students for their boards as well as MHTCET exam so as to get the highest percentile and ranks. GanitAnk is a value based, high quality Learning Platform wherein very highly skilled and experienced faculties with passion for teaching contribute to develop the Best Courses with trustworthy content for OUR students.\n\nAnkush Sir, the founder of GanitAnk is a Computer Engineering Graduate from VIT - Pune. He is a passionate teacher with over 15 years of experience in teaching maths for JEE, MHT CET and related other exams including boards. He helped 150000+ students overcome their fear of Maths and counseled 50000+ students to get to their dream college. He is famous among the students for his JUGAADs - the tricks for solving problems.\n\nResults-\nMHT CET 2024:\nStudents with 99+ percentile -- 88\n\nMHT CET 2023:\nStudents with 99+ percentile -- 59",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCu4kMxnChfs0Zmf-z4CD2ew"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "9xxCLoTYcpM-qO0HwmAqU712cfc",
+        "id": "5A1j40dXRKCUMEC5oQ2C8flwe1CMOU7VeUIhjieNZFM",
+        "snippet": {
+          "publishedAt": "2025-01-22T13:35:21.145727Z",
+          "title": "LIV Crime",
+          "description": "Love crime shows? This is just the destination for you. Catch back to back CID, Crime Patrol, Adaalat and many more shows here.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCzXpAx4v6rFLYXkJZ5nmSvQ"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ze1wpPg7QE9SbXz1ZbpM7-vYhcnaoUj7DxbfnG0JraS4JsuGZS6O4OgnEavN5E2p3T53BPO11Q=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ze1wpPg7QE9SbXz1ZbpM7-vYhcnaoUj7DxbfnG0JraS4JsuGZS6O4OgnEavN5E2p3T53BPO11Q=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ze1wpPg7QE9SbXz1ZbpM7-vYhcnaoUj7DxbfnG0JraS4JsuGZS6O4OgnEavN5E2p3T53BPO11Q=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "D8Pe3iLM4Zo4nc-lL_jW3vEHmAU",
+        "id": "5A1j40dXRKDw6cRrU1nwKo-rlEvhHYf27Qp1ulZ_O38",
+        "snippet": {
+          "publishedAt": "2024-01-01T19:08:37.687548Z",
+          "title": "Mohit Tyagi",
+          "description": "Milestone Results:\nJEE Adv 2025: 824 IITians\nJEE Adv 2024: 767 IITians\nJEE Adv 2023: 775 IITians\nJEE Adv 2022: 752 IITians\nJEE Adv 2021: 339 IITians\n\nCompetishun is the best Online & Offline JEE Preparation platform for students appearing in Engineering Examinations in India like IIT JEE Main, JEE Advanced, and BITSAT. We also prepare students for Boards, NTSE, KVPY & Olympiads.\nFind the video lectures of the complete syllabus of JEE Physics, Chemistry, and Mathematics for FREE.\nThe Competishun team consists of passionate teachers from top IITs and NITs with 20-25 years of experience in JEE teaching.\n\nMohit Tyagi (MT Sir) - IIT Delhi - Mathematics\nAlok Kumar (ALK Sir) - NIT Allahabad - Physical & Inorganic Chemistry\nAmit Bijarnia (ABJ Sir) - IIT Delhi - Physics\nNeeraj Saini (NS Sir) - M.Sc. Chemistry, - Organic Chemistry, are all renowned teachers in the field of IIT-JEE (M+A).\n\nThese teachers have produced top ranks in JEE M&A, including within the Top 100, 500 & 1000, over the years",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCpyc1eTpM1cA3P0ZWym4clw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mdd7ywSbrnPg-0fnfe48ifTQ8qtO6PPg07FAeMGejv0kI=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mdd7ywSbrnPg-0fnfe48ifTQ8qtO6PPg07FAeMGejv0kI=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_mdd7ywSbrnPg-0fnfe48ifTQ8qtO6PPg07FAeMGejv0kI=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "Z_2ordX05mZZyagHYLmeWl0mKjg",
+        "id": "5A1j40dXRKDw6cRrU1nwKivVWUoY-R4jFCkW1Fy8zhY",
+        "snippet": {
+          "publishedAt": "2024-05-31T15:21:54.004638Z",
+          "title": "Vedant Rusty",
+          "description": "Helping you understand pop-culture in style.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCATmVnURdQtktMmGjHzwYiw"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/0Ta0E4WZG-9qMS1x4Ia9nT8gQ9rSFYMH0fbBgfzq6OFS7AIwgHXfePvdqsYOafAzVD4eu8294A=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/0Ta0E4WZG-9qMS1x4Ia9nT8gQ9rSFYMH0fbBgfzq6OFS7AIwgHXfePvdqsYOafAzVD4eu8294A=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/0Ta0E4WZG-9qMS1x4Ia9nT8gQ9rSFYMH0fbBgfzq6OFS7AIwgHXfePvdqsYOafAzVD4eu8294A=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "QD0KWhoHW44TpPpef69ZjbK05lM",
+        "id": "5A1j40dXRKDw6cRrU1nwKhERXThX9-Jtba9r-R-xH1Q",
+        "snippet": {
+          "publishedAt": "2026-02-17T15:14:23.393033Z",
+          "title": "The Bright Side of Mathematics",
+          "description": "Come to the bright side of maths! \n\nMathematics causes problems but it is also very beautiful when you eventually understand it. With this channel, I want to show the bright side of mathematics and help you to understand it.\n\nIf you like my videos, please consider supporting me via Steady or PayPal!\nhttps://tbsom.de/s/support\n\nIf you want an ordered overview about all my videos, you can check out the following website:\nhttps://thebrightsideofmathematics.com\n\nAnd if you want further information about my person, you can read it on my personal website:\nhttps://jp-g.de\n\nHave fun!",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCdwo4k1RQHTcq_-WS7Cazqg"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/Pb-5J5G_FRteTPeKCBr_jJs0zAid0t2fQyWrklHh3kfCFoQuQrWVZWErhPGaOUCMLN5MKAnN9w=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/Pb-5J5G_FRteTPeKCBr_jJs0zAid0t2fQyWrklHh3kfCFoQuQrWVZWErhPGaOUCMLN5MKAnN9w=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/Pb-5J5G_FRteTPeKCBr_jJs0zAid0t2fQyWrklHh3kfCFoQuQrWVZWErhPGaOUCMLN5MKAnN9w=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "HYfmTo92sL3AAk4r1qqUOSI1cCc",
+        "id": "5A1j40dXRKBWHRNSPcixwP7iUgngrhp6R9pheF8yplQ",
+        "snippet": {
+          "publishedAt": "2024-11-03T08:39:22.765669Z",
+          "title": "Sarthak Goswami",
+          "description": "Marrying News with Entertainment.",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC5fcjujOsqD-126Chn_BAuA"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/03o53vuXD95yLWvBPuBOt0YNIEIXB0k3jDz-MCAaTqhef7PFOv19eDTycnhdN1B71dqDQKGYjg=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/03o53vuXD95yLWvBPuBOt0YNIEIXB0k3jDz-MCAaTqhef7PFOv19eDTycnhdN1B71dqDQKGYjg=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/03o53vuXD95yLWvBPuBOt0YNIEIXB0k3jDz-MCAaTqhef7PFOv19eDTycnhdN1B71dqDQKGYjg=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "AW9Ms3hE6fGmYVC4HlsueNpJOMA",
+        "id": "5A1j40dXRKBLlhuztBA7VoZ-NBxRqjMw-zOMPFCd7RY",
+        "snippet": {
+          "publishedAt": "2025-04-24T14:13:02.351357Z",
+          "title": "Chhote & Aandu",
+          "description": "This Is Our Official Page❤️\nThankyou For Subscribing Us🥰\nCouple Comedy Videos 😊",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UC5JF4jPACfKYgFaHstgREGQ"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/9nH1QDoat4rp4VgSxRb2yO0uyO6KV4YbF0q3GzWtLMNTrX3jEYKNVqsxO3upNn8lAzu2LNaVyg=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/9nH1QDoat4rp4VgSxRb2yO0uyO6KV4YbF0q3GzWtLMNTrX3jEYKNVqsxO3upNn8lAzu2LNaVyg=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/9nH1QDoat4rp4VgSxRb2yO0uyO6KV4YbF0q3GzWtLMNTrX3jEYKNVqsxO3upNn8lAzu2LNaVyg=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "Z1-czqDRq-XwUreCi7b3arfHZqo",
+        "id": "5A1j40dXRKBLlhuztBA7Vkpvyvl5jDqO2b4Rq_Yyvlk",
+        "snippet": {
+          "publishedAt": "2025-03-18T15:38:27.174574Z",
+          "title": "Coding Jesus (getcracked.io)",
+          "description": "My channel's purpose is to discuss the difficult to navigate world of software engineering and quantitative trading (from a developer's perspective) by breaking down publicly accessible resources into digestible chunks for those interested. I hope many of you will find my insight useful, educational, funny, strange, weird, and informative. I also like cryptocurrency, and code.\n\n\ngetcracked.io\nthecodingjesusquant",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCgUxdfi_5-m67UDbrgcAFBg"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/4Kz7VLoq-ItSoPvF500y11EmXmDTZ1Wq-1nnwynp4keciZyN_FgdZHcFqy6-tuox2XDLXyoWgA=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/4Kz7VLoq-ItSoPvF500y11EmXmDTZ1Wq-1nnwynp4keciZyN_FgdZHcFqy6-tuox2XDLXyoWgA=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/4Kz7VLoq-ItSoPvF500y11EmXmDTZ1Wq-1nnwynp4keciZyN_FgdZHcFqy6-tuox2XDLXyoWgA=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "oaHmvx43zO2yTai-EQyF5Esl0BA",
+        "id": "5A1j40dXRKBLlhuztBA7VrQpBUPgJktADC5Q-7oXXwo",
+        "snippet": {
+          "publishedAt": "2024-01-04T05:44:57.401694Z",
+          "title": "Backstage with Millionaires",
+          "description": "Backstage with Millionaires is the largest repository of English Indian startup content online. We share interesting, entertaining, and educational content about Indian startup founders and their companies.\n\nBwM was ideated and initiated in 2018 by two individuals coming from very different backgrounds. Prithvi, an Indian entrepreneur, has been a media professional for most of his life and loves to engage with and build communities. Caleb, on other hand, is a Canadian photographer and videographer who came to India to travel and decided not to leave.\n\nAlso, this channel is a part of the Zero1 Network.\n\nEmail: backstagewithmillionaires@gmail.com\nPodcast: https://open.spotify.com/show/5rGPalovc6AKsfbOyjh32p\nTwitter: https://twitter.com/bwmillionaires\nInstagram: https://instagram.com/backstagewithmillionaires\nLinkedIn: https://linkedin.com/company/backstagewithmillionaires",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCnpekFV93kB1O0rVqEKSumg"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/iGMDHlh1-92QNmPNjTmWqmKHH2ATCosOh6vj6Wn_JSnq7Fzi9HPsbHHFPNvd66Z4ImbudRYWPvg=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/iGMDHlh1-92QNmPNjTmWqmKHH2ATCosOh6vj6Wn_JSnq7Fzi9HPsbHHFPNvd66Z4ImbudRYWPvg=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/iGMDHlh1-92QNmPNjTmWqmKHH2ATCosOh6vj6Wn_JSnq7Fzi9HPsbHHFPNvd66Z4ImbudRYWPvg=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "KoOCZXBF9FazhuhhKKbBWNzhaok",
+        "id": "5A1j40dXRKDw6cRrU1nwKo8vAhFe-sXm7NCsavDbINg",
+        "snippet": {
+          "publishedAt": "2025-01-01T16:14:06.052854Z",
+          "title": "Frontend Master",
+          "description": "Have you ever  have any kind of fear against coding. Are you Afraid of Programming. Do you want to learn computer programming.\n\nDo You have interest on web development.\nDo you have interest on Web Designing.\n\nDo you want to learn new technology every time.\n\nIf you have any one of the interest above the this channel is only for you. I provide the best tutorial in a very comprehensive and explanatory\nway. It becomes easier to learn anything when it is in a language which you feel comfortable.\n\nHence,All the Videos of this channel are completely in HINDI.\n\n*************************   WARNING  **************************************\n\nTheir is chance that you may become a professional programmer or Web Developer after watching whole Series.\n\n\nSoooooooo Watch at your own Risk...\n\n************************************************************************************************************",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCans6tlOzOGqtq-IKMLJR8g"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/0GWCRfkrPoRwZ6_iMKaGgMwsfu_cj2zB2euRaU80i00GEk_3IWagPBkRf2gNmW5d1yfVCaAXdw=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/0GWCRfkrPoRwZ6_iMKaGgMwsfu_cj2zB2euRaU80i00GEk_3IWagPBkRf2gNmW5d1yfVCaAXdw=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/0GWCRfkrPoRwZ6_iMKaGgMwsfu_cj2zB2euRaU80i00GEk_3IWagPBkRf2gNmW5d1yfVCaAXdw=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "H41hoOrKlk0sUOHU6VwLBBI9Oy4",
+        "id": "5A1j40dXRKCUMEC5oQ2C8RwQvFk06aEW6wDpa3FcNU8",
+        "snippet": {
+          "publishedAt": "2024-06-04T08:21:12.630162Z",
+          "title": "Series Explored",
+          "description": "I'm Rohit. 😀\nWelcome to Series Explored, your one-stop destination for web series explanations, recaps, and breakdowns from around the world!\n\nWe simplify and narrate the complete story of popular and underrated web series — whether it's a mind-bending thriller, an emotional drama, a mystery-packed sci-fi, or a dark horror series, we’ve got you covered.\n\n🎬 What We Do:\n\nFull series explanations (episode-wise & season-wise)\n\nClear and engaging narration in Hindi\n\nGlobal content — Netflix, Prime, HBO, Disney+, and more\n\nSpoiler-heavy storytelling for those who love knowing it all\n\n🗣️ Explained in simple Hindi so you don’t miss a thing!\n\n📍 For viewers who love great stories but don’t always have the time to watch full shows — this channel is for you.\n\n🔥 Don’t forget to Subscribe, Like, and Share if you're a true series lover!\n\n📧 E-mail ID: rktkumar151@gmail.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCUBQi1a2VfoMCX3wI31tu7A"
+          },
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/fW-k7Knjgu67AsxWHCaOZVgr6AUBTGrms-1_kT7tvoy8ietlOJaCKrmJ5B2OS0wPQLwwD9wrIm4=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/fW-k7Knjgu67AsxWHCaOZVgr6AUBTGrms-1_kT7tvoy8ietlOJaCKrmJ5B2OS0wPQLwwD9wrIm4=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/fW-k7Knjgu67AsxWHCaOZVgr6AUBTGrms-1_kT7tvoy8ietlOJaCKrmJ5B2OS0wPQLwwD9wrIm4=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "playlists": {
+    "kind": "youtube#playlistListResponse",
+    "etag": "29AJT42HS6TTSajRddG59oDtfLg",
+    "pageInfo": {
+      "totalResults": 4,
+      "resultsPerPage": 20
+    },
+    "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "D96x-WQcaVQkTq8C27_xkVn_w3o",
+        "id": "PLHBzMrsWU8nXTOhSdrJBU05oZgc5rcFrl",
+        "snippet": {
+          "publishedAt": "2024-12-27T08:10:00.087982Z",
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "title": "Learn This",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ThKukf8i35U/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ThKukf8i35U/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ThKukf8i35U/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ThKukf8i35U/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            }
+          },
+          "channelTitle": "Ayush",
+          "localized": {
+            "title": "Learn This",
+            "description": ""
+          }
+        }
+      },
+      {
+        "kind": "youtube#playlist",
+        "etag": "pLWsZlomsudgJ3ZE1fj_tEXk6-o",
+        "id": "PLHBzMrsWU8nV7vaXl6L8YYUrUT5hCdQ4T",
+        "snippet": {
+          "publishedAt": "2024-11-16T10:39:40.270327Z",
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "title": "Video editing",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/FpjvnfzJVdM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/FpjvnfzJVdM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/FpjvnfzJVdM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/FpjvnfzJVdM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/FpjvnfzJVdM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Ayush",
+          "localized": {
+            "title": "Video editing",
+            "description": ""
+          }
+        }
+      },
+      {
+        "kind": "youtube#playlist",
+        "etag": "Pn6ZqMWLIGe1oiqYUIKz_Y2jJIs",
+        "id": "PLHBzMrsWU8nUVSU3IrUPLNffiSsFFPAWM",
+        "snippet": {
+          "publishedAt": "2024-09-18T18:26:11.531525Z",
+          "channelId": "UCluUF7Ez2fHGs5HzBmr-wGA",
+          "title": "MERN",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/nH9E25nkk3I/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/nH9E25nkk3I/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/nH9E25nkk3I/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/nH9E25nkk3I/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/nH9E25nkk3I/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Ayush",
+          "localized": {
+            "title": "MERN",
+            "description": ""
+          }
+        }
+      }
+    ]
+  }
+}

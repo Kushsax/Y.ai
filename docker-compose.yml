@@ -27,7 +27,7 @@ services:
   # ─── Auth Microservice ──────────────────────────────────
   auth:
     build:
-      context: ./backend/auth
+      context: ./auth
       dockerfile: Dockerfile
     ports:
       - "5005:5005"
@@ -71,7 +71,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile.worker
-    command: celery -A app.workers.celery_app worker --loglevel=info --concurrency=4 -Q shap,counterfactual,drift,retrain
+    command: uv run celery -A app.workers.celery_app worker --loglevel=info --concurrency=4 -Q shap,counterfactual,drift,retrain
     environment:
       - DATABASE_URL=postgresql+asyncpg://learnos:${POSTGRES_PASSWORD:-password}@postgres:5432/learnos
       - REDIS_URL=redis://redis:6379/0
@@ -131,7 +131,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
       # - ./backend/db/init.sql:/docker-entrypoint-initdb.d/init.sql
     ports:
-      - "5432:5432"
+      - "5434:5432"
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U learnos"]
@@ -154,8 +154,10 @@ services:
 
   # ─── MLflow ─────────────────────────────────────────────
   mlflow:
-    image: ghcr.io/mlflow/mlflow:v2.10.0
-    command: mlflow server --backend-store-uri postgresql://learnos:${POSTGRES_PASSWORD:-password}@postgres:5432/mlflow --default-artifact-root /mlflow/artifacts --host 0.0.0.0 --port 5000
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.mlflow
+    command: mlflow server --backend-store-uri postgresql://learnos:${POSTGRES_PASSWORD:-password}@postgres:5432/mlflow --default-artifact-root /mlflow/artifacts --serve-artifacts --host 0.0.0.0 --port 5000
     volumes:
       - mlflow_artifacts:/mlflow/artifacts
     depends_on: [postgres]

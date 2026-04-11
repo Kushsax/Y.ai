@@ -1,0 +1,23 @@
+artifact_path: /home/ayush/temp/UntrainedModels/data-scraper/mlruns/1/models/m-52df705d8133402794f851b52ec0ab59/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-52df705d8133402794f851b52ec0ab59
+model_size_bytes: 213919
+model_uuid: m-52df705d8133402794f851b52ec0ab59
+prompts: null
+run_id: 3fe08b2bf1b54b0bb605305faa31eff5
+utc_time_created: '2026-04-11 11:53:44.547399'
