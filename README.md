@@ -1,4 +1,4 @@
-# y.ai Platform (LearnOS)
+# y.ai Platform
 
 Comprehensive full-stack learning intelligence platform with personalized recommendations, knowledge graph exploration, adaptive engine insights, and explainable ML.
 
