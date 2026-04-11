@@ -361,7 +361,7 @@ export default function KnowledgeBrainPage() {
         </div>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 300px", gap: "20px" }}>
+      <div className="kb-split">
         <div className="graph-container" style={{ position: "relative" }}>
           {/* Domain Filter Overlay */}
           <div style={{ position: "absolute", top: "16px", left: "16px", display: "flex", gap: "8px", flexWrap: "wrap", maxWidth: "80%" }}>

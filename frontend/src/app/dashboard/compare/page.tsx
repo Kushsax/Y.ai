@@ -88,11 +88,12 @@ export default function ComparePage() {
           </span>
         </div>
 
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>Feature</th>
-              <th>GBT Rank</th>
+        <div className="table-responsive" style={{ overflowX: "auto", width: "100%" }}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>GBT Rank</th>
               <th>LR Rank</th>
               <th>Rank Shift</th>
               <th>Status</th>
@@ -118,6 +119,7 @@ export default function ComparePage() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );

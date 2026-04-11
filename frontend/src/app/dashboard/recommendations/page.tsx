@@ -170,7 +170,7 @@ export default function RecommendationsPage() {
       </div>
 
       {/* Architecture + User Interests */}
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px", marginBottom: "20px" }}>
+      <div className="responsive-two-col" style={{ marginBottom: "20px" }}>
         {/* Architecture Card */}
         <div className="card">
           <div className="card-header">
@@ -294,10 +294,10 @@ export default function RecommendationsPage() {
                 </div>
 
                 {/* Content */}
-                <div style={{ flex: 1 }}>
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    <h3 style={{ fontSize: "0.9375rem", fontWeight: 600, lineHeight: 1.3 }}>{rec.title}</h3>
-                    <span className="text-mono" style={{ fontWeight: 800, fontSize: "1rem", color: "var(--accent-gold)", flexShrink: 0, marginLeft: "12px" }}>
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
+                    <h3 style={{ fontSize: "0.9375rem", fontWeight: 600, lineHeight: 1.3, wordBreak: "break-word" }}>{rec.title}</h3>
+                    <span className="text-mono" style={{ fontWeight: 800, fontSize: "1rem", color: "var(--accent-gold)", flexShrink: 0 }}>
                       {rec.final_score.toFixed(4)}
                     </span>
                   </div>

@@ -28,11 +28,11 @@ function FeatureBar({ name, value, max }: { name: string; value: number; max: nu
   const pct = (value / max) * 100;
   const displayName = name.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "10px" }}>
-      <span style={{ width: "200px", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.02em", textTransform: "capitalize", color: "var(--text-secondary)" }}>
+    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "10px", flexWrap: "wrap" }}>
+      <span style={{ width: "min(200px, 100%)", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.02em", textTransform: "capitalize", color: "var(--text-secondary)" }}>
         {displayName}
       </span>
-      <div style={{ flex: 1, height: "24px", background: "var(--bg-tertiary)", borderRadius: "0", overflow: "hidden", position: "relative" }}>
+      <div style={{ flex: "1 1 150px", height: "24px", background: "var(--bg-tertiary)", borderRadius: "0", overflow: "hidden", position: "relative" }}>
         <div style={{
           width: `${pct}%`,
           height: "100%",
@@ -158,7 +158,6 @@ export default function TopicRankingPage() {
         </div>
       </div>
 
-      {/* Stats */}
       <div className="card-grid" style={{ marginBottom: "20px" }}>
         {[
           { value: `${data.accuracy}%`, label: "Accuracy", color: "var(--accent-gold)" },
@@ -173,7 +172,7 @@ export default function TopicRankingPage() {
         ))}
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
+      <div className="responsive-two-col">
         {/* Feature Importance */}
         <div className="card">
           <div className="card-header">
@@ -252,11 +251,12 @@ export default function TopicRankingPage() {
             <div className="card-subtitle">Model predictions on held-out test data (10% split)</div>
           </div>
         </div>
-        <table className="data-table" style={{ marginTop: "12px" }}>
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Interest</th>
+        <div className="table-responsive" style={{ overflowX: "auto", width: "100%" }}>
+          <table className="data-table" style={{ marginTop: "12px" }}>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Interest</th>
               <th>Similarity</th>
               <th>Engagement</th>
               <th>Difficulty</th>
@@ -309,6 +309,7 @@ export default function TopicRankingPage() {
             })}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );

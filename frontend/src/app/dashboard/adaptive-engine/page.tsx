@@ -45,16 +45,18 @@ const MODULE_COLORS: Record<string, string> = {
 function DiffBar({ label, count, total, color }: { label: string; count: number; total: number; color: string }) {
   const pct = (count / total) * 100;
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
-      <span style={{ width: "70px", fontSize: "0.8125rem", fontWeight: 600, color }}>{label}</span>
-      <div style={{ flex: 1, height: "20px", background: "var(--bg-tertiary)", overflow: "hidden" }}>
-        <div style={{
-          width: `${pct}%`, height: "100%",
-          background: `linear-gradient(90deg, ${color}, ${color}66)`,
-          transition: "width 1s cubic-bezier(0.34, 1.56, 0.64, 1)"
-        }} />
+    <div className="diff-bar-row" style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
+      <span className="diff-bar-label" style={{ fontSize: "0.8125rem", fontWeight: 600, color }}>{label}</span>
+      <div className="diff-bar-track-wrapper" style={{ flex: 1, display: "flex", alignItems: "center", gap: "12px" }}>
+        <div style={{ flex: 1, height: "20px", background: "var(--bg-tertiary)", overflow: "hidden" }}>
+          <div style={{
+            width: `${pct}%`, height: "100%",
+            background: `linear-gradient(90deg, ${color}, ${color}66)`,
+            transition: "width 1s cubic-bezier(0.34, 1.56, 0.64, 1)"
+          }} />
+        </div>
+        <span style={{ width: "40px", textAlign: "right", fontSize: "0.875rem", fontFamily: "var(--font-mono)", fontWeight: 700, color }}>{count}</span>
       </div>
-      <span style={{ width: "40px", textAlign: "right", fontSize: "0.875rem", fontFamily: "var(--font-mono)", fontWeight: 700, color }}>{count}</span>
     </div>
   );
 }
@@ -100,18 +102,18 @@ export default function AdaptiveEnginePage() {
 
   return (
     <div className="animate-in">
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "24px" }}>
-        <div>
+      <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "12px", marginBottom: "24px" }}>
+        <div style={{ flex: "1 1 min-content" }}>
           <h1>Adaptive Engine</h1>
-          <p style={{ fontSize: "0.875rem" }}>Knowledge graph → difficulty → mastery → recommendations pipeline</p>
+          <p style={{ fontSize: "0.875rem", wordBreak: "break-word" }}>Knowledge graph → difficulty → mastery → recommendations pipeline</p>
         </div>
-        <span style={{ fontSize: "0.75rem", padding: "4px 10px", background: "var(--bg-tertiary)", borderRadius: "var(--radius-full)", color: "var(--text-secondary)" }}>
+        <span style={{ fontSize: "0.75rem", padding: "4px 10px", background: "var(--bg-tertiary)", borderRadius: "var(--radius-full)", color: "var(--text-secondary)", flexShrink: 0, marginTop: "6px" }}>
           6 Modules · End-to-End
         </span>
       </div>
 
       {/* Pipeline Modules Grid */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "12px", marginBottom: "20px" }}>
+      <div className="responsive-three-col" style={{ marginBottom: "20px" }}>
         {data.modules.map((mod) => {
           const color = MODULE_COLORS[mod.name] || "var(--text-secondary)";
 
@@ -147,13 +149,13 @@ export default function AdaptiveEnginePage() {
         })}
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
+      <div className="responsive-two-col">
         {/* Difficulty Distribution */}
         <div className="card">
-          <div className="card-header">
+          <div className="card-header" style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
             <div>
               <div className="card-title">Difficulty Distribution</div>
-              <div className="card-subtitle">{total} videos scored via semantic + structural analysis</div>
+              <div className="card-subtitle" style={{ whiteSpace: "normal", wordBreak: "break-word", lineHeight: "1.4", marginTop: "4px" }}>{total} videos scored via semantic + structural analysis</div>
             </div>
           </div>
           <div style={{ marginTop: "12px" }}>
@@ -166,7 +168,7 @@ export default function AdaptiveEnginePage() {
           {/* Pipeline Flow */}
           <div style={{ marginTop: "24px", padding: "16px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
             <div style={{ fontSize: "0.8125rem", fontWeight: 600, marginBottom: "12px" }}>Pipeline Flow</div>
-            <div style={{ display: "flex", alignItems: "center", gap: "4px", flexWrap: "wrap" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", rowGap: "10px" }}>
               {["BERTopic Clusters", "→", "NetworkX Graph", "→", "Node2Vec", "→", "Difficulty Scores", "→", "GRU Mastery", "→", "Propagation", "→", "ZPD Recs"].map((step, i) => (
                 step === "→" ? (
                   <span key={i} style={{ color: "var(--accent-gold)", fontSize: "0.75rem" }}>→</span>
@@ -185,12 +187,12 @@ export default function AdaptiveEnginePage() {
 
         {/* Video Recommendations */}
         <div className="card">
-          <div className="card-header">
+          <div className="card-header" style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "flex-start" }}>
             <div>
               <div className="card-title">Content by Difficulty</div>
-              <div className="card-subtitle">Scored via semantic complexity + graph structure</div>
+              <div className="card-subtitle" style={{ whiteSpace: "normal", wordBreak: "break-word", lineHeight: "1.4", marginTop: "4px" }}>Scored via semantic complexity + graph structure</div>
             </div>
-            <div className="audience-toggle">
+            <div className="audience-toggle" style={{ flexShrink: 0, marginTop: "2px" }}>
               <button className={tab === "easy" ? "active" : ""} onClick={() => setTab("easy")}>Easiest</button>
               <button className={tab === "hard" ? "active" : ""} onClick={() => setTab("hard")}>Hardest</button>
             </div>
@@ -198,7 +200,7 @@ export default function AdaptiveEnginePage() {
           <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "8px" }}>
             {videoList.map((v, i) => (
               <div key={i} style={{
-                display: "flex", alignItems: "center", gap: "12px",
+                display: "flex", alignItems: "center", gap: "12px", flexWrap: "nowrap",
                 padding: "10px 12px", background: "var(--bg-hover)",
                 border: "1px solid var(--border-subtle)",
                 transition: "border-color 0.2s ease"
@@ -215,11 +217,11 @@ export default function AdaptiveEnginePage() {
                 }}>
                   {i + 1}
                 </div>
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ fontSize: "0.8125rem", fontWeight: 500, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                <div style={{ flex: 1, minWidth: 0, paddingRight: "8px" }}>
+                  <div style={{ fontSize: "0.8125rem", fontWeight: 500, wordBreak: "break-word", lineHeight: "1.4" }}>
                     {v.title}
                   </div>
-                  <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)" }}>
+                  <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", marginTop: "4px", wordBreak: "break-word", lineHeight: "1.3" }}>
                     Topic {v.topic} · {v.channel}
                   </div>
                 </div>

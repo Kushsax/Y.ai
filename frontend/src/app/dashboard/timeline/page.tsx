@@ -58,11 +58,12 @@ export default function TimelinePage() {
       {/* Consistency Table */}
       <div className="card">
         <div className="card-title" style={{ marginBottom: "16px" }}>Feature Consistency History</div>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>Session</th>
-              <th>Date</th>
+        <div className="table-responsive" style={{ overflowX: "auto", width: "100%" }}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Session</th>
+                <th>Date</th>
               <th>Top 3 Features</th>
               <th>Jaccard Score</th>
               <th>Status</th>
@@ -98,6 +99,7 @@ export default function TimelinePage() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );

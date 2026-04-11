@@ -1,7 +1,46 @@
 "use client";
 import Link from "next/link";
+import { useState, useEffect } from "react";
 
 export default function LandingPage() {
+  const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
+  const [isInstallable, setIsInstallable] = useState(false);
+  const [showInstallPopup, setShowInstallPopup] = useState(false);
+
+  useEffect(() => {
+    // 1. Register basic service worker to pass PWA criteria
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(console.error);
+    }
+
+    const handleBeforeInstallPrompt = (e: Event) => {
+      e.preventDefault();
+      setDeferredPrompt(e);
+      setIsInstallable(true);
+      setShowInstallPopup(true);
+      console.log('PWA installation prompt is ready');
+    };
+
+    window.addEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
+
+    return () => {
+      window.removeEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
+    };
+  }, []);
+
+  const handleInstallClick = async () => {
+    if (!deferredPrompt) {
+      alert("Installation is not ready. You may be using a browser that does not support PWAs, or you already installed the app.");
+      return;
+    }
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    if (outcome === "accepted") {
+      setIsInstallable(false);
+      setDeferredPrompt(null);
+    }
+  };
+
   return (
     <div style={{
       minHeight: "100vh",
@@ -31,7 +70,7 @@ export default function LandingPage() {
         </div>
 
         {/* NAVIGATION */}
-        <nav style={{ display: "flex", gap: "32px", alignItems: "center" }}>
+        <nav style={{ display: "flex", gap: "16px", alignItems: "center" }}>
           <Link href="/login" style={{
             fontFamily: "var(--font-sans)",
             fontSize: "0.6875rem",
@@ -265,13 +304,100 @@ export default function LandingPage() {
           <div>
             © {new Date().getFullYear()} y.ai Platform. All rights reserved.
           </div>
-          <div style={{ display: "flex", gap: "16px" }}>
-            <a href="#" style={{ color: "inherit", textDecoration: "none" }}>Twitter</a>
-            <a href="#" style={{ color: "inherit", textDecoration: "none" }}>LinkedIn</a>
-            <a href="#" style={{ color: "inherit", textDecoration: "none" }}>GitHub</a>
-          </div>
         </div>
       </footer>
+
+      {/* PWA INSTALL POPUP (Bottom Left) */}
+      {showInstallPopup && (
+        <div style={{
+          position: "fixed",
+          bottom: "24px",
+          left: "24px",
+          zIndex: 9999,
+          backgroundColor: "#000000",
+          border: "1px solid rgba(212, 175, 55, 0.2)",
+          color: "rgba(255, 255, 255, 0.9)",
+          padding: "16px",
+          borderRadius: "12px",
+          display: "flex",
+          alignItems: "center",
+          gap: "16px",
+          boxShadow: "0 10px 25px -5px rgba(0,0,0,0.5)",
+          fontFamily: "var(--font-sans)",
+          maxWidth: "calc(100vw - 48px)"
+        }}>
+          {/* Icon Wrapper */}
+          <div style={{
+            width: "44px",
+            height: "44px",
+            backgroundColor: "rgba(212, 175, 55, 0.15)",
+            borderRadius: "10px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            flexShrink: 0
+          }}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+
+          {/* Text Content */}
+          <div style={{ flex: 1, minWidth: 0, paddingRight: "8px" }}>
+            <div style={{ fontWeight: 600, fontSize: "0.9375rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", color: "var(--accent-gold)" }}>
+              Install y.ai
+            </div>
+            <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.6)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+              Add to home screen for offline...
+            </div>
+          </div>
+
+          {/* Action Buttons */}
+          <div style={{ display: "flex", alignItems: "center", gap: "12px", flexShrink: 0 }}>
+            <button 
+              onClick={() => { handleInstallClick(); setShowInstallPopup(false); }}
+              style={{
+                backgroundColor: "var(--accent-gold)",
+                color: "var(--bg-primary)",
+                border: "none",
+                borderRadius: "8px",
+                padding: "8px 16px",
+                fontSize: "0.875rem",
+                fontWeight: 700,
+                cursor: "pointer",
+                transition: "opacity 0.2s"
+              }}
+              onMouseOver={(e) => e.currentTarget.style.opacity = '0.8'}
+              onMouseOut={(e) => e.currentTarget.style.opacity = '1'}
+            >
+              INSTALL
+            </button>
+            <button 
+              onClick={() => setShowInstallPopup(false)}
+              style={{
+                background: "none",
+                border: "none",
+                color: "rgba(255, 255, 255, 0.5)",
+                cursor: "pointer",
+                padding: "4px",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                transition: "color 0.2s"
+              }}
+              onMouseOver={(e) => e.currentTarget.style.color = 'var(--accent-gold)'}
+              onMouseOut={(e) => e.currentTarget.style.color = 'rgba(255, 255, 255, 0.5)'}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

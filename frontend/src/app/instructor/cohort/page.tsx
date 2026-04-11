@@ -35,43 +35,45 @@ export default function CohortPage() {
 
       <div className="card">
         <div className="card-title" style={{ marginBottom: "16px" }}>Learner Risk Table</div>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>Learner</th>
-              <th>Risk</th>
-              <th>Trend</th>
-              <th>Sessions</th>
-              <th>Quiz Avg</th>
-              <th>Gaps</th>
-              <th>Recommendation</th>
-            </tr>
-          </thead>
-          <tbody>
-            {COHORT_DATA.map((d) => (
-              <tr key={d.id}>
-                <td>
-                  <div style={{ fontWeight: 500 }}>{d.name}</div>
-                  <div style={{ fontSize: "0.75rem", color: "var(--text-tertiary)" }}>{d.id}</div>
-                </td>
-                <td>
-                  <span className={`badge badge-risk-${d.risk > 0.7 ? "high" : d.risk > 0.4 ? "medium" : "low"}`}>
-                    {(d.risk * 100).toFixed(0)}%
-                  </span>
-                </td>
-                <td style={{ fontSize: "1.25rem" }}>{d.trend}</td>
-                <td className="text-mono">{d.sessions}/wk</td>
-                <td className="text-mono">{d.quiz}%</td>
-                <td className="text-mono">{d.gap}</td>
-                <td>
-                  <span style={{ fontSize: "0.75rem", padding: "2px 8px", background: "var(--bg-tertiary)", borderRadius: "var(--radius-full)" }}>
-                    {d.topic.replace(/_/g, " ")}
-                  </span>
-                </td>
+        <div className="table-responsive" style={{ overflowX: "auto", width: "100%" }}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Learner</th>
+                <th>Risk</th>
+                <th>Trend</th>
+                <th>Sessions</th>
+                <th>Quiz Avg</th>
+                <th>Gaps</th>
+                <th>Recommendation</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {COHORT_DATA.map((d) => (
+                <tr key={d.id}>
+                  <td>
+                    <div style={{ fontWeight: 500 }}>{d.name}</div>
+                    <div style={{ fontSize: "0.75rem", color: "var(--text-tertiary)" }}>{d.id}</div>
+                  </td>
+                  <td>
+                    <span className={`badge badge-risk-${d.risk > 0.7 ? "high" : d.risk > 0.4 ? "medium" : "low"}`}>
+                      {(d.risk * 100).toFixed(0)}%
+                    </span>
+                  </td>
+                  <td style={{ fontSize: "1.25rem" }}>{d.trend}</td>
+                  <td className="text-mono">{d.sessions}/wk</td>
+                  <td className="text-mono">{d.quiz}%</td>
+                  <td className="text-mono">{d.gap}</td>
+                  <td>
+                    <span style={{ fontSize: "0.75rem", padding: "2px 8px", background: "var(--bg-tertiary)", borderRadius: "var(--radius-full)" }}>
+                      {d.topic.replace(/_/g, " ")}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

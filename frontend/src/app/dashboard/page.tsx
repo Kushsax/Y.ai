@@ -21,12 +21,12 @@ function SHAPBar({ feature, value, maxAbs }: { feature: string; value: number; m
   const width = Math.abs(value) / maxAbs * 100;
   const isPositive = value > 0;
   return (
-    <div className="shap-bar-row animate-slide" style={{ animationDelay: `${Math.random() * 0.3}s` }}>
-      <span className="text-feature-name">{feature.replace(/_/g, " ")}</span>
-      <div style={{ display: "flex", justifyContent: isPositive ? "flex-start" : "flex-end" }}>
+      <div className="shap-bar-row animate-slide" style={{ animationDelay: `${Math.random() * 0.3}s` }}>
+      <span className="text-feature-name shap-label">{feature.replace(/_/g, " ")}</span>
+      <div style={{ flex: 1, display: "flex", justifyContent: isPositive ? "flex-start" : "flex-end", minWidth: "120px" }}>
         <div className={`shap-bar ${isPositive ? "positive" : "negative"}`} style={{ width: `${width}%`, minWidth: "4px" }} />
       </div>
-      <span className="text-mono" style={{ color: isPositive ? "var(--shap-positive)" : "var(--shap-negative)", fontWeight: 600 }}>
+      <span className="text-mono" style={{ color: isPositive ? "var(--shap-positive)" : "var(--shap-negative)", fontWeight: 600, width: "50px", textAlign: "right" }}>
         {value > 0 ? "+" : ""}{value.toFixed(3)}
       </span>
     </div>
@@ -118,7 +118,7 @@ export default function DashboardPage() {
         ))}
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
+      <div className="responsive-two-col">
         {/* XAI Card */}
         <div className="card">
           <div className="card-header">
@@ -130,7 +130,7 @@ export default function DashboardPage() {
           </div>
 
           {/* Narration */}
-          <div style={{ background: "var(--bg-secondary)", borderRadius: "var(--radius-md)", padding: "16px", marginBottom: "20px", borderLeft: `3px solid ${audience === "learner" ? "var(--accent-learner)" : "var(--accent-instructor)"}` }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: "12px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)", padding: "16px", marginBottom: "20px", borderLeft: `3px solid ${audience === "learner" ? "var(--accent-learner)" : "var(--accent-instructor)"}` }}>
             <p style={{ fontSize: "0.875rem", lineHeight: 1.7, whiteSpace: "pre-line", color: "var(--text-secondary)" }}>{narration}</p>
           </div>
 
@@ -153,9 +153,9 @@ export default function DashboardPage() {
 
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {Object.entries(concepts).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).map(([concept, score]) => (
-              <div key={concept} style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-                <span style={{ width: "160px", fontWeight: 600, fontSize: "0.875rem" }}>{concept}</span>
-                <div style={{ flex: 1, height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
+              <div key={concept} style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap", marginBottom: "8px" }}>
+                <span className="concept-label">{concept}</span>
+                <div style={{ flex: "1 1 120px", height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
                   <div style={{
                     width: `${Math.abs(score) * 100}%`,
                     height: "100%",
@@ -164,7 +164,7 @@ export default function DashboardPage() {
                     transition: "width 0.6s ease",
                   }} />
                 </div>
-                <span className="text-mono" style={{ width: "60px", textAlign: "right", color: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)" }}>
+                <span className="text-mono" style={{ minWidth: "50px", textAlign: "right", color: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)" }}>
                   {score > 0 ? "+" : ""}{score.toFixed(3)}
                 </span>
               </div>
@@ -174,7 +174,7 @@ export default function DashboardPage() {
           {/* Trust Score */}
           <div style={{ marginTop: "32px", padding: "20px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
             <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>Trust Score Breakdown</div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
+            <div className="responsive-three-col" style={{ gap: "16px" }}>
               {[
                 { label: "Fidelity", value: trust_score },
                 { label: "Stability", value: stability_score },

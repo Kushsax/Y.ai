@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { usePathname } from "next/navigation";
@@ -15,6 +16,7 @@ const NAV_ITEMS = [
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleLogout = async () => {
     try {
@@ -29,7 +31,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   return (
     <div style={{ minHeight: "100vh", backgroundColor: "var(--bg-primary)" }}>
       {/* ─── AMS DERIVE STYLE HEADER ─── */}
-      <header style={{ 
+      <header className="dashboard-header" style={{ 
         display: "flex", 
         justifyContent: "space-between", 
         alignItems: "center", 
@@ -41,7 +43,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         zIndex: 50
       }}>
         {/* LOGO */}
-        <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "baseline", gap: "8px" }}>
+        <Link href="/" className="dashboard-logo" style={{ textDecoration: "none", display: "flex", alignItems: "baseline", gap: "8px" }}>
           <span style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.15em", color: "var(--text-primary)", fontWeight: 700, fontSize: "1.25rem" }}>
             y.ai
           </span>
@@ -51,54 +53,105 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Link>
 
         {/* NAVIGATION */}
-        <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-          {NAV_ITEMS.map((item) => {
-            const isActive = pathname === item.href;
-            return (
-              <Link 
-                key={item.href} 
-                href={item.href}
-                style={{
-                  fontFamily: "var(--font-sans)",
-                  fontSize: "0.6875rem",
-                  letterSpacing: "0.15em",
-                  color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
-                  textDecoration: "none",
-                  fontWeight: isActive ? 700 : 400,
-                  transition: "all 0.2s ease"
-                }}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-
-          <Link href="/instructor/cohort" style={{
-            fontFamily: "var(--font-sans)",
-            fontSize: "0.6875rem",
-            letterSpacing: "0.15em",
-            backgroundColor: "var(--accent-gold)",
-            color: "var(--bg-primary)",
-            padding: "8px 24px",
-            textDecoration: "none",
-            fontWeight: 700,
-            transition: "all 0.2s ease",
-            marginLeft: "16px"
-          }}>
-            INSTRUCTOR
+        <nav className="dashboard-nav" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+          <Link 
+            href="/dashboard"
+            style={{
+              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+              color: pathname === "/dashboard" ? "var(--accent-gold)" : "var(--text-secondary)",
+              textDecoration: "none", fontWeight: pathname === "/dashboard" ? 700 : 400,
+              transition: "all 0.2s ease"
+            }}
+          >
+            DASHBOARD
           </Link>
 
+          {/* Desktop-only items */}
+          <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+            {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link 
+                  key={item.href} 
+                  href={item.href}
+                  style={{
+                    fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+                    color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                    textDecoration: "none", fontWeight: isActive ? 700 : 400,
+                    transition: "all 0.2s ease"
+                  }}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+            <Link href="/instructor/cohort" style={{
+              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+              backgroundColor: "var(--accent-gold)", color: "var(--bg-primary)",
+              padding: "8px 24px", textDecoration: "none", fontWeight: 700,
+              transition: "all 0.2s ease", marginLeft: "16px"
+            }}>
+              INSTRUCTOR
+            </Link>
+          </div>
+
+          {/* Mobile dropdown */}
+          <div className="mobile-only" style={{ position: "relative" }}>
+            <button 
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              style={{
+                fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+                backgroundColor: "transparent", color: "var(--text-primary)",
+                border: "1px solid var(--border-default)", padding: "8px 16px",
+                cursor: "pointer", fontWeight: 600, display: "flex", alignItems: "center", gap: "8px"
+              }}
+            >
+              MENU {mobileMenuOpen ? "▲" : "▼"}
+            </button>
+            
+            {mobileMenuOpen && (
+              <div style={{
+                position: "absolute", top: "calc(100% + 8px)", right: 0,
+                backgroundColor: "var(--bg-card)", border: "1px solid var(--border-default)",
+                display: "flex", flexDirection: "column", minWidth: "200px", zIndex: 100,
+                boxShadow: "var(--shadow-lg)"
+              }}>
+                {NAV_ITEMS.filter(i => i.href !== "/dashboard").map((item) => {
+                  const isActive = pathname === item.href;
+                  return (
+                    <Link 
+                      key={item.href} 
+                      href={item.href}
+                      onClick={() => setMobileMenuOpen(false)}
+                      style={{
+                        fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+                        color: isActive ? "var(--accent-gold)" : "var(--text-secondary)",
+                        padding: "16px 20px", textDecoration: "none", fontWeight: isActive ? 700 : 400,
+                        borderBottom: "1px solid var(--border-subtle)"
+                      }}
+                    >
+                      {item.label}
+                    </Link>
+                  );
+                })}
+                <Link 
+                  href="/instructor/cohort" 
+                  onClick={() => setMobileMenuOpen(false)}
+                  style={{
+                    fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+                    color: "var(--accent-gold)", padding: "16px 20px", textDecoration: "none", fontWeight: 700
+                  }}
+                >
+                  INSTRUCTOR
+                </Link>
+              </div>
+            )}
+          </div>
+
           <button onClick={handleLogout} style={{
-            fontFamily: "var(--font-sans)",
-            fontSize: "0.6875rem",
-            letterSpacing: "0.15em",
-            backgroundColor: "transparent",
-            color: "var(--accent-gold)",
-            border: "1px solid var(--accent-gold)",
-            padding: "8px 20px",
-            textDecoration: "none",
-            fontWeight: 600,
-            cursor: "pointer",
+            fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+            backgroundColor: "transparent", color: "var(--accent-gold)", border: "1px solid var(--accent-gold)",
+            padding: "8px 20px", textDecoration: "none", fontWeight: 600, cursor: "pointer",
             transition: "all 0.2s ease",
           }}>
             LOGOUT
@@ -107,7 +160,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
       </header>
 
       {/* ─── MAIN CONTENT ─── */}
-      <main style={{ padding: "48px", maxWidth: "1600px", margin: "0 auto" }}>
+      <main className="dashboard-main" style={{ padding: "48px", maxWidth: "1600px", margin: "0 auto" }}>
         {children}
       </main>
     </div>
