@@ -47,7 +47,7 @@ export default function Home() {
           <button className="flex items-center gap-2 rounded-full border border-white/20 bg-transparent px-6 py-3 font-medium transition hover:bg-white/5">
             <Play size={18} className="text-white" /> Watch Demo
           </button>
-          <Link href="/dashboard" className="rounded-full bg-brand-orange px-8 py-3 font-semibold text-white shadow-[0_0_20px_#ff6b35aa] transition hover:bg-orange-500 hover:shadow-[0_0_30px_#ff6b35cc]">
+          <Link href="/login" className="rounded-full bg-brand-orange px-8 py-3 font-semibold text-white shadow-[0_0_20px_#ff6b35aa] transition hover:bg-orange-500 hover:shadow-[0_0_30px_#ff6b35cc]">
             Get started for free
           </Link>
         </div>
