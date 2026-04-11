@@ -1,2 +1,3 @@
-# Team32
-Private repo for Team 32
+# yAI
+
+A intelligent and self-interpretable, xAI based Learning system, made for learners.
