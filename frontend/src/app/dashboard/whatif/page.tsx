@@ -26,6 +26,37 @@ function computeRisk(features: Record<string, number>) {
   return 1 / (1 + Math.exp(-logit));
 }
 
+function clamp(value: number, min = 0, max = 1) {
+  return Math.max(min, Math.min(max, value));
+}
+
+function computeDerivedMetrics(features: Record<string, number>, risk: number) {
+  const masteryProbability = clamp(
+    1 - risk * 0.7 + (features.avg_quiz_score / 100) * 0.2
+  );
+
+  const engagementForecast = clamp(
+    (features.sessions_last_7_days / 14) * 0.45 +
+    features.quiz_completion_rate * 0.35 +
+    features.note_taking_frequency * 0.2
+  );
+
+  const resilienceIndex = clamp(
+    (features.streak_days / 90) * 0.4 +
+    (1 - features.knowledge_gap_count / 80) * 0.3 +
+    features.peer_interaction_score * 0.3
+  );
+
+  const interventionPriority = clamp(risk * 0.6 + (1 - masteryProbability) * 0.4);
+
+  return {
+    masteryProbability,
+    engagementForecast,
+    resilienceIndex,
+    interventionPriority,
+  };
+}
+
 export default function WhatIfPage() {
   const original = Object.fromEntries(FEATURES.map((f) => [f.key, f.default]));
   const [modified, setModified] = useState({ ...original });
@@ -36,6 +67,35 @@ export default function WhatIfPage() {
   const origRisk = computeRisk(original);
   const modRisk = computeRisk(modified);
   const delta = modRisk - origRisk;
+  const origDerived = computeDerivedMetrics(original, origRisk);
+  const modDerived = computeDerivedMetrics(modified, modRisk);
+
+  const derivedRows = [
+    {
+      key: "masteryProbability",
+      label: "Mastery Probability",
+      original: origDerived.masteryProbability,
+      modified: modDerived.masteryProbability,
+    },
+    {
+      key: "engagementForecast",
+      label: "Engagement Forecast (7d)",
+      original: origDerived.engagementForecast,
+      modified: modDerived.engagementForecast,
+    },
+    {
+      key: "resilienceIndex",
+      label: "Resilience Index",
+      original: origDerived.resilienceIndex,
+      modified: modDerived.resilienceIndex,
+    },
+    {
+      key: "interventionPriority",
+      label: "Intervention Priority",
+      original: origDerived.interventionPriority,
+      modified: modDerived.interventionPriority,
+    },
+  ];
 
   // Call YAI causal what-if when features change
   useEffect(() => {
@@ -87,6 +147,18 @@ export default function WhatIfPage() {
               {(origRisk * 100).toFixed(0)}% Risk
             </span>
           </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px", marginBottom: "14px" }}>
+            {derivedRows.map((row) => (
+              <div key={`orig-${row.key}`} style={{ background: "var(--bg-secondary)", padding: "10px", borderRadius: "var(--radius-md)" }}>
+                <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", letterSpacing: "0.08em", textTransform: "uppercase" }}>{row.label}</div>
+                <div className="text-mono" style={{ fontSize: "1rem", fontWeight: 700, marginTop: "4px" }}>
+                  {(row.original * 100).toFixed(1)}%
+                </div>
+              </div>
+            ))}
+          </div>
+
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {FEATURES.map((f) => (
               <div key={f.key} style={{ display: "flex", alignItems: "center", gap: "12px" }}>
@@ -117,6 +189,27 @@ export default function WhatIfPage() {
               )}
             </div>
           </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px", marginBottom: "14px" }}>
+            {derivedRows.map((row) => {
+              const metricDelta = row.modified - row.original;
+              return (
+                <div key={`mod-${row.key}`} style={{ background: "var(--bg-secondary)", padding: "10px", borderRadius: "var(--radius-md)" }}>
+                  <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", letterSpacing: "0.08em", textTransform: "uppercase" }}>{row.label}</div>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginTop: "4px" }}>
+                    <div className="text-mono" style={{ fontSize: "1rem", fontWeight: 700 }}>
+                      {(row.modified * 100).toFixed(1)}%
+                    </div>
+                    <div className="text-mono" style={{ fontSize: "0.75rem", color: metricDelta >= 0 ? "var(--risk-low)" : "var(--risk-high)" }}>
+                      {metricDelta >= 0 ? "+" : ""}
+                      {(metricDelta * 100).toFixed(1)}%
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             {FEATURES.map((f) => {
               const changed = modified[f.key] !== original[f.key];

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
@@ -20,6 +20,16 @@ const DOMAINS = {
     { href: "/dashboard/causal", label: "CAUSAL DAG" },
     { href: "/dashboard/whatif", label: "WHAT-IF" },
     { href: "/dashboard/feedback", label: "FEEDBACK" },
+  ]
+};
+
+const INSTRUCTOR_DOMAINS = {
+  "MANAGEMENT": [
+    { href: "/instructor/cohort", label: "COHORT" },
+    { href: "/instructor/student-insights", label: "STUDENT INSIGHTS" },
+  ],
+  "SYSTEM": [
+    { href: "/instructor/drift", label: "MODEL DRIFT" },
   ]
 };
 
@@ -130,16 +140,13 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
           
           {/* Desktop Domains */}
-          {!isInstructor && (
-            <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-              {Object.entries(DOMAINS).map(([domain, items]) => (
-                <NavDropdown key={domain} title={domain} items={items} pathname={pathname} />
-              ))}
-            </div>
-          )}
+          <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+            {Object.entries(isInstructor ? INSTRUCTOR_DOMAINS : DOMAINS).map(([domain, items]) => (
+              <NavDropdown key={domain} title={domain} items={items} pathname={pathname} />
+            ))}
+          </div>
 
           {/* Mobile Dropdown */}
-          {!isInstructor && (
           <div className="mobile-only" style={{ position: "relative" }}>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -160,7 +167,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 display: "flex", flexDirection: "column", minWidth: "220px", zIndex: 100,
                 boxShadow: "var(--shadow-lg)", maxHeight: "70vh", overflowY: "auto"
               }}>
-                {Object.entries(DOMAINS).map(([domain, items]) => (
+                {Object.entries(isInstructor ? INSTRUCTOR_DOMAINS : DOMAINS).map(([domain, items]) => (
                   <div key={domain} style={{ borderBottom: "1px solid var(--border-subtle)", paddingBottom: "8px" }}>
                     <div style={{
                       fontFamily: "var(--font-sans)", fontSize: "0.5rem", letterSpacing: "0.2em",
@@ -191,7 +198,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
               </div>
             )}
           </div>
-          )}
 
           <button onClick={handleLogout} style={{
             fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",

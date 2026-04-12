@@ -2,13 +2,33 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
 import time
 import logging
+from prometheus_client import Counter, Gauge, Histogram
+from prometheus_fastapi_instrumentator import Instrumentator
 
 from app.core.config import get_settings
 
 logger = logging.getLogger("y.ai")
+
+# Prometheus custom metrics for endpoint-level observability
+YAI_REQUESTS_TOTAL = Counter(
+    "yai_requests_total",
+    "Total HTTP requests handled by y.ai API",
+    ["endpoint", "method", "status"],
+)
+
+YAI_REQUEST_DURATION_SECONDS = Histogram(
+    "yai_request_duration_seconds",
+    "HTTP request duration in seconds for y.ai API",
+    ["endpoint", "method"],
+)
+
+YAI_INFLIGHT_REQUESTS = Gauge(
+    "yai_inflight_requests",
+    "In-flight requests currently being served",
+    ["endpoint"],
+)
 
 
 @asynccontextmanager
@@ -38,9 +58,26 @@ app.add_middleware(
 
 @app.middleware("http")
 async def add_timing_header(request, call_next):
+    endpoint = request.url.path
+    method = request.method
+
+    YAI_INFLIGHT_REQUESTS.labels(endpoint=endpoint).inc()
     start = time.perf_counter()
-    response = await call_next(request)
-    response.headers["X-Process-Time"] = f"{(time.perf_counter() - start)*1000:.1f}ms"
+    try:
+        response = await call_next(request)
+        elapsed = time.perf_counter() - start
+
+        YAI_REQUESTS_TOTAL.labels(
+            endpoint=endpoint,
+            method=method,
+            status=str(response.status_code),
+        ).inc()
+        YAI_REQUEST_DURATION_SECONDS.labels(endpoint=endpoint, method=method).observe(elapsed)
+
+        response.headers["X-Process-Time"] = f"{elapsed*1000:.1f}ms"
+    finally:
+        YAI_INFLIGHT_REQUESTS.labels(endpoint=endpoint).dec()
+
     return response
 
 
@@ -55,6 +92,9 @@ app.include_router(compare.router, prefix="/compare", tags=["Comparison"])
 app.include_router(knowledge.router, prefix="/knowledge", tags=["Knowledge Brain"])
 app.include_router(feedback.router, prefix="/feedback", tags=["Feedback"])
 app.include_router(recommend.router, prefix="/recommend", tags=["Recommendations"])
+
+# Expose default FastAPI + process metrics at /metrics
+Instrumentator().instrument(app).expose(app, endpoint="/metrics", include_in_schema=False)
 
 
 if __name__ == "__main__":

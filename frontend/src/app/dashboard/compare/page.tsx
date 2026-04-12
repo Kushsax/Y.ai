@@ -10,6 +10,13 @@ type ModelView = {
 	risk: number;
 	confidence: number;
 	top_features: FeatureContribution[];
+	raw?: {
+		outputs?: {
+			dropout_risk_score?: number;
+			mastery_probability?: number;
+			engagement_forecast_7d?: number;
+		};
+	};
 };
 type DivergenceRow = {
 	feature: string;
@@ -40,6 +47,8 @@ function RiskBadge({ risk }: { risk: number }) {
 
 function ModelCard({ model }: { model: ModelView }) {
 	const shortName = model.model_name.replace("_v1.0", "").toUpperCase();
+	const mastery = model.raw?.outputs?.mastery_probability;
+	const engagement = model.raw?.outputs?.engagement_forecast_7d;
 
 	return (
 		<div className="card" style={{ minHeight: "320px" }}>
@@ -62,10 +71,18 @@ function ModelCard({ model }: { model: ModelView }) {
 				</div>
 				<div>
 					<div className="text-mono" style={{ color: "var(--text-secondary)", fontWeight: 700 }}>
-						N/A
+						{mastery !== undefined ? `${(mastery * 100).toFixed(1)}%` : "N/A"}
 					</div>
 					<div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", letterSpacing: "0.08em" }}>
-						LATENCY
+						MASTERY
+					</div>
+				</div>
+				<div>
+					<div className="text-mono" style={{ color: "var(--text-secondary)", fontWeight: 700 }}>
+						{engagement !== undefined ? `${(engagement * 100).toFixed(1)}%` : "N/A"}
+					</div>
+					<div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", letterSpacing: "0.08em" }}>
+						ENGAGEMENT 7D
 					</div>
 				</div>
 			</div>
@@ -101,7 +118,7 @@ export default function ComparePage() {
 	useEffect(() => {
 		const fetchCompare = async () => {
 			try {
-				const res = await fetch(`${API_BASE}/compare/`, {
+				const res = await fetch("/api/compare", {
 					method: "POST",
 					headers: { "Content-Type": "application/json" },
 					body: JSON.stringify({ learner_id: "demo_learner" }),

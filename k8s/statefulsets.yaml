@@ -95,6 +95,12 @@ spec:
           volumeMounts:
             - name: timescale-data
               mountPath: /var/lib/postgresql/data
+            - name: timescale-init-scripts
+              mountPath: /docker-entrypoint-initdb.d
+      volumes:
+        - name: timescale-init-scripts
+          configMap:
+            name: timescale-init
   volumeClaimTemplates:
     - metadata:
         name: timescale-data

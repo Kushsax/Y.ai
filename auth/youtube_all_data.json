@@ -49,11 +49,11 @@
   },
   "likedVideos": {
     "kind": "youtube#videoListResponse",
-    "etag": "lTqCWfR6LE3UjkxpqKKA1AWmgzk",
+    "etag": "mka1GOF_k5jc5e7NHkvdYfQo11c",
     "items": [
       {
         "kind": "youtube#video",
-        "etag": "7Atqk0kPvxQ1GVPip_j2xp0ycIo",
+        "etag": "-Rbx40nlRQsSuQOYtnrtAASUkf8",
         "id": "ulHcNwK1q_U",
         "snippet": {
           "publishedAt": "2017-04-04T01:43:35Z",
@@ -228,15 +228,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "33480491",
-          "likeCount": "331861",
+          "viewCount": "33486121",
+          "likeCount": "331921",
           "favoriteCount": "0",
           "commentCount": "3924"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "4Nomsmjzsd14zYcll8BEjRcIG9Y",
+        "etag": "5FrLtyG532wEgqQ9cS57W1Z754Y",
         "id": "2nP3ElUtFDU",
         "snippet": {
           "publishedAt": "2022-05-06T13:09:27Z",
@@ -290,15 +290,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "5864593",
-          "likeCount": "107499",
+          "viewCount": "5864827",
+          "likeCount": "107509",
           "favoriteCount": "0",
           "commentCount": "1516"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "O9U1PZE9C8mLbaCQKAi7dKWXtX4",
+        "etag": "ZEUFyFpLT9SkxVqTUMQVqP9GIvY",
         "id": "2g5xkLqIElU",
         "snippet": {
           "publishedAt": "2020-02-14T05:00:21Z",
@@ -627,15 +627,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "108021437",
-          "likeCount": "1123432",
+          "viewCount": "108025232",
+          "likeCount": "1123457",
           "favoriteCount": "0",
           "commentCount": "16865"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "JzQs8gnfOkwhvwLP3Gg5LIp6y20",
+        "etag": "qFKTf5GskJQuFoOPd8qxrCMMeaE",
         "id": "2SUwOgmvzK4",
         "snippet": {
           "publishedAt": "2020-08-17T20:15:00Z",
@@ -963,10 +963,10 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "268066127",
-          "likeCount": "2073239",
+          "viewCount": "268073381",
+          "likeCount": "2073296",
           "favoriteCount": "0",
-          "commentCount": "25211"
+          "commentCount": "25212"
         }
       },
       {
@@ -1036,7 +1036,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "vIcVhmI6iYrKa9KwwSA-f9gKieY",
+        "etag": "k0gVRIrpsAMjvXvp6qxjjSlntDo",
         "id": "IZF-rOe9u-g",
         "snippet": {
           "publishedAt": "2022-11-21T06:15:56Z",
@@ -1120,15 +1120,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "37647304",
-          "likeCount": "224740",
+          "viewCount": "37647695",
+          "likeCount": "224744",
           "favoriteCount": "0",
           "commentCount": "1585"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "GDThSVZtuZio91lb91vSXK4GXOs",
+        "etag": "OIIZiVCWcFgSnBkNY8w5upMgdXQ",
         "id": "2XI-w2lkmCk",
         "snippet": {
           "publishedAt": "2025-12-28T09:30:02Z",
@@ -1177,15 +1177,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "2815434",
-          "likeCount": "15989",
+          "viewCount": "2817343",
+          "likeCount": "16018",
           "favoriteCount": "0",
           "commentCount": "297"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "wx10qfVmImXe5fk5mFn3Us26gBI",
+        "etag": "mrg8F7u0RRYKBsExHtP46Cmtg1g",
         "id": "iid7cxx0keU",
         "snippet": {
           "publishedAt": "2015-10-23T13:14:26Z",
@@ -1263,15 +1263,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "13991629",
-          "likeCount": "60046",
+          "viewCount": "13992140",
+          "likeCount": "60051",
           "favoriteCount": "0",
           "commentCount": "691"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "bNw8dim4Qcr_Mjhgv9V03_DpiGs",
+        "etag": "crauay36BB_cV0VIqdCdZwhwAXY",
         "id": "9tYngcASnTA",
         "snippet": {
           "publishedAt": "2022-01-16T08:17:17Z",
@@ -1342,15 +1342,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "28337105",
-          "likeCount": "126005",
+          "viewCount": "28337910",
+          "likeCount": "126010",
           "favoriteCount": "0",
           "commentCount": "1434"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "dKwjeOky82tvhyeIrJLJlzMX2ko",
+        "etag": "4Lsq6bBPHBzbVP736oAqYcrGq34",
         "id": "rS4G5az-MKA",
         "snippet": {
           "publishedAt": "2019-08-01T13:10:44Z",
@@ -1433,8 +1433,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "40219525",
-          "likeCount": "343762",
+          "viewCount": "40220150",
+          "likeCount": "343764",
           "favoriteCount": "0",
           "commentCount": "8020"
         }
@@ -1508,7 +1508,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "CZxdLn6XFKg9uccCQlwCpz_ekhI",
+        "etag": "6wMvfW0Bo9pQVM2R9iAjOb0HeJU",
         "id": "IpFX2vq8HKw",
         "snippet": {
           "publishedAt": "2024-12-12T02:00:06Z",
@@ -1588,15 +1588,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "262704264",
-          "likeCount": "2783401",
+          "viewCount": "262722258",
+          "likeCount": "2783528",
           "favoriteCount": "0",
-          "commentCount": "93043"
+          "commentCount": "93047"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "2VZ1dJxO_8SBqFZetPHWKgsiVww",
+        "etag": "5apFLOINsu5I0K0jXT5dT1wRYco",
         "id": "KtlgYxa6BMU",
         "snippet": {
           "publishedAt": "2015-02-09T17:52:13Z",
@@ -1670,15 +1670,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "474459878",
-          "likeCount": "4313277",
+          "viewCount": "474467611",
+          "likeCount": "4313317",
           "favoriteCount": "0",
-          "commentCount": "133647"
+          "commentCount": "133648"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "DZPGwhFDCjrjHv4IQU2KMGswYL4",
+        "etag": "Jrwf65VqmqH4KdsgMU8qKJD0REY",
         "id": "fOQ_-gZsnYQ",
         "snippet": {
           "publishedAt": "2024-12-27T05:00:32Z",
@@ -1754,15 +1754,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "95374771",
-          "likeCount": "605436",
+          "viewCount": "95386553",
+          "likeCount": "605496",
           "favoriteCount": "0",
-          "commentCount": "8671"
+          "commentCount": "8672"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "-wjLB_oBCF1jIzodUNX2PdpC-d0",
+        "etag": "3AatwALFk5LFMjBjAnsp-a3DzeQ",
         "id": "5U4WWN7VSqc",
         "snippet": {
           "publishedAt": "2022-09-13T12:30:02Z",
@@ -1842,7 +1842,7 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "95363",
+          "viewCount": "95365",
           "likeCount": "1617",
           "favoriteCount": "0",
           "commentCount": "21"
@@ -1850,7 +1850,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "YGcO4b7ryZuoBW0W4WTDPiwMJUk",
+        "etag": "w3zpF7-Moi9VgzTSx7_CmRPoTxg",
         "id": "6mWJ4FfNAYI",
         "snippet": {
           "publishedAt": "2026-04-04T13:58:26Z",
@@ -1912,15 +1912,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "523069",
-          "likeCount": "8806",
+          "viewCount": "525614",
+          "likeCount": "8856",
           "favoriteCount": "0",
           "commentCount": "173"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "4fcipiMG4U0unBezzXxTYpAwR98",
+        "etag": "Ncv2jaEZL9JzBi1phuYwQIMkRig",
         "id": "Pkh8UtuejGw",
         "snippet": {
           "publishedAt": "2019-06-21T03:57:42Z",
@@ -2248,15 +2248,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "1958160879",
-          "likeCount": "21755421",
+          "viewCount": "1958181476",
+          "likeCount": "21755519",
           "favoriteCount": "0",
-          "commentCount": "660272"
+          "commentCount": "660274"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "1Qb78pbT6oAblWf_bjvwyh1V5XM",
+        "etag": "jrLYXsXQhKqPFBZ_QI5zGkyqsss",
         "id": "mRNcPbCJNJ8",
         "snippet": {
           "publishedAt": "2020-07-23T19:44:06Z",
@@ -2444,15 +2444,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "122958698",
-          "likeCount": "1268911",
+          "viewCount": "122964075",
+          "likeCount": "1268964",
           "favoriteCount": "0",
           "commentCount": "4070"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "kBiz0N-0FBuAlkAj37KskrDsmzo",
+        "etag": "BhjLOagUyrhbsPeXDWqpO7JvJ-g",
         "id": "5yb2N3pnztU",
         "snippet": {
           "publishedAt": "2023-08-31T15:23:49Z",
@@ -2559,13 +2559,13 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "150580134",
+          "viewCount": "150587842",
           "favoriteCount": "0"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "FtcXqnS4SkpbbNQXJ8ykcOIDBSY",
+        "etag": "Tg95y6Dm868-OejiGeJV2axUIwg",
         "id": "2ODmjWh4b3U",
         "snippet": {
           "publishedAt": "2026-02-28T06:43:58Z",
@@ -2619,7 +2619,7 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "31607",
+          "viewCount": "31737",
           "likeCount": "566",
           "favoriteCount": "0",
           "commentCount": "17"
@@ -2634,13 +2634,65 @@
   },
   "subscriptions": {
     "kind": "youtube#SubscriptionListResponse",
-    "etag": "LAVhzSeIEap3loqs1ztK60mhG8o",
+    "etag": "35-wKYKa02uNweIV4mjKdysxjCQ",
     "nextPageToken": "CBQQAA",
     "pageInfo": {
       "totalResults": 42,
       "resultsPerPage": 20
     },
     "items": [
+      {
+        "kind": "youtube#subscription",
+        "etag": "brvL02VBfolMmjJI_v4x9VEs_0k",
+        "id": "pzYhrRfH0quk1S61-ZGOGsEfHM7VoECfi11Ckgq0PuA",
+        "snippet": {
+          "publishedAt": "2025-11-21T12:43:39.316347Z",
+          "title": "DR abhishek.",
+          "description": "I’m Abhishek S Selva, a Google Cloud Arcade Champion Innovator, Crowdsource Facilitator, and a Top Contributor in Google Apps (Crowdsource, Maps, Community). :\n💡 What You’ll Get Here:\n✅ Google Cloud Arcade Campaigns — Learn how to join and Learn about cloud computing!\n✅ Internships & Learning Opportunities — Find ways to grow your career.\n✅ Hands-On Labs & Certifications — Master cloud skills step-by-step.\n✅ Cloud News & Trends — Stay ahead in the tech game.\n✅ Unboxing and  many more new things.\n\nWhether you’re a student, a beginner, or an aspiring cloud professional, this channel is your gateway to opportunities in cloud computing.\n\n👉 Subscribe 🔴 and join our ever-growing community. Let’s explore, learn, and decode the cloud, one lab at a time! ☁️🔥",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCfCzkl_einQ_GTsspvCe5Kw"
+          },
+          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#subscription",
+        "etag": "pyVpmrfaxUDr_I7MejZUHphmt4M",
+        "id": "pzYhrRfH0qu0xHlJYrfwe4XrGil_cj9yTn5tFAlG4Tc",
+        "snippet": {
+          "publishedAt": "2024-06-18T19:38:09.203975Z",
+          "title": "CodeWithHarry",
+          "description": "Code With Harry is my attempt to teach basics and those coding techniques to people in short time which took me ages to learn.\nAt Code With Harry, I provide a quick and to the point demo along with resources of anything and everything I teach. Source code and other resources are hosted on my website CodeWithHarry.com. I provide source code(if any) in the description of every video.\nQuality programming videos in Hindi :)\nBusiness enquiries: harry@codewithharry.com",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCeVMnSShP_Iviwkknt83cww"
+          },
+          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kX3sdbuu3KFmRPsmlu0R5Rx_BhpxwupjtvJmkEdNfla7w=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kX3sdbuu3KFmRPsmlu0R5Rx_BhpxwupjtvJmkEdNfla7w=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/ytc/AIdro_kX3sdbuu3KFmRPsmlu0R5Rx_BhpxwupjtvJmkEdNfla7w=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
       {
         "kind": "youtube#subscription",
         "etag": "CA_r-jATCJN6wrJr5Q0qvMtvvLU",
@@ -2767,32 +2819,6 @@
             },
             "high": {
               "url": "https://yt3.ggpht.com/BOqsG-UU5vf3H2sE2cZiz7Wnkl-IKL8vYIecvEqKZVOi5wd8ru3qyUri9-h2n9Wm6oXDlmdYiA=s800-c-k-c0x00ffffff-no-rj"
-            }
-          }
-        }
-      },
-      {
-        "kind": "youtube#subscription",
-        "etag": "brvL02VBfolMmjJI_v4x9VEs_0k",
-        "id": "pzYhrRfH0quk1S61-ZGOGsEfHM7VoECfi11Ckgq0PuA",
-        "snippet": {
-          "publishedAt": "2025-11-21T12:43:39.316347Z",
-          "title": "DR abhishek.",
-          "description": "I’m Abhishek S Selva, a Google Cloud Arcade Champion Innovator, Crowdsource Facilitator, and a Top Contributor in Google Apps (Crowdsource, Maps, Community). :\n💡 What You’ll Get Here:\n✅ Google Cloud Arcade Campaigns — Learn how to join and Learn about cloud computing!\n✅ Internships & Learning Opportunities — Find ways to grow your career.\n✅ Hands-On Labs & Certifications — Master cloud skills step-by-step.\n✅ Cloud News & Trends — Stay ahead in the tech game.\n✅ Unboxing and  many more new things.\n\nWhether you’re a student, a beginner, or an aspiring cloud professional, this channel is your gateway to opportunities in cloud computing.\n\n👉 Subscribe 🔴 and join our ever-growing community. Let’s explore, learn, and decode the cloud, one lab at a time! ☁️🔥",
-          "resourceId": {
-            "kind": "youtube#channel",
-            "channelId": "UCfCzkl_einQ_GTsspvCe5Kw"
-          },
-          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
-          "thumbnails": {
-            "default": {
-              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s88-c-k-c0x00ffffff-no-rj"
-            },
-            "medium": {
-              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s240-c-k-c0x00ffffff-no-rj"
-            },
-            "high": {
-              "url": "https://yt3.ggpht.com/w4Hj-JBCSLzL489FUPx6SVwTL6HhZoFAfPvwWKcsd14PlqYhsk0d_lu2u5mqYh8zYYy5RbdA=s800-c-k-c0x00ffffff-no-rj"
             }
           }
         }
@@ -3131,32 +3157,6 @@
             },
             "high": {
               "url": "https://yt3.ggpht.com/uvwWT0zpGrzUJxHin2nNN0K1ZO9-C2Sel_8jMKK6rHPk__npz9Qfp6vN22KEk2wYhf8QRweb5A=s800-c-k-c0x00ffffff-no-rj"
-            }
-          }
-        }
-      },
-      {
-        "kind": "youtube#subscription",
-        "etag": "l5m2nLPDtmz8Xy6sfmO7ip0S-1E",
-        "id": "pzYhrRfH0qvw5vYTF1kVgd6RaMC_08h-TewmMtHEnFM",
-        "snippet": {
-          "publishedAt": "2024-10-27T10:23:51.902651Z",
-          "title": "codebasics",
-          "description": "I am Dhaval Patel, an AI professional with 14 years of experience with big tech companies such as Bloomberg and NVIDIA. I am also a co-founder of AI services company AtliQ. The co-founder of this channel Hemanand Vadivel has 6+ years of DATA INDUSTRY experience in Europe. We teach data analytics, data science, and AI on this channel. All our content is highly relevant to the industry.\n\nVisit https://codebasics.io/ for my video courses that teach technology most simplistically and practically!\n\nFor all Business and Sponsorship-related inquiries, don't hesitate to get in touch with business@codebasics.io.",
-          "resourceId": {
-            "kind": "youtube#channel",
-            "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ"
-          },
-          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
-          "thumbnails": {
-            "default": {
-              "url": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s88-c-k-c0x00ffffff-no-rj"
-            },
-            "medium": {
-              "url": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s240-c-k-c0x00ffffff-no-rj"
-            },
-            "high": {
-              "url": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s800-c-k-c0x00ffffff-no-rj"
             }
           }
         }
