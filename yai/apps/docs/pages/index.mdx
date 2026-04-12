@@ -1,0 +1,32 @@
+# YAI SDK Documentation
+
+YAI (Why AI) is an explainable AI SDK + platform designed to make every model decision traceable and actionable.
+
+This documentation covers:
+
+- how to run the SDK stack
+- how to access API endpoints
+- how to integrate the SDK in apps
+- how to operate the full project locally
+
+## Repo Areas
+
+- `yai/packages/*` — SDK packages
+- `yai/apps/api` — Fastify API powered by `@yai/core`
+- `yai/python-engines` — SHAP/DiCE/DoWhy sidecar
+- `frontend/` — product UI
+- `backend/` — project FastAPI backend
+
+## Default Local Ports
+
+- Frontend: `3000`
+- YAI API: `3100`
+- YAI Python sidecar: `8100`
+- Backend FastAPI: `8000`
+- Auth service: `5005`
+
+## One-Line Goal
+
+Prediction -> Explanation -> Diagnosis -> Prescription
+
+Move to [Quickstart](/quickstart) to run everything.

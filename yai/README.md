@@ -5,6 +5,7 @@
 ## Documentation
 
 - Full SDK + project runbook: `SDK_DOCUMENTATION.md`
+- Nextra docs site: `apps/docs` (run with `pnpm dev:docs`, opens on `http://localhost:3200`)
 
 Every prediction from any model must answer:
 

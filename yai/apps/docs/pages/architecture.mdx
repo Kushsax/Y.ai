@@ -1,0 +1,34 @@
+# Architecture
+
+## Monorepo Structure
+
+```text
+yai/
+├─ apps/
+│  ├─ api/          # @yai/api Fastify server
+│  └─ docs/         # Nextra docs site
+├─ packages/
+│  ├─ yai-core/
+│  ├─ yai-shap/
+│  ├─ yai-counterfactual/
+│  ├─ yai-causal/
+│  ├─ yai-analytics/
+│  ├─ yai-visual/
+│  ├─ yai-react/
+│  └─ yai-adapters-*/
+└─ python-engines/  # FastAPI sidecar
+```
+
+## Runtime Flow
+
+1. Client calls YAI API (`/api/predict`, `/api/explain`, etc)
+2. `@yai/core` orchestrates model adapter + explainer pipelines
+3. Python sidecar computes SHAP/counterfactual/causal outputs
+4. API returns explanation with trust and recommendation context
+
+## Key Design Rules
+
+- Explanations are computed from model internals
+- LLM (if used) is narration-only after computation
+- What-if and recommendations are model-path driven
+- Timeline/feedback support consistency and human-in-loop

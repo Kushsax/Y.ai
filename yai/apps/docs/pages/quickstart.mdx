@@ -1,0 +1,81 @@
+# Quickstart
+
+## Prerequisites
+
+- Node.js 18+
+- pnpm 9+
+- Python 3.11+ (backend)
+- Python 3.12+ recommended for `yai/python-engines`
+
+## 1. Install YAI Monorepo Dependencies
+
+```bash
+cd D:\\UntrainedModels\\yai
+pnpm install
+```
+
+## 2. Run Python Sidecar (SHAP/DiCE/DoWhy)
+
+```bash
+cd D:\\UntrainedModels\\yai\\python-engines
+pip install -r requirements.txt
+python server.py
+```
+
+Health:
+
+```bash
+curl http://localhost:8100/health
+```
+
+## 3. Run YAI API
+
+```bash
+cd D:\\UntrainedModels\\yai
+pnpm dev:api
+```
+
+Or run sidecar + API together:
+
+```bash
+cd D:\\UntrainedModels\\yai
+pnpm dev
+```
+
+Health:
+
+```bash
+curl http://localhost:3100/api/health
+```
+
+## 4. Run Frontend
+
+```bash
+cd D:\\UntrainedModels\\frontend
+pnpm install
+pnpm dev
+```
+
+## 5. Run Auth Service
+
+```bash
+cd D:\\UntrainedModels\\auth
+pnpm install
+pnpm start
+```
+
+## 6. (Optional) Run Project Backend FastAPI
+
+```bash
+cd D:\\UntrainedModels\\backend
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+## Frontend Env Example
+
+Create `frontend/.env.local`:
+
+```env
+NEXT_PUBLIC_YAI_API_URL=http://localhost:3100
+NEXT_PUBLIC_BACKEND_API_URL=http://localhost:8000
+```

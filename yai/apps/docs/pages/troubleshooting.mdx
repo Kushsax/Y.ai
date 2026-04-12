@@ -1,0 +1,48 @@
+# Troubleshooting
+
+## `ERR_CONNECTION_REFUSED`
+
+Cause: service is not running on requested port.
+
+Fix:
+
+1. Verify sidecar on `8100`
+2. Verify YAI API on `3100`
+3. Verify frontend env variables
+
+## `Compare API failed (404)`
+
+Cause: wrong backend URL or route mismatch.
+
+Fix:
+
+1. Check frontend `NEXT_PUBLIC_BACKEND_API_URL`
+2. Verify compare route in backend
+3. Confirm service restart after route changes
+
+## TypeScript Build Fails
+
+```bash
+cd D:\\UntrainedModels\\frontend
+npx tsc --noEmit
+```
+
+Fix reported syntax/type errors before demo.
+
+## Python Dependency Conflicts
+
+`backend` and `yai/python-engines` may diverge in package versions.
+
+Recommendation:
+
+- use separate virtual environments for each
+- pin dependencies and reinstall clean
+
+## Full Stack via Docker
+
+```bash
+cd D:\\UntrainedModels
+docker-compose up --build
+```
+
+This starts frontend/auth/api/worker/db/monitoring stack for integrated testing.

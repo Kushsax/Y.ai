@@ -1,0 +1,45 @@
+# API Reference
+
+Base URL: `http://localhost:3100`
+
+## Health
+
+- `GET /api/health`
+
+## Prediction + Explanation
+
+- `POST /api/predict`
+- `POST /api/explain`
+
+## Counterfactual + Prescription
+
+- `POST /api/counterfactual`
+- `POST /api/recommend`
+
+## Consistency + Feedback
+
+- `GET /api/timeline/:userId`
+- `POST /api/feedback`
+- `GET /api/feedback`
+
+## Causal
+
+- `GET /api/causal/dag`
+- `POST /api/causal/effect`
+- `POST /api/causal/whatif`
+
+## Visual/Attention
+
+- `POST /api/attention`
+
+## Model Registry
+
+- `GET /api/models`
+
+## Example Predict Request
+
+```bash
+curl -X POST http://localhost:3100/api/predict \
+  -H "Content-Type: application/json" \
+  -d '{"modelId":"dropout-risk","input":{"sessions_last_7_days":4,"avg_quiz_score":68,"knowledge_gap_count":14}}'
+```
