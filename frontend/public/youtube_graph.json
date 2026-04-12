@@ -43,17 +43,27 @@
       "val": 5,
       "thumbnail": "https://i.ytimg.com/vi/i_Iq4_Kd7Rc/mqdefault.jpg",
       "channel": "Aezyus"
+    },
+    {
+      "id": "blog_1775969077413",
+      "concept": "HTML Editors",
+      "domain": "WebDev",
+      "mastery": 0.3514550693233851,
+      "type": "blog",
+      "url": "https://www.w3schools.com/html/html_editors.asp",
+      "channel": "www.w3schools.com",
+      "thumbnail": "https://www.w3schools.com/favicon.ico",
+      "recordedBy": "student"
     }
   ],
   "links": [
     {
       "source": "topic_algorithms_&_data_structures",
       "target": "v_yuMKoXmjtNg",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "topic_systems_programming",
-<<<<<<< HEAD
       "target": "v_sys_01",
       "weight": 1
     },
@@ -360,11 +370,3 @@
     {
       "source": "topic_mathematics",
       "target": "topic_devops_&_cloud",
-      "weight": 0.5
-=======
-      "target": "v_PLvmyoV5Y2L8",
-      "weight": 1.0
->>>>>>> 802d81c (fix: pushes)
-    }
-  ]
-}

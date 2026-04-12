@@ -225,7 +225,7 @@ function XaiInsightModal({ isOpen, onClose, rec }: { isOpen: boolean; onClose: (
                 </div>
               ))}
               {(!((rec as TopicGroup).ensemble_evaluations)) && (
-                 <div style={{ padding: "8px", color: "var(--text-tertiary)", fontStyle: "italic", fontSize: "0.8125rem" }}>Ensemble view restricted to broader Topic Track analytics.</div>
+                <div style={{ padding: "8px", color: "var(--text-tertiary)", fontStyle: "italic", fontSize: "0.8125rem" }}>Ensemble view restricted to broader Topic Track analytics.</div>
               )}
             </div>
           </div>
@@ -266,12 +266,12 @@ function XaiInsightModal({ isOpen, onClose, rec }: { isOpen: boolean; onClose: (
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px" }}>
               <div style={{ padding: "8px", background: "var(--bg-primary)", borderRadius: "4px" }}>
-                 <div style={{ color: "var(--text-tertiary)", fontSize: "0.6875rem" }}>Wasserstein Distribution Shift</div>
-                 <div style={{ fontWeight: 600, color: "var(--trust-high)" }}>0.014 (No Drift)</div>
+                <div style={{ color: "var(--text-tertiary)", fontSize: "0.6875rem" }}>Wasserstein Distribution Shift</div>
+                <div style={{ fontWeight: 600, color: "var(--trust-high)" }}>0.014 (No Drift)</div>
               </div>
               <div style={{ padding: "8px", background: "var(--bg-primary)", borderRadius: "4px" }}>
-                 <div style={{ color: "var(--text-tertiary)", fontSize: "0.6875rem" }}>Jaccard Explanation Similarity</div>
-                 <div style={{ fontWeight: 600, color: "var(--trust-high)" }}>0.95 (High Fidelity)</div>
+                <div style={{ color: "var(--text-tertiary)", fontSize: "0.6875rem" }}>Jaccard Explanation Similarity</div>
+                <div style={{ fontWeight: 600, color: "var(--trust-high)" }}>0.95 (High Fidelity)</div>
               </div>
             </div>
           </div>
@@ -322,8 +322,8 @@ function FeedbackModal({ isOpen, onClose, rec }: { isOpen: boolean; onClose: () 
               <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", marginBottom: "8px", fontWeight: 600 }}>Rate Explanation Quality</div>
               <div style={{ display: "flex", gap: "8px" }}>
                 {[1, 2, 3, 4, 5].map((star) => (
-                  <span 
-                    key={star} 
+                  <span
+                    key={star}
                     style={{ fontSize: "2rem", cursor: "pointer", color: (hoverRating || rating) >= star ? "var(--accent-gold)" : "var(--text-tertiary)", transition: "color 0.2s" }}
                     onMouseOver={() => setHoverRating(star)}
                     onMouseOut={() => setHoverRating(0)}
@@ -349,13 +349,13 @@ function FeedbackModal({ isOpen, onClose, rec }: { isOpen: boolean; onClose: () 
 
             <div>
               <div style={{ fontSize: "0.875rem", color: "var(--text-secondary)", marginBottom: "10px", fontWeight: 600 }}>Parameter Corrections (Optional)</div>
-              <textarea 
-                placeholder="Explicitly define what the model weighted incorrectly to help retrain local networks..." 
+              <textarea
+                placeholder="Explicitly define what the model weighted incorrectly to help retrain local networks..."
                 style={{ width: "100%", padding: "16px", borderRadius: "8px", background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "#fff", fontFamily: "var(--font-primary)", resize: "vertical", minHeight: "100px", fontSize: "0.875rem" }}
               />
             </div>
 
-            <button 
+            <button
               onClick={() => setFeedbackSent(true)}
               style={{ background: "var(--accent-gold)", color: "#000", border: "none", padding: "14px 24px", borderRadius: "8px", fontWeight: 700, fontSize: "1rem", cursor: "pointer", transition: "transform 0.1s, opacity 0.2s" }}
               onMouseOver={(e) => (e.currentTarget.style.opacity = "0.9")}
@@ -392,7 +392,7 @@ export default function RecommendationsPage() {
     return (
       <div className="animate-in" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "400px" }}>
         <div className="loading-pulse" style={{ textAlign: "center" }}>
-          <div style={{ fontSize: "2rem", marginBottom: "8px" }}>🧠</div>
+          <div style={{ fontSize: "2rem", marginBottom: "8px" }}>...</div>
           <p style={{ color: "var(--text-tertiary)" }}>Loading transformer recommendations...</p>
         </div>
       </div>
@@ -560,117 +560,117 @@ export default function RecommendationsPage() {
         <h2 style={{ fontSize: "1.25rem" }}>Personalized Learning Path</h2>
         <p style={{ fontSize: "0.8125rem", marginTop: "4px" }}>Click any recommendation to see the full xAI attribution breakdown</p>
         <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-        {recs.map((group) => {
-          const dominantMeta = SIGNAL_META[group.dominant_signal];
+          {recs.map((group) => {
+            const dominantMeta = SIGNAL_META[group.dominant_signal];
 
-          return (
-            <div
-              key={group.rank}
-              className="card"
-              style={{
-                borderLeft: `3px solid ${dominantMeta?.color || "var(--accent-gold)"}`
-              }}
-            >
-              <div style={{ display: "flex", alignItems: "start", gap: "14px", marginBottom: "16px" }}>
-                {/* Rank Badge */}
-                <div style={{
-                  width: "36px", height: "36px", display: "flex", alignItems: "center", justifyContent: "center",
-                  fontWeight: 800, fontSize: "1rem", flexShrink: 0,
-                  background: group.rank <= 3 ? "var(--accent-gold)" : "var(--bg-tertiary)",
-                  color: group.rank <= 3 ? "var(--bg-primary)" : "var(--text-tertiary)",
-                  borderRadius: "var(--radius-md)"
-                }}>
-                  {group.rank}
-                </div>
-
-                {/* Group Content */}
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
-                    <h3 style={{ fontSize: "1.125rem", fontWeight: 700, lineHeight: 1.3, wordBreak: "break-word" }}>{group.title}</h3>
-                    <span className="text-mono" style={{ fontWeight: 800, fontSize: "1rem", color: "var(--accent-gold)", flexShrink: 0 }}>
-                      {group.final_score.toFixed(4)}
-                    </span>
+            return (
+              <div
+                key={group.rank}
+                className="card"
+                style={{
+                  borderLeft: `3px solid ${dominantMeta?.color || "var(--accent-gold)"}`
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "start", gap: "14px", marginBottom: "16px" }}>
+                  {/* Rank Badge */}
+                  <div style={{
+                    width: "36px", height: "36px", display: "flex", alignItems: "center", justifyContent: "center",
+                    fontWeight: 800, fontSize: "1rem", flexShrink: 0,
+                    background: group.rank <= 3 ? "var(--accent-gold)" : "var(--bg-tertiary)",
+                    color: group.rank <= 3 ? "var(--bg-primary)" : "var(--text-tertiary)",
+                    borderRadius: "var(--radius-md)"
+                  }}>
+                    {group.rank}
                   </div>
 
-                  <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "6px", flexWrap: "wrap", justifyContent: "space-between" }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
-                      <span style={{ fontSize: "0.6875rem", padding: "2px 8px", background: `${dominantMeta?.color || "#666"}20`, color: dominantMeta?.color || "#666", fontWeight: 600 }}>
-                        {group.domain}
+                  {/* Group Content */}
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
+                      <h3 style={{ fontSize: "1.125rem", fontWeight: 700, lineHeight: 1.3, wordBreak: "break-word" }}>{group.title}</h3>
+                      <span className="text-mono" style={{ fontWeight: 800, fontSize: "1rem", color: "var(--accent-gold)", flexShrink: 0 }}>
+                        {group.final_score.toFixed(4)}
                       </span>
-                      <DifficultyBadge value={group.difficulty} />
                     </div>
 
-                    <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap", marginTop: "12px" }}>
-                      <button 
-                        onClick={() => setFeedbackRec(group)}
-                        style={{
-                          fontSize: "0.875rem", padding: "10px 16px", background: "transparent",
-                          border: "1px solid var(--text-tertiary)", color: "var(--text-secondary)",
-                          cursor: "pointer", borderRadius: "6px", fontWeight: 600,
-                          transition: "all 0.2s ease", display: "flex", alignItems: "center", gap: "6px"
-                        }}
-                        onMouseOver={(e) => { e.currentTarget.style.color = '#fff'; e.currentTarget.style.borderColor = '#fff'; }}
-                        onMouseOut={(e) => { e.currentTarget.style.color = 'var(--text-secondary)'; e.currentTarget.style.borderColor = 'var(--text-tertiary)'; }}
-                      >
-                         ✦ Supply AI Feedback
-                      </button>
-                      <button 
-                        onClick={() => setInsightRec(group)}
-                        style={{
-                          fontSize: "0.875rem", padding: "10px 16px", background: "transparent",
-                          border: "1px solid var(--accent-gold)", color: "var(--accent-gold)",
-                          cursor: "pointer", borderRadius: "6px", fontWeight: 600,
-                          transition: "all 0.2s ease", display: "flex", alignItems: "center", gap: "6px"
-                        }}
-                        onMouseOver={(e) => e.currentTarget.style.background = 'rgba(212,175,55,0.1)'}
-                        onMouseOut={(e) => e.currentTarget.style.background = 'transparent'}
-                      >
-                         ⚙ Group xAI Insight
-                      </button>
+                    <div style={{ display: "flex", alignItems: "center", gap: "10px", marginTop: "6px", flexWrap: "wrap", justifyContent: "space-between" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
+                        <span style={{ fontSize: "0.6875rem", padding: "2px 8px", background: `${dominantMeta?.color || "#666"}20`, color: dominantMeta?.color || "#666", fontWeight: 600 }}>
+                          {group.domain}
+                        </span>
+                        <DifficultyBadge value={group.difficulty} />
+                      </div>
+
+                      <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap", marginTop: "12px" }}>
+                        <button
+                          onClick={() => setFeedbackRec(group)}
+                          style={{
+                            fontSize: "0.875rem", padding: "10px 16px", background: "transparent",
+                            border: "1px solid var(--text-tertiary)", color: "var(--text-secondary)",
+                            cursor: "pointer", borderRadius: "6px", fontWeight: 600,
+                            transition: "all 0.2s ease", display: "flex", alignItems: "center", gap: "6px"
+                          }}
+                          onMouseOver={(e) => { e.currentTarget.style.color = '#fff'; e.currentTarget.style.borderColor = '#fff'; }}
+                          onMouseOut={(e) => { e.currentTarget.style.color = 'var(--text-secondary)'; e.currentTarget.style.borderColor = 'var(--text-tertiary)'; }}
+                        >
+                          ✦ Supply AI Feedback
+                        </button>
+                        <button
+                          onClick={() => setInsightRec(group)}
+                          style={{
+                            fontSize: "0.875rem", padding: "10px 16px", background: "transparent",
+                            border: "1px solid var(--accent-gold)", color: "var(--accent-gold)",
+                            cursor: "pointer", borderRadius: "6px", fontWeight: 600,
+                            transition: "all 0.2s ease", display: "flex", alignItems: "center", gap: "6px"
+                          }}
+                          onMouseOver={(e) => e.currentTarget.style.background = 'rgba(212,175,55,0.1)'}
+                          onMouseOut={(e) => e.currentTarget.style.background = 'transparent'}
+                        >
+                          ⚙ Group xAI Insight
+                        </button>
+                      </div>
                     </div>
+
+                    <p style={{ fontSize: "0.8125rem", color: "var(--text-secondary)", marginTop: "8px", lineHeight: 1.6, fontStyle: "italic" }}>
+                      &ldquo;{group.explanation}&rdquo;
+                    </p>
                   </div>
+                </div>
 
-                  <p style={{ fontSize: "0.8125rem", color: "var(--text-secondary)", marginTop: "8px", lineHeight: 1.6, fontStyle: "italic" }}>
-                    &ldquo;{group.explanation}&rdquo;
-                  </p>
+                {/* Nested Videos */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "8px", paddingLeft: "16px", borderLeft: "2px dashed var(--border-subtle)", marginLeft: "18px" }}>
+                  {group.videos.map((vid, idx) => {
+                    const vidMeta = SIGNAL_META[vid.dominant_signal];
+                    return (
+                      <div key={idx} style={{ background: "var(--bg-secondary)", padding: "12px", borderRadius: "8px", display: "flex", flexDirection: "column", gap: "8px" }}>
+                        <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
+                          <a href={vid.url} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", color: "inherit", overflow: "hidden", flex: 1 }}>
+                            <h4 style={{ fontSize: "0.875rem", fontWeight: 600, lineHeight: 1.3, wordBreak: "break-word", margin: 0 }}>{vid.title}</h4>
+                          </a>
+                          <span className="text-mono" style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--text-secondary)" }}>
+                            {vid.final_score.toFixed(4)}
+                          </span>
+                        </div>
+
+                        <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", justifyContent: "space-between" }}>
+                          <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
+                            <span style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)" }}>{vid.channel}</span>
+                            <span style={{ fontSize: "0.6875rem", padding: "2px 8px", background: `${vidMeta?.color || "#666"}20`, color: vidMeta?.color || "#666", fontWeight: 600 }}>
+                              {vid.topic_label}
+                            </span>
+                            <span style={{ fontSize: "0.6875rem", padding: "2px 6px", background: "var(--bg-primary)", color: "var(--text-tertiary)" }}>
+                              {vidMeta?.label}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
-
-              {/* Nested Videos */}
-              <div style={{ display: "flex", flexDirection: "column", gap: "8px", paddingLeft: "16px", borderLeft: "2px dashed var(--border-subtle)", marginLeft: "18px" }}>
-                {group.videos.map((vid, idx) => {
-                   const vidMeta = SIGNAL_META[vid.dominant_signal];
-                   return (
-                     <div key={idx} style={{ background: "var(--bg-secondary)", padding: "12px", borderRadius: "8px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                       <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
-                         <a href={vid.url} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", color: "inherit", overflow: "hidden", flex: 1 }}>
-                           <h4 style={{ fontSize: "0.875rem", fontWeight: 600, lineHeight: 1.3, wordBreak: "break-word", margin: 0 }}>{vid.title}</h4>
-                         </a>
-                         <span className="text-mono" style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--text-secondary)" }}>
-                           {vid.final_score.toFixed(4)}
-                         </span>
-                       </div>
-
-                       <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", justifyContent: "space-between" }}>
-                         <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
-                           <span style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)" }}>{vid.channel}</span>
-                           <span style={{ fontSize: "0.6875rem", padding: "2px 8px", background: `${vidMeta?.color || "#666"}20`, color: vidMeta?.color || "#666", fontWeight: 600 }}>
-                             {vid.topic_label}
-                           </span>
-                           <span style={{ fontSize: "0.6875rem", padding: "2px 6px", background: "var(--bg-primary)", color: "var(--text-tertiary)" }}>
-                             {vidMeta?.label}
-                           </span>
-                         </div>
-                       </div>
-                     </div>
-                   );
-                })}
-              </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
-    </div>
     </div>
   );
 }

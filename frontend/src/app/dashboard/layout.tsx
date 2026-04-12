@@ -2,11 +2,13 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
+import { ChevronDown, ChevronUp, Menu, History, X, ExternalLink, Play, FileText } from "lucide-react";
 
 const DOMAINS = {
   "OVERVIEW": [
     { href: "/dashboard", label: "DASHBOARD" },
     { href: "/dashboard/knowledge-brain", label: "KNOWLEDGE" },
+    { href: "/dashboard/history", label: "HISTORY" },
   ],
   "CORE AI": [
     { href: "/dashboard/ml-models", label: "ML MODELS" },
@@ -45,10 +47,13 @@ function NavDropdown({ title, items, pathname }: { title: string, items: {href: 
           color: items.some(i => i.href === pathname) ? "var(--accent-gold)" : "var(--text-secondary)",
           cursor: "pointer",
           padding: "10px 0",
-          fontWeight: items.some(i => i.href === pathname) ? 700 : 400
+          fontWeight: items.some(i => i.href === pathname) ? 700 : 400,
+          display: "flex",
+          alignItems: "center",
+          gap: "4px"
         }}
       >
-        {title} â–¾
+        {title} <ChevronDown size={10} />
       </div>
       <div className="nav-dropdown-content" style={{
         position: "absolute",
@@ -114,7 +119,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         .nav-dropdown:hover .nav-dropdown-content { display: flex !important; }
         .nav-dropdown-content a:hover { background: var(--bg-hover); color: var(--text-primary) !important; }
       `}} />
-      {/* â”€â”€â”€ AMS DERIVE STYLE HEADER â”€â”€â”€ */}
+      
       <header className="dashboard-header" style={{
         display: "flex",
         justifyContent: "space-between",
@@ -157,7 +162,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 cursor: "pointer", fontWeight: 600, display: "flex", alignItems: "center", gap: "8px"
               }}
             >
-              MENU {mobileMenuOpen ? "â–²" : "â–¼"}
+              MENU {mobileMenuOpen ? <ChevronUp size={12} /> : <ChevronDown size={12} />}
             </button>
 
             {mobileMenuOpen && (
@@ -199,22 +204,43 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             )}
           </div>
 
-          <button onClick={handleLogout} style={{
-            fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-            backgroundColor: "transparent", color: "var(--accent-gold)", border: "1px solid var(--accent-gold)",
-            padding: "8px 20px", textDecoration: "none", fontWeight: 600, cursor: "pointer",
-            transition: "all 0.2s ease", borderRadius: "2px"
-          }}>
-            LOGOUT
-          </button>
+          <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
+            <Link 
+              href="/dashboard/history"
+              style={{
+                background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)",
+                color: "var(--text-secondary)", padding: "8px", borderRadius: "8px", cursor: "pointer",
+                display: "flex", alignItems: "center", justifyContent: "center", transition: "all 0.2s ease",
+                textDecoration: "none"
+              }}
+              onMouseOver={(e) => {
+                e.currentTarget.style.borderColor = "var(--accent-gold)";
+                e.currentTarget.style.color = "var(--accent-gold)";
+              }}
+              onMouseOut={(e) => {
+                e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
+                e.currentTarget.style.color = "var(--text-secondary)";
+              }}
+            >
+              <History size={18} />
+            </Link>
+
+            <button onClick={handleLogout} style={{
+              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
+              backgroundColor: "transparent", color: "var(--accent-gold)", border: "1px solid var(--accent-gold)",
+              padding: "8px 20px", textDecoration: "none", fontWeight: 600, cursor: "pointer",
+              transition: "all 0.2s ease", borderRadius: "2px"
+            }}>
+              LOGOUT
+            </button>
+          </div>
         </nav>
       </header>
 
-      {/* â”€â”€â”€ MAIN CONTENT â”€â”€â”€ */}
+      {/* --- MAIN CONTENT --- */}
       <main className="dashboard-main" style={{ padding: "48px", maxWidth: "1600px", margin: "0 auto" }}>
         {children}
       </main>
     </div>
   );
 }
-

@@ -49,11 +49,11 @@
   },
   "likedVideos": {
     "kind": "youtube#videoListResponse",
-    "etag": "mka1GOF_k5jc5e7NHkvdYfQo11c",
+    "etag": "hOSn6HQTajvyxNBA0Ge6avSriLM",
     "items": [
       {
         "kind": "youtube#video",
-        "etag": "-Rbx40nlRQsSuQOYtnrtAASUkf8",
+        "etag": "DCCY1MCu6FZHBkvN5oiePVNxhuI",
         "id": "ulHcNwK1q_U",
         "snippet": {
           "publishedAt": "2017-04-04T01:43:35Z",
@@ -228,15 +228,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "33486121",
-          "likeCount": "331921",
+          "viewCount": "33487616",
+          "likeCount": "331937",
           "favoriteCount": "0",
           "commentCount": "3924"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "5FrLtyG532wEgqQ9cS57W1Z754Y",
+        "etag": "15fDljIVGkkhTnQWI4URibx6vn0",
         "id": "2nP3ElUtFDU",
         "snippet": {
           "publishedAt": "2022-05-06T13:09:27Z",
@@ -290,15 +290,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "5864827",
-          "likeCount": "107509",
+          "viewCount": "5864920",
+          "likeCount": "107510",
           "favoriteCount": "0",
           "commentCount": "1516"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "ZEUFyFpLT9SkxVqTUMQVqP9GIvY",
+        "etag": "aSR1C1ZGLbKMEDU0aNyDt0qakfw",
         "id": "2g5xkLqIElU",
         "snippet": {
           "publishedAt": "2020-02-14T05:00:21Z",
@@ -627,15 +627,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "108025232",
-          "likeCount": "1123457",
+          "viewCount": "108026216",
+          "likeCount": "1123466",
           "favoriteCount": "0",
           "commentCount": "16865"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "qFKTf5GskJQuFoOPd8qxrCMMeaE",
+        "etag": "MlS1IbmmmFI3kc4W14po8AMyxaU",
         "id": "2SUwOgmvzK4",
         "snippet": {
           "publishedAt": "2020-08-17T20:15:00Z",
@@ -963,8 +963,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "268073381",
-          "likeCount": "2073296",
+          "viewCount": "268075630",
+          "likeCount": "2073320",
           "favoriteCount": "0",
           "commentCount": "25212"
         }
@@ -1036,7 +1036,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "k0gVRIrpsAMjvXvp6qxjjSlntDo",
+        "etag": "tnE13XasFIkMNgUee7j8STa8BCQ",
         "id": "IZF-rOe9u-g",
         "snippet": {
           "publishedAt": "2022-11-21T06:15:56Z",
@@ -1120,15 +1120,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "37647695",
-          "likeCount": "224744",
+          "viewCount": "37647866",
+          "likeCount": "224745",
           "favoriteCount": "0",
           "commentCount": "1585"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "OIIZiVCWcFgSnBkNY8w5upMgdXQ",
+        "etag": "gV3SDl6euJoMkdwK_eBP5-_5yww",
         "id": "2XI-w2lkmCk",
         "snippet": {
           "publishedAt": "2025-12-28T09:30:02Z",
@@ -1177,15 +1177,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "2817343",
-          "likeCount": "16018",
+          "viewCount": "2818122",
+          "likeCount": "16022",
           "favoriteCount": "0",
           "commentCount": "297"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "mrg8F7u0RRYKBsExHtP46Cmtg1g",
+        "etag": "igrf2WW33Spt8fa0hx5Z6bmVXrg",
         "id": "iid7cxx0keU",
         "snippet": {
           "publishedAt": "2015-10-23T13:14:26Z",
@@ -1263,15 +1263,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "13992140",
-          "likeCount": "60051",
+          "viewCount": "13992374",
+          "likeCount": "60054",
           "favoriteCount": "0",
           "commentCount": "691"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "crauay36BB_cV0VIqdCdZwhwAXY",
+        "etag": "b3mEDXuOZxZPcY_STd8x_P2X9qU",
         "id": "9tYngcASnTA",
         "snippet": {
           "publishedAt": "2022-01-16T08:17:17Z",
@@ -1342,15 +1342,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "28337910",
-          "likeCount": "126010",
+          "viewCount": "28338212",
+          "likeCount": "126014",
           "favoriteCount": "0",
           "commentCount": "1434"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "4Lsq6bBPHBzbVP736oAqYcrGq34",
+        "etag": "nDTuTldFnr3rm7DyGN3y6o9egaM",
         "id": "rS4G5az-MKA",
         "snippet": {
           "publishedAt": "2019-08-01T13:10:44Z",
@@ -1433,8 +1433,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "40220150",
-          "likeCount": "343764",
+          "viewCount": "40220452",
+          "likeCount": "343765",
           "favoriteCount": "0",
           "commentCount": "8020"
         }
@@ -1508,7 +1508,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "6wMvfW0Bo9pQVM2R9iAjOb0HeJU",
+        "etag": "KM5KcDmU1Z_W9ouiNW_7KD3xo2A",
         "id": "IpFX2vq8HKw",
         "snippet": {
           "publishedAt": "2024-12-12T02:00:06Z",
@@ -1588,15 +1588,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "262722258",
-          "likeCount": "2783528",
+          "viewCount": "262727836",
+          "likeCount": "2783575",
           "favoriteCount": "0",
-          "commentCount": "93047"
+          "commentCount": "93049"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "5apFLOINsu5I0K0jXT5dT1wRYco",
+        "etag": "CC4K9s5SdCn4cadXNOIyX_Z0unA",
         "id": "KtlgYxa6BMU",
         "snippet": {
           "publishedAt": "2015-02-09T17:52:13Z",
@@ -1670,15 +1670,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "474467611",
-          "likeCount": "4313317",
+          "viewCount": "474470255",
+          "likeCount": "4313330",
           "favoriteCount": "0",
-          "commentCount": "133648"
+          "commentCount": "133647"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "Jrwf65VqmqH4KdsgMU8qKJD0REY",
+        "etag": "rubHnUeVCstiG8fcBmdnTv4jPrs",
         "id": "fOQ_-gZsnYQ",
         "snippet": {
           "publishedAt": "2024-12-27T05:00:32Z",
@@ -1754,8 +1754,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "95386553",
-          "likeCount": "605496",
+          "viewCount": "95390526",
+          "likeCount": "605522",
           "favoriteCount": "0",
           "commentCount": "8672"
         }
@@ -1850,7 +1850,7 @@
       },
       {
         "kind": "youtube#video",
-        "etag": "w3zpF7-Moi9VgzTSx7_CmRPoTxg",
+        "etag": "G_eAtcoLSu8c_f-enKCYdZ7NYBE",
         "id": "6mWJ4FfNAYI",
         "snippet": {
           "publishedAt": "2026-04-04T13:58:26Z",
@@ -1912,15 +1912,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "525614",
-          "likeCount": "8856",
+          "viewCount": "526438",
+          "likeCount": "8872",
           "favoriteCount": "0",
           "commentCount": "173"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "Ncv2jaEZL9JzBi1phuYwQIMkRig",
+        "etag": "c4IQ43u4Jdb77rXBU8XZQUOajaY",
         "id": "Pkh8UtuejGw",
         "snippet": {
           "publishedAt": "2019-06-21T03:57:42Z",
@@ -2248,15 +2248,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "1958181476",
-          "likeCount": "21755519",
+          "viewCount": "1958188234",
+          "likeCount": "21755542",
           "favoriteCount": "0",
-          "commentCount": "660274"
+          "commentCount": "660272"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "jrLYXsXQhKqPFBZ_QI5zGkyqsss",
+        "etag": "fUVU-G_n9QpDCSMXNmRnU_BpL78",
         "id": "mRNcPbCJNJ8",
         "snippet": {
           "publishedAt": "2020-07-23T19:44:06Z",
@@ -2444,15 +2444,15 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "122964075",
-          "likeCount": "1268964",
+          "viewCount": "122965837",
+          "likeCount": "1268976",
           "favoriteCount": "0",
           "commentCount": "4070"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "BhjLOagUyrhbsPeXDWqpO7JvJ-g",
+        "etag": "ZdvL4TOtGMztReu5EmpJHp2iEdo",
         "id": "5yb2N3pnztU",
         "snippet": {
           "publishedAt": "2023-08-31T15:23:49Z",
@@ -2559,13 +2559,13 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "150587842",
+          "viewCount": "150590080",
           "favoriteCount": "0"
         }
       },
       {
         "kind": "youtube#video",
-        "etag": "Tg95y6Dm868-OejiGeJV2axUIwg",
+        "etag": "mGz25IqpeUIBZbQMvgkTDgER_xI",
         "id": "2ODmjWh4b3U",
         "snippet": {
           "publishedAt": "2026-02-28T06:43:58Z",
@@ -2619,8 +2619,8 @@
           "projection": "rectangular"
         },
         "statistics": {
-          "viewCount": "31737",
-          "likeCount": "566",
+          "viewCount": "31776",
+          "likeCount": "567",
           "favoriteCount": "0",
           "commentCount": "17"
         }
@@ -2634,13 +2634,39 @@
   },
   "subscriptions": {
     "kind": "youtube#SubscriptionListResponse",
-    "etag": "35-wKYKa02uNweIV4mjKdysxjCQ",
+    "etag": "moquDwoK7y1btQnq7I7tyhW-7oo",
     "nextPageToken": "CBQQAA",
     "pageInfo": {
       "totalResults": 42,
       "resultsPerPage": 20
     },
     "items": [
+      {
+        "kind": "youtube#subscription",
+        "etag": "-i_XoVyjfWaanhD8nk7hnR57lqU",
+        "id": "pzYhrRfH0qu0xHlJYrfwe2paNuD7QA7sw4aMZcHzhYs",
+        "snippet": {
+          "publishedAt": "2024-11-08T01:19:46.004854Z",
+          "title": "Engineers ki Pathshala by Umesh Dhande",
+          "description": "Explore \"Engineers ki Pathshala,\"  home to essential content for 1st and 2nd-year engineering students, founded by Umesh Dhande Sir, Director of GATE ACADEMY. Strengthen your foundation with straight forward lessons covering math, core engineering concepts, and exam prep. Whether deciphering complex subjects or gearing up for tests, this channel is your ally. Join a community dedicated to enhancing engineering skills. Subscribe now for a smoother learning journey and unlock success with Umesh Dhande Sir guiding the way!",
+          "resourceId": {
+            "kind": "youtube#channel",
+            "channelId": "UCZ9_mhxSMyVtfPZOkb1PgTA"
+          },
+          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s88-c-k-c0x00ffffff-no-rj"
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s240-c-k-c0x00ffffff-no-rj"
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s800-c-k-c0x00ffffff-no-rj"
+            }
+          }
+        }
+      },
       {
         "kind": "youtube#subscription",
         "etag": "brvL02VBfolMmjJI_v4x9VEs_0k",
@@ -2715,32 +2741,6 @@
             },
             "high": {
               "url": "https://yt3.ggpht.com/3fSiwGetHCRTBo14Q8r4t7MD7kGjxqQw6yu-EJkNg8KqTRSr8kBgpvZH-FjXKNKUoXCzuVTgyI4=s800-c-k-c0x00ffffff-no-rj"
-            }
-          }
-        }
-      },
-      {
-        "kind": "youtube#subscription",
-        "etag": "-i_XoVyjfWaanhD8nk7hnR57lqU",
-        "id": "pzYhrRfH0qu0xHlJYrfwe2paNuD7QA7sw4aMZcHzhYs",
-        "snippet": {
-          "publishedAt": "2024-11-08T01:19:46.004854Z",
-          "title": "Engineers ki Pathshala by Umesh Dhande",
-          "description": "Explore \"Engineers ki Pathshala,\"  home to essential content for 1st and 2nd-year engineering students, founded by Umesh Dhande Sir, Director of GATE ACADEMY. Strengthen your foundation with straight forward lessons covering math, core engineering concepts, and exam prep. Whether deciphering complex subjects or gearing up for tests, this channel is your ally. Join a community dedicated to enhancing engineering skills. Subscribe now for a smoother learning journey and unlock success with Umesh Dhande Sir guiding the way!",
-          "resourceId": {
-            "kind": "youtube#channel",
-            "channelId": "UCZ9_mhxSMyVtfPZOkb1PgTA"
-          },
-          "channelId": "UCW1ch7ClPInYDzYJhXklFfg",
-          "thumbnails": {
-            "default": {
-              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s88-c-k-c0x00ffffff-no-rj"
-            },
-            "medium": {
-              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s240-c-k-c0x00ffffff-no-rj"
-            },
-            "high": {
-              "url": "https://yt3.ggpht.com/7v70lSi7HNLNZ3uHFiEb4_50bhLW1Xa6TLJ-JW5_ZGeun7hnVXKpwFsqHjfbn2lKAOedy_ohuQ=s800-c-k-c0x00ffffff-no-rj"
             }
           }
         }

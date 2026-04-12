@@ -50,7 +50,7 @@ export default function LandingPage() {
       overflow: "hidden"
     }}>
       
-      {/* ─── AMS DERIVE STYLE HEADER ─── */}
+      {/* --- HEADER --- */}
       <header style={{ 
         display: "flex", 
         justifyContent: "space-between", 
@@ -87,7 +87,7 @@ export default function LandingPage() {
         </nav>
       </header>
 
-      {/* ─── BACKGROUND MESH / GRADIENT ─── */}
+      {/* --- BACKGROUND MESH --- */}
       <div style={{
         position: "absolute",
         top: 0,
@@ -99,7 +99,7 @@ export default function LandingPage() {
         pointerEvents: "none"
       }} />
 
-      {/* ─── HERO SECTION ─── */}
+      {/* --- HERO SECTION --- */}
       <main style={{
         position: "relative",
         zIndex: 10,
@@ -147,7 +147,7 @@ export default function LandingPage() {
           YOUR PERSONAL LEARNING AGENT × KNOWLEDGE GRAPH
         </div>
 
-        {/* ─── SAAS FEATURES SECTION ─── */}
+        {/* --- FEATURES --- */}
         <div style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
@@ -207,8 +207,8 @@ export default function LandingPage() {
           ))}
         </div>
 
-        {/* ─── CALL TO ACTION ─── */}
-        <div style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+        {/* --- CALL TO ACTION --- */}
+        <div style={{ display: "flex", gap: "24px", alignItems: "center", flexWrap: "wrap", justifyContent: "center" }}>
           <Link href="/login" style={{
             fontFamily: "var(--font-sans)",
             fontSize: "0.875rem",
@@ -224,11 +224,33 @@ export default function LandingPage() {
           }}>
             SIGN IN TO ACCESS
           </Link>
+          
+          <a href="/yai-extension.zip" download style={{
+            fontFamily: "var(--font-sans)",
+            fontSize: "0.875rem",
+            letterSpacing: "0.15em",
+            backgroundColor: "transparent",
+            border: "1px solid var(--accent-gold)",
+            color: "var(--accent-gold)",
+            padding: "15px 47px",
+            borderRadius: "8px",
+            textDecoration: "none",
+            fontWeight: 700,
+            transition: "all 0.2s ease",
+          }}
+          onMouseOver={(e) => {
+            e.currentTarget.style.backgroundColor = "rgba(212, 175, 55, 0.1)";
+          }}
+          onMouseOut={(e) => {
+            e.currentTarget.style.backgroundColor = "transparent";
+          }}>
+            DOWNLOAD YAI EXTENSION!
+          </a>
         </div>
 
       </main>
 
-      {/* ─── FULL SAAS FOOTER ─── */}
+      {/* --- FOOTER --- */}
       <footer style={{
         position: "relative",
         zIndex: 50,
@@ -307,7 +329,7 @@ export default function LandingPage() {
         </div>
       </footer>
 
-      {/* PWA INSTALL POPUP (Bottom Left) */}
+      {/* PWA INSTALL POPUP */}
       {showInstallPopup && (
         <div style={{
           position: "fixed",

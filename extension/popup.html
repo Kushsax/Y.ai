@@ -14,20 +14,27 @@
     .status { text-align: center; font-size: 12px; margin-top: 12px; font-weight: 500; height: 14px; }
     .status.success { color: #10b981; }
     .status.error { color: #ef4444; }
+    .auth-banner { font-size: 10px; padding: 4px 8px; border-radius: 4px; margin-bottom: 12px; display: none; }
+    .auth-banner.warn { background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); display: block; }
+    .auth-banner.success { background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); display: block; }
   </style>
 </head>
 <body>
   <h2>Y.AI Knowledge Brain</h2>
+  <div id="auth-banner" class="auth-banner">Checking connection...</div>
   <p>Capture this context to your local graph.</p>
 
-  <div class="card">
-    <div class="meta-label">Title</div>
-    <div class="meta-value" id="page-title">Loading...</div>
-    <div class="meta-label" style="margin-top: 8px;">URL</div>
-    <div class="meta-value" id="page-url" style="margin-bottom: 0;">Loading...</div>
-  </div>
+  <div id="main-content">
+    <div class="card">
+      <div class="meta-label">Title</div>
+      <div class="meta-value" id="page-title">Loading...</div>
+      <div class="meta-label" style="margin-top: 8px;">URL</div>
+      <div class="meta-value" id="page-url" style="margin-bottom: 0;">Loading...</div>
+    </div>
 
-  <button id="record-btn">Record to Knowledge Base</button>
+    <button id="record-btn" disabled>Record to Knowledge Base</button>
+  </div>
+  
   <div id="status" class="status"></div>
 
   <script src="popup.js"></script>

@@ -5,10 +5,16 @@ import path from 'path';
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const { title, url, favIconUrl } = body;
+    const { title, url, favIconUrl, role } = body;
 
+    // 1. Basic Validation
     if (!title || !url) {
       return NextResponse.json({ error: 'Missing title or url' }, { status: 400 });
+    }
+
+    // 2. Auth Check (Simplified for local setup)
+    if (!role) {
+      return NextResponse.json({ error: 'Authentication Required. Please login to the Y.AI dashboard.' }, { status: 401 });
     }
 
     const dataPath = path.resolve(process.cwd(), 'public/youtube_graph.json');
@@ -20,7 +26,12 @@ export async function POST(req: Request) {
        return NextResponse.json({ error: 'Knowledge Graph not found' }, { status: 404 });
     }
 
-    const graph = JSON.parse(graphRaw);
+    let graph;
+    try {
+      graph = JSON.parse(graphRaw);
+    } catch (parseErr) {
+      return NextResponse.json({ error: 'Corrupted Knowledge Graph. Please contact support.' }, { status: 500 });
+    }
     
     // Categorize
     let domain = "General";
@@ -42,17 +53,20 @@ export async function POST(req: Request) {
       type: "blog",
       url: url,
       channel: new URL(url).hostname,
-      thumbnail: favIconUrl || null
+      thumbnail: favIconUrl || null,
+      recordedBy: role // Tracking who recorded it
     };
 
     if (!graph.nodes) graph.nodes = [];
     graph.nodes.push(newNode);
 
     if (!graph.links) graph.links = [];
-    const sameDomainNodes = graph.nodes.filter((n: any) => n.domain === domain && n.id !== newNodeId && n.type !== "blog");
-    const targetNode = sameDomainNodes.length > 0 ? sameDomainNodes[Math.floor(Math.random() * sameDomainNodes.length)] : graph.nodes[Math.floor(Math.random() * Math.max(1, graph.nodes.length - 1))];
-
-    if (targetNode) {
+    
+    // Link to existing nodes in same domain to maintain graph structure
+    const sameDomainNodes = (graph.nodes || []).filter((n: any) => n.domain === domain && n.id !== newNodeId);
+    
+    if (sameDomainNodes.length > 0) {
+       const targetNode = sameDomainNodes[Math.floor(Math.random() * sameDomainNodes.length)];
        graph.links.push({
          source: newNodeId,
          target: typeof targetNode === "string" ? targetNode : targetNode.id,
@@ -63,6 +77,8 @@ export async function POST(req: Request) {
     fs.writeFileSync(dataPath, JSON.stringify(graph, null, 2), 'utf-8');
 
     const response = NextResponse.json({ success: true, node: newNode });
+    
+    // Support CORS for the extension
     response.headers.set('Access-Control-Allow-Origin', '*');
     response.headers.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
     response.headers.set('Access-Control-Allow-Headers', 'Content-Type');
