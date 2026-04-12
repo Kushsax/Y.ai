@@ -31,7 +31,7 @@
           "title": "How to Live According to Math",
           "channel": "Roman Paolucci",
           "thumbnail": "https://i.ytimg.com/vi/yuMKoXmjtNg/mqdefault.jpg",
-          "views": 4901
+          "views": 5058
         }
       ],
       "rank": 1
@@ -72,7 +72,7 @@
     }
   ],
   "pipeline": "YouTube \u2192 Classify \u2192 Cluster \u2192 EASE Re-rank",
-  "generated_at": "2026-04-12T03:42:40",
+  "generated_at": "2026-04-12T07:39:53",
   "n_total_items": 54,
   "n_educational": 4,
   "n_topics": 2,
