@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 320px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; margin: 0; background: #0a0a0a; color: #fff; padding: 16px; }
+    h2 { margin: 0 0 4px 0; font-size: 16px; font-weight: 600; color: #d4af37; }
+    p { margin: 0 0 16px 0; font-size: 12px; color: #9ca3af; }
+    .card { background: #171717; border: 1px solid #333; padding: 12px; border-radius: 8px; margin-bottom: 16px; }
+    .meta-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: #6b7280; margin-bottom: 4px; }
+    .meta-value { font-size: 12px; color: #e5e7eb; word-break: break-all; margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    button { width: 100%; background: #d4af37; color: #000; border: none; padding: 10px; border-radius: 6px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    button:hover { background: #e5c158; }
+    button:disabled { background: #404040; color: #737373; cursor: not-allowed; }
+    .status { text-align: center; font-size: 12px; margin-top: 12px; font-weight: 500; height: 14px; }
+    .status.success { color: #10b981; }
+    .status.error { color: #ef4444; }
+  </style>
+</head>
+<body>
+  <h2>Y.AI Knowledge Brain</h2>
+  <p>Capture this context to your local graph.</p>
+
+  <div class="card">
+    <div class="meta-label">Title</div>
+    <div class="meta-value" id="page-title">Loading...</div>
+    <div class="meta-label" style="margin-top: 8px;">URL</div>
+    <div class="meta-value" id="page-url" style="margin-bottom: 0;">Loading...</div>
+  </div>
+
+  <button id="record-btn">Record to Knowledge Base</button>
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

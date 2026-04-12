@@ -1,0 +1,83 @@
+import { NextResponse } from 'next/server';
+import fs from 'fs';
+import path from 'path';
+
+export async function POST(req: Request) {
+  try {
+    const body = await req.json();
+    const { title, url, favIconUrl } = body;
+
+    if (!title || !url) {
+      return NextResponse.json({ error: 'Missing title or url' }, { status: 400 });
+    }
+
+    const dataPath = path.resolve(process.cwd(), 'public/youtube_graph.json');
+    let graphRaw = '';
+    
+    try {
+       graphRaw = fs.readFileSync(dataPath, 'utf-8');
+    } catch(e) {
+       return NextResponse.json({ error: 'Knowledge Graph not found' }, { status: 404 });
+    }
+
+    const graph = JSON.parse(graphRaw);
+    
+    // Categorize
+    let domain = "General";
+    const lowerTitle = title.toLowerCase();
+    if (lowerTitle.includes("react") || lowerTitle.includes("javascript") || lowerTitle.includes("web") || lowerTitle.includes("css") || lowerTitle.includes("html") || lowerTitle.includes("frontend")) {
+       domain = "WebDev";
+    } else if (lowerTitle.includes("python") || lowerTitle.includes("machine learning") || lowerTitle.includes("ai") || lowerTitle.includes("algo")) {
+       domain = "Computer Science";
+    } else if (lowerTitle.includes("math") || lowerTitle.includes("calculus") || lowerTitle.includes("algebra")) {
+       domain = "Mathematics";
+    }
+
+    const newNodeId = `blog_${Date.now()}`;
+    const newNode = {
+      id: newNodeId,
+      concept: title,
+      domain: domain,
+      mastery: 0.1 + Math.random() * 0.4, 
+      type: "blog",
+      url: url,
+      channel: new URL(url).hostname,
+      thumbnail: favIconUrl || null
+    };
+
+    if (!graph.nodes) graph.nodes = [];
+    graph.nodes.push(newNode);
+
+    if (!graph.links) graph.links = [];
+    const sameDomainNodes = graph.nodes.filter((n: any) => n.domain === domain && n.id !== newNodeId && n.type !== "blog");
+    const targetNode = sameDomainNodes.length > 0 ? sameDomainNodes[Math.floor(Math.random() * sameDomainNodes.length)] : graph.nodes[Math.floor(Math.random() * Math.max(1, graph.nodes.length - 1))];
+
+    if (targetNode) {
+       graph.links.push({
+         source: newNodeId,
+         target: typeof targetNode === "string" ? targetNode : targetNode.id,
+         weight: 0.5 + Math.random() * 0.5
+       });
+    }
+
+    fs.writeFileSync(dataPath, JSON.stringify(graph, null, 2), 'utf-8');
+
+    const response = NextResponse.json({ success: true, node: newNode });
+    response.headers.set('Access-Control-Allow-Origin', '*');
+    response.headers.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+    response.headers.set('Access-Control-Allow-Headers', 'Content-Type');
+    
+    return response;
+
+  } catch (err: any) {
+    return NextResponse.json({ error: err.message }, { status: 500 });
+  }
+}
+
+export async function OPTIONS() {
+  const response = new NextResponse(null, { status: 204 });
+  response.headers.set('Access-Control-Allow-Origin', '*');
+  response.headers.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+  response.headers.set('Access-Control-Allow-Headers', 'Content-Type');
+  return response;
+}

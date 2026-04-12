@@ -8,7 +8,7 @@ interface GraphNode {
   domain?: string;
   group?: string;
   mastery?: number;
-  type?: "topic" | "video";
+  type?: "topic" | "video" | "blog";
   val?: number;
   url?: string;
   thumbnail?: string;
@@ -498,7 +498,7 @@ export default function KnowledgeBrainPage() {
                     textDecoration: "underline",
                   }}
                 >
-                  Open YouTube Video
+                  {selectedNode.type === "blog" ? "Open Web Article ↗" : "Open YouTube Video ↗"}
                 </a>
               )}
             </div>
