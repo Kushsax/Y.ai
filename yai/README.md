@@ -2,6 +2,10 @@
 
 > Explainable AI SDK + Platform
 
+## Documentation
+
+- Full SDK + project runbook: `SDK_DOCUMENTATION.md`
+
 Every prediction from any model must answer:
 
 1. **What happened?** — prediction result with confidence
