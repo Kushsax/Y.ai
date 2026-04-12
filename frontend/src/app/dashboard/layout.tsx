@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 
@@ -82,6 +82,11 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   const pathname = usePathname();
   const router = useRouter();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isInstructor, setIsInstructor] = useState(false);
+
+  useEffect(() => {
+    setIsInstructor(localStorage.getItem("y_ai_role") === "instructor");
+  }, []);
 
   const handleLogout = async () => {
     try {
@@ -125,22 +130,16 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <nav style={{ display: "flex", gap: "24px", alignItems: "center" }}>
           
           {/* Desktop Domains */}
-          <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
-            {Object.entries(DOMAINS).map(([domain, items]) => (
-              <NavDropdown key={domain} title={domain} items={items} pathname={pathname} />
-            ))}
-            
-            <Link href="/instructor/cohort" style={{
-              fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-              backgroundColor: "var(--accent-gold)", color: "var(--bg-primary)",
-              padding: "8px 24px", textDecoration: "none", fontWeight: 700,
-              transition: "all 0.2s ease", marginLeft: "16px", borderRadius: "2px"
-            }}>
-              INSTRUCTOR
-            </Link>
-          </div>
+          {!isInstructor && (
+            <div className="desktop-only" style={{ display: "flex", gap: "24px", alignItems: "center" }}>
+              {Object.entries(DOMAINS).map(([domain, items]) => (
+                <NavDropdown key={domain} title={domain} items={items} pathname={pathname} />
+              ))}
+            </div>
+          )}
 
           {/* Mobile Dropdown */}
+          {!isInstructor && (
           <div className="mobile-only" style={{ position: "relative" }}>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -189,20 +188,10 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                     })}
                   </div>
                 ))}
-                
-                <Link
-                  href="/instructor/cohort"
-                  onClick={() => setMobileMenuOpen(false)}
-                  style={{
-                    fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",
-                    color: "var(--accent-gold)", padding: "16px 20px", textDecoration: "none", fontWeight: 700
-                  }}
-                >
-                  INSTRUCTOR
-                </Link>
               </div>
             )}
           </div>
+          )}
 
           <button onClick={handleLogout} style={{
             fontFamily: "var(--font-sans)", fontSize: "0.6875rem", letterSpacing: "0.15em",

@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { yaiApi } from "@/lib/yai-api";
+import { InstructorDashboard } from "@/components/InstructorDashboard";
 import type { ExplanationResult, PredictionResult, ActionRecommendation, CounterfactualResult } from "@/lib/yai-api";
 
 interface LocalMetrics {
@@ -44,6 +45,13 @@ export default function DashboardPage() {
   const [counterfactuals, setCFs] = useState<CounterfactualResult | null>(null);
   const [yaiError, setYaiError] = useState(false);
 
+  useEffect(() => {
+    const role = localStorage.getItem("y_ai_role");
+    if (role === "instructor") {
+      setAudience("instructor");
+    }
+  }, []);
+
   // Load local metrics (existing pipeline)
   useEffect(() => {
     const checkPipelineStatus = async () => {
@@ -84,6 +92,10 @@ export default function DashboardPage() {
     }).catch(() => setYaiError(true));
   }, []);
 
+  if (audience === "instructor") {
+    return <InstructorDashboard />;
+  }
+
   if (isAnalyzing) {
     return (
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", minHeight: "50vh", color: "var(--accent-gold)" }}>
@@ -109,27 +121,19 @@ export default function DashboardPage() {
   const sorted = Object.entries(effectiveShap).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
   const maxAbs = Math.max(...Object.values(effectiveShap).map(Math.abs));
 
-  const narration = audience === "learner"
-    ? `Your learning profile shows a highly diversified interest. However, your ${dominant_concept.toLowerCase()} might be causing friction. Exploring more structured content could help close gaps.`
-    : `Model: Causal-GBT | Confidence: ${(effectiveTrust?.fidelity ?? trust_score * 100).toFixed(0)}% | Stability: ${(effectiveTrust?.stability ?? stability_score).toFixed(2)}\nDominant concept: ${dominant_concept} (SHAP Max)\nTop features: ${sorted.slice(0,3).map(([k,v]) => `${k} (${v>0?'+':''}${v.toFixed(3)})`).join(", ")}\nTrust Score: ${(effectiveTrust?.score ?? trust_score).toFixed(2)} (${effectiveTrust?.label ?? 'High'})`;
+  const narration = `Your learning profile shows a highly diversified interest. However, your ${dominant_concept.toLowerCase()} might be causing friction. Exploring more structured content could help close gaps.`;
 
   return (
     <div className="animate-in">
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "24px" }}>
         <div>
-          <h1>Dashboard</h1>
+          <h1>Student Dashboard</h1>
           <p style={{ fontSize: "0.875rem" }}>Learner prediction with explainable AI insights {yaiData && <span style={{ color: "var(--accent-gold)", fontSize: "0.6875rem", marginLeft: "8px" }}>● YAI SDK LIVE</span>}</p>
-        </div>
-        <div className="audience-toggle">
-          <button className={audience === "learner" ? "active" : ""} onClick={() => setAudience("learner")}>👤 Learner</button>
-          <button className={audience === "instructor" ? "active" : ""} onClick={() => setAudience("instructor")}>🎓 Instructor</button>
         </div>
       </div>
 
-      {/* Stats Row */}
       <div className="card-grid" style={{ marginBottom: "20px" }}>
         {[
-          { value: `${(effectiveRisk * 100).toFixed(0)}%`, label: "Friction Risk", color: "var(--risk-high)" },
           { value: (effectiveTrust?.score ?? trust_score).toFixed(2), label: "Trust Score", color: "var(--trust-high)" },
           { value: (effectiveTrust?.stability ?? stability_score).toFixed(2), label: "Stability", color: "var(--text-primary)" },
           { value: features.topics_mastered?.toString() || "0", label: "Topics Mastered", color: "var(--accent-learner)" },
@@ -142,107 +146,120 @@ export default function DashboardPage() {
       </div>
 
       <div className="responsive-two-col">
-        {/* XAI Card */}
-        <div className="card">
-          <div className="card-header">
-            <div>
-              <div className="card-title">Prediction & Explanation</div>
-              <div className="card-subtitle">Feature-level SHAP analysis {yaiData && "(via YAI SDK)"}</div>
-            </div>
-            <RiskBadge risk={effectiveRisk} />
-          </div>
-
-          {/* Narration */}
-          <div style={{ display: "flex", flexDirection: "column", gap: "12px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)", padding: "16px", marginBottom: "20px", borderLeft: `3px solid ${audience === "learner" ? "var(--accent-learner)" : "var(--accent-instructor)"}` }}>
-            <p style={{ fontSize: "0.875rem", lineHeight: 1.7, whiteSpace: "pre-line", color: "var(--text-secondary)" }}>{narration}</p>
-          </div>
-
-          {/* SHAP Waterfall */}
-          <div className="shap-bar-container">
-            {sorted.slice(0, 8).map(([feat, val]) => (
-              <SHAPBar key={feat} feature={feat} value={val} maxAbs={maxAbs} />
-            ))}
-          </div>
-        </div>
-
-        {/* Right Column */}
-        <div className="card">
-          <div className="card-header">
-            <div>
-              <div className="card-title">Concept-Level Explanation</div>
-              <div className="card-subtitle">Aggregated feature → concept mapping</div>
-            </div>
-          </div>
-
-          <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            {Object.entries(concepts).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).map(([concept, score]) => (
-              <div key={concept} style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap", marginBottom: "8px" }}>
-                <span className="concept-label">{concept}</span>
-                <div style={{ flex: "1 1 120px", height: "8px", background: "var(--bg-tertiary)", borderRadius: "4px", overflow: "hidden" }}>
-                  <div style={{
-                    width: `${Math.abs(score) * 100}%`, height: "100%",
-                    background: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)",
-                    borderRadius: "4px", transition: "width 0.6s ease",
-                  }} />
+            {/* Left Column (Top 3 Videos Watched) */}
+            <div className="card" style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+              <div className="card-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+                <div>
+                  <div className="card-title">Top 3 Videos Watched</div>
+                  <div className="card-subtitle">Based on engagement</div>
                 </div>
-                <span className="text-mono" style={{ minWidth: "50px", textAlign: "right", color: score > 0 ? "var(--shap-positive)" : "var(--shap-negative)" }}>
-                  {score > 0 ? "+" : ""}{score.toFixed(3)}
-                </span>
+                <button className="badge" style={{ padding: "6px 16px", fontSize: "0.8125rem", background: "var(--accent-gold)", border: "1px solid var(--accent-gold)", color: "#000", cursor: "pointer", boxShadow: "0 2px 4px rgba(0,0,0,0.2)", boxSizing: "border-box" }}>
+                  Why?
+                </button>
               </div>
-            ))}
-          </div>
 
-          {/* Trust Score from YAI SDK */}
-          <div style={{ marginTop: "32px", padding: "20px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)" }}>
-            <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>Trust Score Breakdown</div>
-            <div className="responsive-three-col" style={{ gap: "16px" }}>
-              {[
-                { label: "Fidelity", value: effectiveTrust?.fidelity ?? trust_score },
-                { label: "Stability", value: effectiveTrust?.stability ?? stability_score },
-                { label: "Completeness", value: effectiveTrust?.completeness ?? 0.76 },
-              ].map((t) => (
-                <div key={t.label} style={{ textAlign: "center" }}>
-                  <div style={{ fontSize: "1.5rem", fontWeight: 800, color: t.value > 0.7 ? "var(--trust-high)" : "var(--trust-medium)" }}>{t.value.toFixed(2)}</div>
-                  <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", textTransform: "uppercase", letterSpacing: "0.05em" }}>{t.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Dynamic Recommendations (from YAI SDK — NOT hardcoded) */}
-          <div style={{ marginTop: "24px" }}>
-            <div style={{ fontWeight: 600, fontSize: "0.875rem", marginBottom: "12px" }}>
-              {recommendations.length > 0 ? "Model-Derived Recommendations" : "Counterfactual Actions"}
-              {recommendations.length > 0 && <span style={{ fontSize: "0.6875rem", color: "var(--accent-gold)", marginLeft: "8px" }}>DYNAMIC</span>}
-            </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-              {(recommendations.length > 0 ? recommendations.slice(0, 5) : [
-                { action: "Increase sessions to 6/week", estimatedImpact: 0.12, priority: 1, source: "shap", confidence: 0.8 },
-                { action: "Close 5 knowledge gaps", estimatedImpact: 0.08, priority: 2, source: "counterfactual", confidence: 0.85 },
-                { action: "Improve quiz score to 75+", estimatedImpact: 0.06, priority: 3, source: "shap", confidence: 0.7 },
-              ] as ActionRecommendation[]).map((rec) => (
-                <div key={rec.priority} style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px", background: "var(--bg-hover)", borderRadius: "var(--radius-md)", border: "1px solid var(--border-subtle)" }}>
-                  <span style={{
-                    width: "28px", height: "28px", borderRadius: "var(--radius-full)",
-                    background: "var(--accent-gold)", color: "var(--bg-primary)",
-                    display: "flex", alignItems: "center", justifyContent: "center",
-                    fontSize: "0.75rem", fontWeight: 700, flexShrink: 0,
-                  }}>
-                    {rec.priority}
-                  </span>
-                  <div style={{ flex: 1 }}>
-                    <span style={{ fontSize: "0.875rem" }}>{rec.action}</span>
-                    <div style={{ fontSize: "0.6875rem", color: "var(--text-tertiary)", marginTop: "2px" }}>
-                      {rec.source === "shap" ? "📊" : rec.source === "counterfactual" ? "🔄" : "🧬"} {rec.source} · {(rec.confidence * 100).toFixed(0)}% confidence
+              <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+                {[
+                  {
+                    id: 1,
+                    title: "Introduction to Thermodynamics",
+                    desc: "A comprehensive overview of heat, work, and temperature.",
+                    thumb: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80",
+                    watchTime: "2h 15m",
+                    url: "https://www.youtube.com/watch?v=8N1BxHgsoOw"
+                  },
+                  {
+                    id: 2,
+                    title: "Newton's Laws of Motion",
+                    desc: "Understanding classical mechanics and forces.",
+                    thumb: "https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?auto=format&fit=crop&w=300&q=80",
+                    watchTime: "1h 45m",
+                    url: "https://www.youtube.com/watch?v=ou97kXEMH0c"
+                  },
+                  {
+                    id: 3,
+                    title: "Fluid Mechanics Basics",
+                    desc: "Principles of fluids in motion and at rest.",
+                    thumb: "https://images.unsplash.com/photo-1541336032412-2048a678540d?auto=format&fit=crop&w=300&q=80",
+                    watchTime: "1h 20m",
+                    url: "https://www.youtube.com/watch?v=b5SqYoO4VXI"
+                  }
+                ].map((video, index) => (
+                  <a 
+                    key={video.id} 
+                    href={video.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    style={{ 
+                      display: "flex", 
+                      flexDirection: index === 0 ? "column" : "row",
+                      gap: "16px", 
+                      padding: "12px", 
+                      background: "var(--bg-secondary)", 
+                      borderRadius: "var(--radius-md)", 
+                      alignItems: index === 0 ? "stretch" : "center",
+                      textDecoration: "none",
+                      transition: "all 0.2s ease",
+                      cursor: "pointer"
+                    }}
+                    onMouseOver={(e) => {
+                      e.currentTarget.style.transform = "translateY(-4px)";
+                      e.currentTarget.style.boxShadow = "0 0 16px rgba(212, 175, 55, 0.4)";
+                      e.currentTarget.style.borderColor = "rgba(212, 175, 55, 0.5)";
+                      e.currentTarget.querySelector('h4')!.style.color = "var(--accent-gold)";
+                      e.currentTarget.querySelector('h4')!.style.textShadow = "0 0 8px rgba(212, 175, 55, 0.4)";
+                    }}
+                    onMouseOut={(e) => {
+                      e.currentTarget.style.transform = "translateY(0)";
+                      e.currentTarget.style.boxShadow = "none";
+                      e.currentTarget.style.borderColor = "transparent";
+                      e.currentTarget.querySelector('h4')!.style.color = "var(--text-primary)";
+                      e.currentTarget.querySelector('h4')!.style.textShadow = "none";
+                    }}
+                  >
+                    <img 
+                      src={video.thumb} 
+                      alt={video.title} 
+                      style={{ 
+                        width: index === 0 ? "100%" : "120px", 
+                        height: index === 0 ? "160px" : "80px", 
+                        borderRadius: "8px", 
+                        objectFit: "cover" 
+                      }} 
+                    />
+                    <div style={{ flex: 1, display: "flex", flexDirection: "column" }}>
+                      <h4 style={{ margin: 0, fontSize: index === 0 ? "1.1rem" : "0.875rem", fontWeight: 600, color: "var(--text-primary)", transition: "all 0.2s ease" }}>{video.title}</h4>
+                      <p style={{ margin: "4px 0", fontSize: index === 0 ? "0.875rem" : "0.75rem", color: "var(--text-secondary)" }}>{video.desc}</p>
+                      <span style={{ fontSize: "0.6875rem", color: "var(--accent-learner)", fontWeight: 500 }}>Watched: {video.watchTime}</span>
                     </div>
-                  </div>
-                  <span className="badge badge-risk-low">−{(rec.estimatedImpact * 100).toFixed(0)}% risk</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            {/* Right Column (XAI Card) */}
+            <div className="card">
+              <div className="card-header">
+                <div>
+                  <div className="card-title">Prediction & Explanation</div>
+                  <div className="card-subtitle">Feature-level SHAP analysis {yaiData && "(via YAI SDK)"}</div>
                 </div>
-              ))}
+                <RiskBadge risk={effectiveRisk} />
+              </div>
+
+              {/* Narration */}
+              <div style={{ display: "flex", flexDirection: "column", gap: "12px", background: "var(--bg-secondary)", borderRadius: "var(--radius-md)", padding: "16px", marginBottom: "20px", borderLeft: `3px solid var(--accent-learner)` }}>
+                <p style={{ fontSize: "0.875rem", lineHeight: 1.7, whiteSpace: "pre-line", color: "var(--text-secondary)" }}>{narration}</p>
+              </div>
+
+              {/* SHAP Waterfall */}
+              <div className="shap-bar-container">
+                {sorted.slice(0, 8).map(([feat, val]) => (
+                  <SHAPBar key={feat} feature={feat} value={val} maxAbs={maxAbs} />
+                ))}
+              </div>
             </div>
           </div>
-        </div>
-      </div>
     </div>
   );
 }

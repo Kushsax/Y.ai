@@ -3,9 +3,11 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import * as d3 from 'd3';
 import {
-  ZETTEL_NOTES, YOUTUBE_REFS, TAG_COLORS, SAMPLE_LEARNING_PATH,
+  ZETTEL_NOTES, YOUTUBE_REFS, TAG_COLORS,
   type ZettelNote, type YouTubeRef
 } from '@/lib/knowledgeData';
+
+const SAMPLE_LEARNING_PATH = ["Z001", "Z005", "Z010", "Z015"];
 
 // ── Types ────────────────────────────────────────────────────────────────────
 interface GraphNode extends d3.SimulationNodeDatum {
