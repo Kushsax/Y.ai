@@ -1,224 +1,121 @@
-# y.ai Platform
+# y.ai
 
-Comprehensive full-stack learning intelligence platform with personalized recommendations, knowledge graph exploration, adaptive engine insights, and explainable ML.
-
-This repository combines:
-- Frontend dashboards in Next.js (`frontend/`)
-- Authentication microservice in Node.js (`auth/`)
-- FastAPI backend APIs and async workers (`backend/`)
-- ML training and pipeline modules (`ml/` and `backend/app/ml_pipeline/`)
-- Data scraping and topic graph artifacts (`data-scraper/`)
-- Infra as code (`docker-compose.yml`, `k8s/`, `monitoring/`, `nginx/`)
-
-## 1. High-Level Architecture
-
-Core runtime topology:
-- `frontend` (Next.js): user UI for dashboard, recommendations, knowledge brain, topic ranking, adaptive engine, what-if, compare
-- `auth` (Node/Express): Google OAuth + YouTube data ingestion endpoints
-- `api` (FastAPI): model-serving and xAI endpoints
-- `worker` (Celery): background compute queues for SHAP/counterfactual/drift/retrain tasks
-- `postgres` + `timescale`: primary relational + telemetry/time-series stores
-- `redis`: cache and broker
-- `kafka` + `zookeeper`: event streaming backbone
-- `mlflow`: experiment/model tracking
-- `nginx`: reverse proxy ingress for frontend/api
-
-Defined in `docker-compose.yml` with production-oriented service wiring.
-
-## 2. Repository Map
-
-Top-level directories:
-- `auth/`: OAuth server, YouTube data aggregation, route/controller/service split
-- `backend/`: FastAPI app, routers, recsys, xai, workers, DB init scripts
-- `frontend/`: Next.js app router UI, dashboard pages, shared components, static JSON data files
-- `ml/`: standalone ML code and pipeline modules
-- `data-scraper/`: topic extraction/clustering assets and local MLflow runs
-- `k8s/`: Kubernetes manifests (namespace, secrets, deployments, statefulsets, ingress)
-- `monitoring/`: Prometheus + Grafana datasource/dashboard config
-- `nginx/`: proxy config and cert mount points
-
-Important files:
-- `docker-compose.yml`: local full-stack orchestration
-- `FINAL_CHECKLIST.md`: planned scope checklist
-- `FINAL_STATUS_CHECKLIST.md`: implemented status summary
-
-## 3. Frontend Architecture (`frontend/`)
-
-Tech stack:
-- Next.js app router
-- React client-heavy dashboards
-- Tailwind + custom inline style system
-
-Key pages:
-- `src/app/page.tsx`: landing page
-- `src/app/login/page.tsx`: login page
-- `src/app/dashboard/page.tsx`: primary dashboard
-- `src/app/dashboard/recommendations/page.tsx`: recommendation engine + xAI signal breakdown
-- `src/app/dashboard/knowledge-brain/page.tsx`: interactive graph canvas with filtering/search
-- `src/app/dashboard/adaptive-engine/page.tsx`: adaptive module metrics
-- `src/app/dashboard/ml-models/page.tsx`: model registry and performance cards
-- `src/app/dashboard/topic-ranking/page.tsx`: topic ranking and weighting views
-
-Frontend data files:
-- `public/youtube_graph.json`
-- `public/youtube_recommendations.json`
-- `public/dashboard_metrics.json`
-- `public/adaptive_engine_data.json`
-- `public/ml_models_overview.json`
-- `public/topic_ranking_results.json`
-
-## 4. Auth Service (`auth/`)
-
-Node.js + Express service structure:
-- `server.js`: service bootstrap
-- `routes/authRoutes.js`, `routes/youtubeRoutes.js`
-- `controllers/authController.js`, `controllers/youtubeController.js`
-- `services/youtubeService.js`
-
-Primary responsibility:
-- Google OAuth login flow
-- YouTube account data retrieval
-- Serialization to local data artifacts (for downstream ML pipelines)
-
-Primary data artifact:
-- `auth/youtube_all_data.json`
-
-## 5. Backend API (`backend/`)
-
-FastAPI code layout:
-- `app/main.py`: app startup and route mounting
-- `app/routers/`: endpoint modules
-  - `health.py`, `predict.py`, `recommend.py`, `explain.py`, `feedback.py`, `knowledge.py`, `whatif.py`
-- `app/core/`: config/security primitives
-- `app/recsys/engine.py`: recommendation logic
-- `app/xai/`: explainability modules
-  - `causal.py`
-  - `shap_engine.py`
-  - `counterfactual.py`
-- `app/workers/`: Celery app and task definitions
-
-DB initialization:
-- `backend/db/init.sql`
-- `backend/db/timescale_init.sql`
-
-## 6. ML and Data Science Flow
-
-### 6.1 Ingestion and Processing
-- Source: `auth/youtube_all_data.json`
-- Pipeline scripts parse watch metadata and derive educational-topic signals
-- Topic clustering and graph build outputs are exported for frontend consumption
-
-### 6.2 Model Families Present in Repo
-
-From integrated docs/checklists and code modules, current model ecosystem includes:
-- Educational classifier (`ml/edu_classifier.joblib`)
-- Recommendation pipeline scoring models
-- Dropout and burnout classifiers (Gradient Boosting and baseline comparisons)
-- SHAP explainers for feature attribution
-- Counterfactual generation logic
-- Topic ranking and adaptive engine artifacts under backend pipeline outputs
-
-### 6.3 Adaptive Engine Pipeline
-
-Pipeline stages reflected across `backend/app/adaptive_engine/`:
-- Graph embeddings
-- Difficulty estimation
-- Mastery modeling
-- Mastery propagation
-- Recommendation generation
-
-Typical outputs include:
-- difficulty scores
-- graph metrics
-- embedding artifacts
-- recommendation JSON exports for dashboard rendering
-
-### 6.4 Explainability
-
-xAI surfaces include:
-- feature attribution bars and weighted signal decomposition on recommendations
-- causal reasoning stubs/implementations in xAI module
-- counterfactual scenario support for what-if pages
-
-## 7. Infra and Deployment
-
-### 7.1 Docker Compose
-
-`docker-compose.yml` defines:
-- nginx, frontend, auth, api
-- worker, flower
-- redis, kafka, zookeeper
-- postgres (pgvector), timescale
-
-### 7.2 Kubernetes
-
-Manifests in `k8s/`:
-- `namespace.yaml`
-- `secrets.yaml`
-- `deployments.yaml`
-- `statefulsets.yaml`
-- `nginx-ingress.yaml`
-
-### 7.3 Monitoring
-
-`monitoring/` provides:
-- `prometheus.yml`
-- Grafana provisioning files and model health dashboard JSON
-
-## 8. Local Development Setup
-
-Prerequisites:
-- Node.js 18+
-- Python 3.10+ (project currently runs in local virtual env in your workspace)
-- pnpm/npm
-- Docker Desktop (for compose path)
-
-### Quick start (frontend + auth only)
-1. `cd auth`
-2. `pnpm install`
-3. `pnpm start`
-4. In another terminal: `cd frontend`
-5. `pnpm install`
-6. `pnpm dev`
-
-### Full stack (compose)
-1. Create root `.env` with required secrets
-2. `docker-compose up --build`
-
-## 9. Current Product Surfaces
-
-User-facing modules currently present:
-- Landing + Login
-- Dashboard metrics
-- Recommendations with multi-signal xAI breakdown
-- Knowledge Brain graph exploration
-- ML Models registry page
-- Adaptive Engine summary
-- Topic ranking and comparative panels
-
-## 10. Data and Artifact Paths
-
-Important paths to know:
-- Auth raw data: `auth/youtube_all_data.json`
-- Frontend graph data: `frontend/public/youtube_graph.json`
-- Frontend recommendation data: `frontend/public/youtube_recommendations.json`
-- Adaptive data: `frontend/public/adaptive_engine_data.json`
-- Model overview: `frontend/public/ml_models_overview.json`
-
-## 11. Notes and Status
-
-Project tracking files:
-- `FINAL_CHECKLIST.md`
-- `FINAL_STATUS_CHECKLIST.md`
-- `ML_PIPELINE_TRACKER.md`
-
-These files show both implemented and pending work items. The repository contains both production-style infra and active experimental ML workflows.
-
-## 12. Security and Compliance
-
-- OAuth and API keys should be provided only through env variables and secret stores.
-- Do not commit real credentials.
-- Review data handling against YouTube API Terms and your local privacy requirements before production use.
+*Platform: Explainable AI Learning Intelligence*
+*Duration: 4 min 45s*
 
 ---
 
+## Opening (15 seconds)
+
+Today we're demonstrating **y.ai** — a learning intelligence platform where every prediction is explainable, every explanation is interactive, and every insight maps to a concrete action. We don't just build models. We make their decisions **understandable, trustworthy, and actionable**.
+
+---
+
+## 1. Platform Overview (30 seconds)
+
+The system ingests a learner's real YouTube data via OAuth, classifies educational content, clusters topics via BERTopic, and builds a knowledge graph with Node2Vec embeddings. A GRU sequence model tracks mastery over time. A two-stage SentenceTransformer retriever and decomposable re-ranker generates recommendations. All of this feeds into nine prediction pipelines — but the point of this demo is what happens **after** the prediction.
+
+---
+
+## 2. Prediction Layer — Nine Model Families (45 seconds)
+
+We run **nine prediction pipelines**, all implemented:
+
+**Models 1 & 2 — Dropout Risk and Burnout Detection.** Both are Gradient Boosting Classifiers with Logistic Regression baselines. Dropout uses eleven session and engagement features — days since last session, active days, watch time trends, completion rates, skip rate, quiz accuracy. Burnout uses eight fatigue features — study time, session duration, late-night activity, consecutive intensity days, retry increases. Both output calibrated probabilities, class-balanced, evaluated on AUC-ROC and Precision-Recall.
+
+**Model 3 — Momentum Score.** Gradient Boosting Regressor on eight velocity features: study streak, weekly hours, watch time growth, topic progression, mastery growth, completion rate.
+
+**Model 4 — Knowledge Mastery.** Three architectures: a Gradient Boosting Classifier baseline on seven features, plus a PyTorch GRU — two-layer, 128 hidden units, 66-dimensional input (graph embedding + difficulty + watch signal), trained with user-level split to prevent leakage.
+
+**Model 5 — Next Best Concept.** Knowledge graph with ZPD-aware scoring plus a parallel EASE collaborative filtering model that generates "because you studied X" explanations.
+
+**Model 6 — Knowledge Gap Detection.** Rule-based + ML hybrid. Gaps feed into the causal DAG as `knowledge_gap_count`, one of the highest-impact dropout features.
+
+**Models 7 & 8 — Topic and Video Ranking.** LambdaMART on six features with NDCG@10 evaluation, plus a two-stage SentenceTransformer retrieval and 5-signal decomposable re-ranker.
+
+**Model 9 — Content Difficulty.** Semantic complexity from embedding distance to cluster centroid, combined with structural difficulty from graph metrics.
+
+All outputs are continuous scores, not binary labels — essential for the SHAP decomposition that follows.
+
+---
+
+## 3. SHAP — Faithful Feature Attribution (45 seconds)
+
+We use **TreeExplainer**, which exploits the exact tree structure of our Gradient Boosting models. Unlike LIME, which approximates with perturbed samples, TreeExplainer computes **exact Shapley values** by traversing decision paths.
+
+For each prediction we generate a **base value** (the model's average output), **per-feature SHAP values** (how each input pushes prediction above or below baseline), and **ranked impacts** by absolute magnitude.
+
+Three explanation levels:
+1. **Prediction-level**: "Your dropout probability is 0.73 — here's how we got there from the baseline of 0.42."
+2. **Feature-level**: "`days_since_last_session` contributed +0.18, `quiz_accuracy` contributed −0.09."
+3. **Concept-level**: We group related features — fatigue signals versus engagement signals — and sum SHAP values to show which *behavior category* drives the prediction.
+
+The key property: base value plus all SHAP values **exactly equals** the prediction. No approximation gap. The explanation *is* the prediction, decomposed.
+
+---
+
+## 4. DoWhy — From Correlation to Causation (45 seconds)
+
+SHAP shows what contributed, but contribution isn't causation. A feature might correlate with the true cause without actually influencing the outcome. That's why we layer **DoWhy** on top.
+
+We define a **causal DAG** encoding domain assumptions: content diversity → study consistency → topics mastered → knowledge gaps → dropout risk. Using the **backdoor criterion**, DoWhy identifies confounders and fits a linear regression estimator to compute the **Average Treatment Effect** with p-value testing.
+
+What this adds beyond SHAP:
+- **Causal magnitude**: "Increasing study consistency by 1 SD *causes* a 0.12 reduction in dropout risk."
+- **Spurious signal filtering**: High SHAP but non-significant causal effect → it's a correlate, not a cause. We deprioritize it.
+- **Intervention validity**: Before recommending an action, we verify that the feature has a real causal pathway to the outcome.
+
+---
+
+## 5. DiCE — What Needs to Change (40 seconds)
+
+SHAP explains why. DoWhy validates causality. **DiCE** answers what the learner actually cares about: **"What do I change to reduce my risk?"**
+
+We wrap a RandomForestRegressor in DiCE's genetic search to find **minimal feature changes** that move the prediction into a target range. Each counterfactual is **verified** by feeding it back through the model.
+
+Example: burnout probability of 0.82 generates three diverse counterfactuals:
+1. Reduce late-night activity from 0.6 to 0.25 and intensity days from 7 to 3 → burnout drops to 0.35
+2. Reduce daily study time from 8.5h to 5h → burnout drops to 0.41
+3. Reduce max session from 180 to 90 minutes → burnout drops to 0.38
+
+Multiple paths give the learner **agency** — "I can't reduce study time, but I can stop studying at 2 AM."
+
+---
+
+## 6. Integrated Pipeline & What-If (30 seconds)
+
+These three form a **verification chain**:
+1. SHAP identifies what matters in the model
+2. DoWhy validates which of those have genuine causal pathways
+3. DiCE generates actions for causally validated features
+
+A feature high in SHAP, significant in DoWhy, and present in DiCE counterfactuals is a **triple-confirmed** intervention target. This prevents the most dangerous XAI failure: recommending changes that look good in the model but don't work in reality.
+
+The frontend provides **live What-If interaction** — modify any feature, the model recomputes, SHAP recalculates, explanations update side-by-side. Async computation runs on Celery workers so recalculations don't block the API.
+
+---
+
+## 7. Stability, Actions & Closing (25 seconds)
+
+We track explanation **stability** — monitoring top contributing features across sessions, measuring SHAP fluctuations under perturbation, and checking cross-model agreement between Gradient Boosting and Logistic Regression.
+
+Every explanation ends with a **prioritized action** derived from counterfactual analysis, filtered through causal validation: "Spacing your study sessions more evenly reduces burnout probability by 0.18 (±0.03)." Actions are personalized, quantified, and causally grounded.
+
+**In summary**: y.ai doesn't just predict risk. It decomposes predictions through exact SHAP, validates causality through DoWhy, generates counterfactual guidance through DiCE, supports interactive exploration, and delivers actions that close the loop between prediction and intervention.
+
+---
+
+*Total: 4 min 45s*
+
+| Section | Time | Focus |
+|---|---|---|
+| Opening | 15s | Thesis |
+| Platform Overview | 30s | Infrastructure, compressed |
+| **Prediction Layer** | **45s** | **All 9 model families** |
+| **SHAP** | **45s** | **TreeExplainer, faithfulness, 3 levels** |
+| **DoWhy** | **45s** | **Causal DAG, backdoor criterion** |
+| **DiCE** | **40s** | **Counterfactuals, diversity, examples** |
+| **Integrated + What-If** | **30s** | **Triple-confirmation + live interaction** |
+| **Stability + Actions + Close** | **25s** | **Tracking, actions, summary** |
+
+**XAI focus: ~3 min 25s of 4 min 45s (~72%)**
