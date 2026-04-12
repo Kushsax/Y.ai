@@ -1,17 +1,21 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import KnowledgeGraph from "./KnowledgeGraph";
+import dynamic from "next/dynamic";
+
+const KnowledgeGraph = dynamic(() => import("./KnowledgeGraph"), { 
+  ssr: false, 
+  loading: () => <div style={{width: '100%', height: '100%', background: '#060609', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#d4af37'}}>Initializing Knowledge Graph...</div> 
+});
 
 export function InstructorDashboard() {
   const [selectedStudent, setSelectedStudent] = useState<string | null>(null);
 
   const students = [
-    { id: "S101", name: "Alex Chen", risk: 0.1, completion: 80, trust: 0.95, status: "low" },
-    { id: "S102", name: "Jordan Smith", risk: 0.45, completion: 55, trust: 0.88, status: "medium" },
-    { id: "S103", name: "Taylor Doe", risk: 0.85, completion: 20, trust: 0.76, status: "high" },
-    { id: "S104", name: "Morgan Davis", risk: 0.05, completion: 95, trust: 0.98, status: "low" },
-    { id: "S105", name: "Riley Lee", risk: 0.65, completion: 40, trust: 0.82, status: "medium" },
+      { id: "S101", name: "Satyam Pandey", risk: 0.1, completion: 80, trust: 0.95, status: "low" },
+      { id: "S102", name: "Shiven Shetty", risk: 0.45, completion: 55, trust: 0.88, status: "medium" },
+      { id: "S103", name: "Kushagra Saxena", risk: 0.85, completion: 20, trust: 0.76, status: "high" },
+      { id: "S104", name: "Ayush Shukla", risk: 0.05, completion: 95, trust: 0.98, status: "low" },
   ];
 
   return (
@@ -161,12 +165,11 @@ export function InstructorDashboard() {
                 <h3 style={{ fontSize: "0.875rem", color: "var(--text-primary)", marginBottom: "16px", textTransform: "uppercase", letterSpacing: "0.1em" }}>
                   Knowledge Graph Snapshot
                 </h3>
-                <div style={{ height: "300px", background: "rgba(0,0,0,0.5)", borderRadius: "12px", overflow: "hidden", position: "relative", border: "1px solid rgba(255,255,255,0.05)" }}>
-                  {/* Reuse the KnowledgeGraph logic but as a localized visual context */}
-                  <div style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)" }}>
+                <div style={{ height: "450px", background: "#060609", borderRadius: "12px", overflow: "hidden", position: "relative", border: "1px solid rgba(212,175,55,0.15)" }}>
+                  <div style={{ position: "absolute", inset: 0, width: "100%", height: "100%", background: "#060609" }}>
                     <KnowledgeGraph />
                   </div>
-                  <div style={{ position: "absolute", bottom: "16px", right: "16px", fontSize: "0.75rem", opacity: 0.5, letterSpacing: "0.1em" }}>
+                  <div style={{ position: "absolute", bottom: "16px", right: "16px", fontSize: "0.75rem", opacity: 0.5, letterSpacing: "0.1em", color: "#d4af37", zIndex: 10, pointerEvents: "none" }}>
                     LIVE ZETTELKASTEN MAPPING
                   </div>
                 </div>

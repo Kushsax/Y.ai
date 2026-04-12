@@ -178,7 +178,7 @@ export default function KnowledgeGraph() {
       links.forEach(l => {
         const s = l.source as GraphNode;
         const e = l.target as GraphNode;
-        if (!s.x || !e.x) return;
+          if (s.x === undefined || s.y === undefined || e.x === undefined || e.y === undefined) return;
 
         const isLP = l.strength > 0.5;
         const isHovLink = hov && (hovNeighborIds.has(s.id) && hovNeighborIds.has(e.id));

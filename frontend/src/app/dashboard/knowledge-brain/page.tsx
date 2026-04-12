@@ -87,7 +87,7 @@ export default function KnowledgeBrainPage() {
 
     // Viewport / Camera Transform
     const transform = { x: 0, y: 0, k: 1 };
-    let isDraggingNode = null;
+    let isDraggingNode: any = null;
     let isPanning = false;
 
     // Mouse positions in world space
@@ -380,7 +380,7 @@ export default function KnowledgeBrainPage() {
       c.restore();
     }
 
-    let frame;
+    let frame: any;
     function animate() {
       tick();
       draw();
