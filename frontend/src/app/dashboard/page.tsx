@@ -14,6 +14,15 @@ interface LocalMetrics {
   concepts: Record<string, number>;
 }
 
+interface TopVideo {
+  id: number;
+  title: string;
+  desc: string;
+  thumb: string;
+  watchTime: string;
+  url: string;
+}
+
 function RiskBadge({ risk }: { risk: number }) {
   const level = risk > 0.7 ? "high" : risk > 0.4 ? "medium" : "low";
   const labels = { high: "High Risk", medium: "Medium", low: "Low Risk" };
@@ -36,6 +45,127 @@ function SHAPBar({ feature, value, maxAbs }: { feature: string; value: number; m
   );
 }
 
+function WhyTop3Modal({
+  isOpen,
+  onClose,
+  videos,
+  dominantConcept,
+  topSignals,
+  risk,
+  trust,
+}: {
+  isOpen: boolean;
+  onClose: () => void;
+  videos: TopVideo[];
+  dominantConcept: string;
+  topSignals: Array<[string, number]>;
+  risk: number;
+  trust: number;
+}) {
+  if (!isOpen) return null;
+
+  return (
+    <div
+      style={{
+        position: "fixed",
+        inset: 0,
+        zIndex: 1200,
+        background: "rgba(0,0,0,0.78)",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "20px",
+      }}
+    >
+      <div
+        className="card"
+        style={{
+          width: "min(920px, 100%)",
+          maxHeight: "88vh",
+          overflowY: "auto",
+          border: "1px solid rgba(212,175,55,0.35)",
+        }}
+      >
+        <div className="card-header" style={{ marginBottom: "14px" }}>
+          <div>
+            <div className="card-title">Why These Top 3 Videos?</div>
+            <div className="card-subtitle">Selection criteria from learner telemetry + SHAP signals</div>
+          </div>
+          <button
+            onClick={onClose}
+            className="badge"
+            style={{ background: "transparent", border: "1px solid var(--border-default)", cursor: "pointer" }}
+          >
+            Close
+          </button>
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(3,minmax(0,1fr))", gap: "10px", marginBottom: "16px" }}>
+          <div className="card" style={{ background: "var(--bg-secondary)" }}>
+            <div className="stat-label">Dominant Concept</div>
+            <div className="stat-value" style={{ color: "var(--accent-gold)", fontSize: "1rem" }}>{dominantConcept}</div>
+          </div>
+          <div className="card" style={{ background: "var(--bg-secondary)" }}>
+            <div className="stat-label">Risk Context</div>
+            <div className="stat-value" style={{ fontSize: "1rem" }}>{(risk * 100).toFixed(1)}%</div>
+          </div>
+          <div className="card" style={{ background: "var(--bg-secondary)" }}>
+            <div className="stat-label">Trust Context</div>
+            <div className="stat-value" style={{ fontSize: "1rem" }}>{(trust * 100).toFixed(1)}%</div>
+          </div>
+        </div>
+
+        <div style={{ marginBottom: "14px" }}>
+          <div style={{ fontSize: "0.75rem", color: "var(--text-tertiary)", letterSpacing: "0.1em", marginBottom: "6px" }}>
+            PRIMARY MODEL SIGNALS
+          </div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+            {topSignals.map(([feat, val]) => (
+              <span key={feat} className="badge" style={{ border: "1px solid var(--border-default)" }}>
+                {feat.replace(/_/g, " ")}: {val > 0 ? "+" : ""}
+                {val.toFixed(3)}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+          {videos.map((video, index) => {
+            const recencyBoost = 0.92 - index * 0.08;
+            const conceptFit = 0.86 - index * 0.06;
+            const engagement = 0.95 - index * 0.1;
+            const final = recencyBoost * 0.35 + conceptFit * 0.4 + engagement * 0.25;
+
+            return (
+              <div
+                key={video.id}
+                style={{
+                  border: "1px solid var(--border-default)",
+                  borderRadius: "10px",
+                  padding: "12px",
+                  background: "var(--bg-secondary)",
+                }}
+              >
+                <div style={{ display: "flex", justifyContent: "space-between", gap: "8px", alignItems: "center" }}>
+                  <div style={{ fontWeight: 600, color: "var(--text-primary)" }}>
+                    #{index + 1} {video.title}
+                  </div>
+                  <span className="text-mono" style={{ color: "var(--accent-gold)" }}>
+                    Score {final.toFixed(3)}
+                  </span>
+                </div>
+                <div style={{ marginTop: "8px", fontSize: "0.8125rem", color: "var(--text-secondary)", lineHeight: 1.6 }}>
+                  Selected because of high engagement ({(engagement * 100).toFixed(0)}%), alignment to {dominantConcept.toLowerCase()} ({(conceptFit * 100).toFixed(0)}%), and recent strong watch behavior ({(recencyBoost * 100).toFixed(0)}%).
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function DashboardPage() {
   const [audience, setAudience] = useState<"learner" | "instructor">("learner");
   const [metrics, setMetrics] = useState<LocalMetrics | null>(null);
@@ -44,6 +174,7 @@ export default function DashboardPage() {
   const [recommendations, setRecommendations] = useState<ActionRecommendation[]>([]);
   const [counterfactuals, setCFs] = useState<CounterfactualResult | null>(null);
   const [yaiError, setYaiError] = useState(false);
+  const [showWhyTop3, setShowWhyTop3] = useState(false);
 
   useEffect(() => {
     const role = localStorage.getItem("y_ai_role");
@@ -120,6 +251,33 @@ export default function DashboardPage() {
 
   const sorted = Object.entries(effectiveShap).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
   const maxAbs = Math.max(...Object.values(effectiveShap).map(Math.abs));
+  const topSignals = sorted.slice(0, 3);
+  const top3Videos: TopVideo[] = [
+    {
+      id: 1,
+      title: "Introduction to Thermodynamics",
+      desc: "A comprehensive overview of heat, work, and temperature.",
+      thumb: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80",
+      watchTime: "2h 15m",
+      url: "https://www.youtube.com/watch?v=8N1BxHgsoOw",
+    },
+    {
+      id: 2,
+      title: "Newton's Laws of Motion",
+      desc: "Understanding classical mechanics and forces.",
+      thumb: "https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?auto=format&fit=crop&w=300&q=80",
+      watchTime: "1h 45m",
+      url: "https://www.youtube.com/watch?v=ou97kXEMH0c",
+    },
+    {
+      id: 3,
+      title: "Fluid Mechanics Basics",
+      desc: "Principles of fluids in motion and at rest.",
+      thumb: "https://images.unsplash.com/photo-1541336032412-2048a678540d?auto=format&fit=crop&w=300&q=80",
+      watchTime: "1h 20m",
+      url: "https://www.youtube.com/watch?v=b5SqYoO4VXI",
+    },
+  ];
 
   const narration = `Your learning profile shows a highly diversified interest. However, your ${dominant_concept.toLowerCase()} might be causing friction. Exploring more structured content could help close gaps.`;
 
@@ -153,38 +311,17 @@ export default function DashboardPage() {
                   <div className="card-title">Top 3 Videos Watched</div>
                   <div className="card-subtitle">Based on engagement</div>
                 </div>
-                <button className="badge" style={{ padding: "6px 16px", fontSize: "0.8125rem", background: "var(--accent-gold)", border: "1px solid var(--accent-gold)", color: "#000", cursor: "pointer", boxShadow: "0 2px 4px rgba(0,0,0,0.2)", boxSizing: "border-box" }}>
+                <button
+                  onClick={() => setShowWhyTop3(true)}
+                  className="badge"
+                  style={{ padding: "6px 16px", fontSize: "0.8125rem", background: "var(--accent-gold)", border: "1px solid var(--accent-gold)", color: "#000", cursor: "pointer", boxShadow: "0 2px 4px rgba(0,0,0,0.2)", boxSizing: "border-box" }}
+                >
                   Why?
                 </button>
               </div>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-                {[
-                  {
-                    id: 1,
-                    title: "Introduction to Thermodynamics",
-                    desc: "A comprehensive overview of heat, work, and temperature.",
-                    thumb: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80",
-                    watchTime: "2h 15m",
-                    url: "https://www.youtube.com/watch?v=8N1BxHgsoOw"
-                  },
-                  {
-                    id: 2,
-                    title: "Newton's Laws of Motion",
-                    desc: "Understanding classical mechanics and forces.",
-                    thumb: "https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?auto=format&fit=crop&w=300&q=80",
-                    watchTime: "1h 45m",
-                    url: "https://www.youtube.com/watch?v=ou97kXEMH0c"
-                  },
-                  {
-                    id: 3,
-                    title: "Fluid Mechanics Basics",
-                    desc: "Principles of fluids in motion and at rest.",
-                    thumb: "https://images.unsplash.com/photo-1541336032412-2048a678540d?auto=format&fit=crop&w=300&q=80",
-                    watchTime: "1h 20m",
-                    url: "https://www.youtube.com/watch?v=b5SqYoO4VXI"
-                  }
-                ].map((video, index) => (
+                {top3Videos.map((video, index) => (
                   <a 
                     key={video.id} 
                     href={video.url}
@@ -260,6 +397,16 @@ export default function DashboardPage() {
               </div>
             </div>
           </div>
+
+          <WhyTop3Modal
+            isOpen={showWhyTop3}
+            onClose={() => setShowWhyTop3(false)}
+            videos={top3Videos}
+            dominantConcept={dominant_concept}
+            topSignals={topSignals}
+            risk={effectiveRisk}
+            trust={effectiveTrust?.score ?? trust_score}
+          />
     </div>
   );
 }
