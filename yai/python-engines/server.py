@@ -143,7 +143,7 @@ def predict(req: PredictRequest):
 def shap_explain(req: ShapRequest):
     inst = pd.DataFrame([req.instance]).reindex(columns=FEATURES).fillna(0)
     sv = shap_explainer.shap_values(inst)
-    bv = float(shap_explainer.expected_value)
+    bv = float(np.squeeze(shap_explainer.expected_value))
     impacts = {feat: round(float(val), 4) for feat, val in zip(FEATURES, sv[0])}
     sorted_impacts = dict(sorted(impacts.items(), key=lambda x: abs(x[1]), reverse=True))
     return {"base_value": bv, "shap_values": sorted_impacts, "prediction": round(bv + sum(impacts.values()), 4)}
@@ -170,9 +170,9 @@ def causal_effect(req: CausalRequest):
         result = model.estimate_effect(est, method_name="backdoor.linear_regression", test_significance=True)
         return {
             "treatment": req.treatment, "outcome": req.outcome,
-            "estimated_effect": round(float(result.value), 4),
+            "estimated_effect": round(float(np.squeeze(result.value)), 4),
             "p_value": round(float(result.test_stat_significance().get("p_value", 0.5)), 4),
-            "is_significant": abs(float(result.value)) > 0.05,
+            "is_significant": abs(float(np.squeeze(result.value))) > 0.05,
         }
     except Exception as e:
         logger.error(f"Causal analysis error: {e}")
