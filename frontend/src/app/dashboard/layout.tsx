@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
@@ -18,6 +18,7 @@ const DOMAINS = {
     { href: "/dashboard/attention", label: "ATTENTION" },
     { href: "/dashboard/timeline", label: "TIMELINE" },
     { href: "/dashboard/causal", label: "CAUSAL DAG" },
+    { href: "/dashboard/compare", label: "MULTI-MODEL" },
     { href: "/dashboard/whatif", label: "WHAT-IF" },
     { href: "/dashboard/feedback", label: "FEEDBACK" },
   ]
@@ -38,7 +39,7 @@ function NavDropdown({ title, items, pathname }: { title: string, items: {href: 
           fontWeight: items.some(i => i.href === pathname) ? 700 : 400
         }}
       >
-        {title} ▾
+        {title} â–¾
       </div>
       <div className="nav-dropdown-content" style={{
         position: "absolute",
@@ -104,7 +105,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         .nav-dropdown:hover .nav-dropdown-content { display: flex !important; }
         .nav-dropdown-content a:hover { background: var(--bg-hover); color: var(--text-primary) !important; }
       `}} />
-      {/* ─── AMS DERIVE STYLE HEADER ─── */}
+      {/* â”€â”€â”€ AMS DERIVE STYLE HEADER â”€â”€â”€ */}
       <header className="dashboard-header" style={{
         display: "flex",
         justifyContent: "space-between",
@@ -150,7 +151,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 cursor: "pointer", fontWeight: 600, display: "flex", alignItems: "center", gap: "8px"
               }}
             >
-              MENU {mobileMenuOpen ? "▲" : "▼"}
+              MENU {mobileMenuOpen ? "â–²" : "â–¼"}
             </button>
 
             {mobileMenuOpen && (
@@ -204,10 +205,11 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </nav>
       </header>
 
-      {/* ─── MAIN CONTENT ─── */}
+      {/* â”€â”€â”€ MAIN CONTENT â”€â”€â”€ */}
       <main className="dashboard-main" style={{ padding: "48px", maxWidth: "1600px", margin: "0 auto" }}>
         {children}
       </main>
     </div>
   );
 }
+
