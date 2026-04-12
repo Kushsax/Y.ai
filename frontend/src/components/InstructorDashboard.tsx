@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
 
@@ -41,6 +42,20 @@ export function InstructorDashboard() {
         <div style={{ display: "flex", gap: "24px", color: "rgba(255,255,255,0.6)", fontSize: "0.875rem" }}>
           <div>Active Students: <strong style={{ color: "#fff" }}>124</strong></div>
           <div>System Health: <strong style={{ color: "var(--accent-gold)" }}>Optimal</strong></div>
+          <Link
+            href="/dashboard/compare"
+            style={{
+              color: "var(--accent-gold)",
+              textDecoration: "none",
+              border: "1px solid rgba(212,175,55,0.45)",
+              padding: "6px 10px",
+              fontSize: "0.75rem",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+            }}
+          >
+            Compare Models
+          </Link>
         </div>
       </div>
 

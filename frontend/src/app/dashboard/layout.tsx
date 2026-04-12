@@ -18,7 +18,6 @@ const DOMAINS = {
     { href: "/dashboard/attention", label: "ATTENTION" },
     { href: "/dashboard/timeline", label: "TIMELINE" },
     { href: "/dashboard/causal", label: "CAUSAL DAG" },
-    { href: "/dashboard/compare", label: "MULTI-MODEL" },
     { href: "/dashboard/whatif", label: "WHAT-IF" },
     { href: "/dashboard/feedback", label: "FEEDBACK" },
   ]

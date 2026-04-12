@@ -44,7 +44,7 @@ CONCEPT_MAP = {
 }
 
 
-def compute_mock_prediction(features: LearnerFeatures) -> dict:
+def compute_mock_prediction(features: LearnerFeatures, model: str = "gbt") -> dict:
     """Compute a realistic prediction from features (no trained model required)."""
     f = features
     # Sigmoid-based risk score
@@ -57,6 +57,15 @@ def compute_mock_prediction(features: LearnerFeatures) -> dict:
         - 0.8 * f.peer_interaction_score
         + 1.0
     )
+
+    # Slight model-specific calibration so comparison views can surface disagreement.
+    model_bias = {
+        "gbt": 0.0,
+        "xgboost": 0.18,
+        "sklearn": -0.12,
+        "pytorch": 0.07,
+    }
+    risk_logit += model_bias.get(model, 0.0)
     dropout_risk = 1 / (1 + np.exp(-risk_logit))
 
     # Generate pseudo-SHAP values
@@ -80,6 +89,15 @@ def compute_mock_prediction(features: LearnerFeatures) -> dict:
         else:
             shap_values[feat] = round(w * (val - 0.5) * 2, 4)
 
+    # Model-specific SHAP scaling to mimic architectural differences.
+    shap_scale = {
+        "gbt": 1.0,
+        "xgboost": 1.08,
+        "sklearn": 0.82,
+        "pytorch": 1.18,
+    }.get(model, 1.0)
+    shap_values = {k: round(v * shap_scale, 4) for k, v in shap_values.items()}
+
     sorted_shap = sorted(shap_values.items(), key=lambda x: abs(x[1]), reverse=True)
     top_3 = [f[0] for f in sorted_shap[:3]]
 
@@ -97,7 +115,7 @@ def compute_mock_prediction(features: LearnerFeatures) -> dict:
             "engagement_forecast_7d": round(float(np.clip(1 - dropout_risk + 0.1, 0, 1)), 4),
         },
         "model_metadata": {
-            "model_name": "gbt_v1.0",
+            "model_name": f"{model}_v1.0",
             "confidence": round(abs(float(dropout_risk) - 0.5) * 2, 4),
         },
         "explanation": {
@@ -125,6 +143,6 @@ def compute_mock_prediction(features: LearnerFeatures) -> dict:
 
 @router.post("/")
 async def predict(request: PredictionRequest, user: dict = Depends(get_current_user)):
-    result = compute_mock_prediction(request.features)
+    result = compute_mock_prediction(request.features, request.model)
     result["learner_id"] = request.learner_id
     return result

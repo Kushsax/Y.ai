@@ -45,12 +45,13 @@ async def add_timing_header(request, call_next):
 
 
 # ─── Import and mount routers ───────────────────────────
-from app.routers import health, predict, explain, whatif, knowledge, feedback, recommend
+from app.routers import health, predict, explain, whatif, knowledge, feedback, recommend, compare
 
 app.include_router(health.router, tags=["System"])
 app.include_router(predict.router, prefix="/predict", tags=["Prediction"])
 app.include_router(explain.router, prefix="/explain", tags=["Explanation"])
 app.include_router(whatif.router, prefix="/whatif", tags=["What-If"])
+app.include_router(compare.router, prefix="/compare", tags=["Comparison"])
 app.include_router(knowledge.router, prefix="/knowledge", tags=["Knowledge Brain"])
 app.include_router(feedback.router, prefix="/feedback", tags=["Feedback"])
 app.include_router(recommend.router, prefix="/recommend", tags=["Recommendations"])
