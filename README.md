@@ -1,121 +1,96 @@
-# y.ai
+# YAI (Why AI) Explanable AI SDK
 
-*Platform: Explainable AI Learning Intelligence*
-*Duration: 4 min 45s*
-
----
-
-## Opening (15 seconds)
-
-Today we're demonstrating **y.ai** — a learning intelligence platform where every prediction is explainable, every explanation is interactive, and every insight maps to a concrete action. We don't just build models. We make their decisions **understandable, trustworthy, and actionable**.
+This document details the architectural topology, pipeline behavior, and explicit algorithms driving the **learnOS** platform and its embedded Explainable AI capability engine, **YAI (Why AI)**. 
 
 ---
 
-## 1. Platform Overview (30 seconds)
+##  System Architecture
 
-The system ingests a learner's real YouTube data via OAuth, classifies educational content, clusters topics via BERTopic, and builds a knowledge graph with Node2Vec embeddings. A GRU sequence model tracks mastery over time. A two-stage SentenceTransformer retriever and decomposable re-ranker generates recommendations. All of this feeds into nine prediction pipelines — but the point of this demo is what happens **after** the prediction.
+The platform operates across a meticulously decoupled monorepo architecture.
 
----
+### 1. The YAI Monorepo (`/yai`)
+Powered by Turborepo and `pnpm`, this holds the core XAI logic partitioned into granular micro-packages:
+- **`@yai/core`**: The overarching SDK facade handling the XAI Registry, state-management, and Trust Score calculations (Stability, Fidelity).
+- **`@yai/react`**: Provides React bindings (`useYAI` hook), prebuilt XAI user interfaces (`FeedbackWidget`, `ShapChart`, `AttentionViewer`), and `<T,>` generic-safe `.tsx` architectures.
+- **Engines**: Modules spanning `@yai/shap`, `@yai/counterfactual`, `@yai/causal`, `@yai/analytics`, and `@yai/visual`.
+- **Adapters**: Target-specific implementations (`@yai/adapters-sklearn`, `@yai/adapters-xgboost`, `@yai/adapters-pytorch`) that shape input data into universally explainable formats.
+- **Node.js Gateway API (`apps/api`)**: A Fastify Node.js server that translates browser-side TS SDK calls into internal analytics pipelines.
 
-## 2. Prediction Layer — Nine Model Families (45 seconds)
+### 2. Python Sidecar (`/yai/python-engines`)
+A low-latency FastAPI inference service configured via `uv` that exposes robust Python machine-learning libraries back to the TS ecosystem. Runs concurrently with the Next.js and API servers.
 
-We run **nine prediction pipelines**, all implemented:
+### 3. Next.js 15 App Router Frontend (`/frontend`)
+High-performance React frontend serving dynamic dashboards built with Server Actions and API routes. Key dashboard views include:
+- **/dashboard/recommendations**: EASE-style recommendations ranked securely by simulated logic. Houses the **"XAI Insight" Modal**, providing transparent logic jumps between MLflow pipeline runs, SHAP profiling, and final human-readable outputs.
+- **/dashboard/timeline**: Demonstrates **Concept Drift** tracking across sessions using Jaccard Similarity of the top-K salient features.
+- **/dashboard/attention**: An SVG-powered interactive viewer (inspired by BERTViz) allowing end-users to see exactly how query tokens mapped to response tokens using multi-head attention weights.
+- **/dashboard/whatif**: An implementation of Counterfactual prescriptive adjustment loops.
+- **/dashboard/causal**: Real-world causal graphs modeling variable interventions.
 
-**Models 1 & 2 — Dropout Risk and Burnout Detection.** Both are Gradient Boosting Classifiers with Logistic Regression baselines. Dropout uses eleven session and engagement features — days since last session, active days, watch time trends, completion rates, skip rate, quiz accuracy. Burnout uses eight fatigue features — study time, session duration, late-night activity, consecutive intensity days, retry increases. Both output calibrated probabilities, class-balanced, evaluated on AUC-ROC and Precision-Recall.
-
-**Model 3 — Momentum Score.** Gradient Boosting Regressor on eight velocity features: study streak, weekly hours, watch time growth, topic progression, mastery growth, completion rate.
-
-**Model 4 — Knowledge Mastery.** Three architectures: a Gradient Boosting Classifier baseline on seven features, plus a PyTorch GRU — two-layer, 128 hidden units, 66-dimensional input (graph embedding + difficulty + watch signal), trained with user-level split to prevent leakage.
-
-**Model 5 — Next Best Concept.** Knowledge graph with ZPD-aware scoring plus a parallel EASE collaborative filtering model that generates "because you studied X" explanations.
-
-**Model 6 — Knowledge Gap Detection.** Rule-based + ML hybrid. Gaps feed into the causal DAG as `knowledge_gap_count`, one of the highest-impact dropout features.
-
-**Models 7 & 8 — Topic and Video Ranking.** LambdaMART on six features with NDCG@10 evaluation, plus a two-stage SentenceTransformer retrieval and 5-signal decomposable re-ranker.
-
-**Model 9 — Content Difficulty.** Semantic complexity from embedding distance to cluster centroid, combined with structural difficulty from graph metrics.
-
-All outputs are continuous scores, not binary labels — essential for the SHAP decomposition that follows.
-
----
-
-## 3. SHAP — Faithful Feature Attribution (45 seconds)
-
-We use **TreeExplainer**, which exploits the exact tree structure of our Gradient Boosting models. Unlike LIME, which approximates with perturbed samples, TreeExplainer computes **exact Shapley values** by traversing decision paths.
-
-For each prediction we generate a **base value** (the model's average output), **per-feature SHAP values** (how each input pushes prediction above or below baseline), and **ranked impacts** by absolute magnitude.
-
-Three explanation levels:
-1. **Prediction-level**: "Your dropout probability is 0.73 — here's how we got there from the baseline of 0.42."
-2. **Feature-level**: "`days_since_last_session` contributed +0.18, `quiz_accuracy` contributed −0.09."
-3. **Concept-level**: We group related features — fatigue signals versus engagement signals — and sum SHAP values to show which *behavior category* drives the prediction.
-
-The key property: base value plus all SHAP values **exactly equals** the prediction. No approximation gap. The explanation *is* the prediction, decomposed.
+### 4. Data Extraction & Auth (`/auth` & `/data-scraper`)
+Handles secure OAuth extraction from the YouTube API, flattening varied user vectors (Playlists, Liked Videos, Subscriptions) into single raw JSON corpuses (`youtube_all_data.json`) for downstream processing.
 
 ---
 
-## 4. DoWhy — From Correlation to Causation (45 seconds)
+##  Machine Learning Models & Algorithms
 
-SHAP shows what contributed, but contribution isn't causation. A feature might correlate with the true cause without actually influencing the outcome. That's why we layer **DoWhy** on top.
+The platform enforces extreme AI transparency. All recommendations and metrics generated on the platform are backed by verifiable ML paradigms rather than opaque LLM generations.
 
-We define a **causal DAG** encoding domain assumptions: content diversity → study consistency → topics mastered → knowledge gaps → dropout risk. Using the **backdoor criterion**, DoWhy identifies confounders and fits a linear regression estimator to compute the **Average Treatment Effect** with p-value testing.
+### 1. Educational Content Classification Model
+- **Algorithm**: Logistic Regression mapped to a TF-IDF Vectorizer (n_grams=1,2).
+- **Preprocessing**: Hard-rejection heuristics utilizing regex constraints and YouTube Category ID blacklists (dropping music, gossip, or gaming automatically). 
+- **Platform Implementation**: Executed dynamically during recommendation hydration. Ensures that only purely academic/STEM data passes into the ranking engine.
 
-What this adds beyond SHAP:
-- **Causal magnitude**: "Increasing study consistency by 1 SD *causes* a 0.12 reduction in dropout risk."
-- **Spurious signal filtering**: High SHAP but non-significant causal effect → it's a correlate, not a cause. We deprioritize it.
-- **Intervention validity**: Before recommending an action, we verify that the feature has a real causal pathway to the outcome.
+### 2. Recommendation Ranker Engine
+- **Algorithm**: XGBoost-based point-wise ranking logic (or simulated via deterministic multidimensional feature scoring).
+- **Behavior**: Retrieves accepted educational nodes and sorts them. It applies multi-variable penalties and boosts via 5 distinct attributes:
+  - *Content Similarity* (40%)
+  - *Difficulty Fit* (20%)
+  - *Topic Diversity* (15%)
+  - *Graph Proximity* (15%)
+  - *Novelty/Exploration* (10%)
+- **Handling Cold Starts**: Applies "Smart Backfill" using universally recognized high-tier channels (e.g., *3Blue1Brown*, *FreeCodeCamp*, *MIT OCW*) ensuring exactly 10 candidates are reliably returned per request.
 
----
-
-## 5. DiCE — What Needs to Change (40 seconds)
-
-SHAP explains why. DoWhy validates causality. **DiCE** answers what the learner actually cares about: **"What do I change to reduce my risk?"**
-
-We wrap a RandomForestRegressor in DiCE's genetic search to find **minimal feature changes** that move the prediction into a target range. Each counterfactual is **verified** by feeding it back through the model.
-
-Example: burnout probability of 0.82 generates three diverse counterfactuals:
-1. Reduce late-night activity from 0.6 to 0.25 and intensity days from 7 to 3 → burnout drops to 0.35
-2. Reduce daily study time from 8.5h to 5h → burnout drops to 0.41
-3. Reduce max session from 180 to 90 minutes → burnout drops to 0.38
-
-Multiple paths give the learner **agency** — "I can't reduce study time, but I can stop studying at 2 AM."
+### 3. Zettelkasten Knowledge Graph
+- **Algorithm**: D3 Force-Directed Graph physics layout.
+- **Behavior**: Connects disparate watched topics computationally into nodes based on shared tags, channels, and watch clusters.
 
 ---
 
-## 6. Integrated Pipeline & What-If (30 seconds)
+##  Explainable AI (XAI) Abstractions
 
-These three form a **verification chain**:
-1. SHAP identifies what matters in the model
-2. DoWhy validates which of those have genuine causal pathways
-3. DiCE generates actions for causally validated features
+YAI integrates multiple schools of XAI thought to tackle transparency from different angles:
 
-A feature high in SHAP, significant in DoWhy, and present in DiCE counterfactuals is a **triple-confirmed** intervention target. This prevents the most dangerous XAI failure: recommending changes that look good in the model but don't work in reality.
+### 1. Feature Attribution: SHAP (Shapley Additive Explanations)
+Uses game theory to calculate the marginal contribution of each feature holding all other features static. Demonstrated in the dashboard's `ShapChart` arrays, exposing *why* a specific score was generated with pinpoint accuracy.
 
-The frontend provides **live What-If interaction** — modify any feature, the model recomputes, SHAP recalculates, explanations update side-by-side. Async computation runs on Celery workers so recalculations don't block the API.
+### 2. Counterfactual Analysis: DiCE (Diverse Counterfactual Explanations)
+A prescriptive AI methodology. Counterfactual analysis determines the absolute *minimal change required to flip a model's prediction*. We use this to power the What-If UI, answering the question: *"If the user had studied X for 30 more minutes, would their risk score have dropped into the safe zone?"*
 
----
+### 3. Causal Inference: DoWhy
+While SHAP demonstrates statistical correlation, DoWhy constructs actual causal Directed Acyclic Graphs (DAGs). This proves whether a learning metric genuinely *causes* user success rather than simply correlating with it.
 
-## 7. Stability, Actions & Closing (25 seconds)
+### 4. Trust Scoring & Drift Logic
+Every explanation generates a unique Trust Score encompassing Fidelity (how well the surrogate explains the model) and Stability. The Timeline incorporates **Jaccard Similarity** mathematically identifying shifts in user behavior over epochs (Concept Drift).
 
-We track explanation **stability** — monitoring top contributing features across sessions, measuring SHAP fluctuations under perturbation, and checking cross-model agreement between Gradient Boosting and Logistic Regression.
-
-Every explanation ends with a **prioritized action** derived from counterfactual analysis, filtered through causal validation: "Spacing your study sessions more evenly reduces burnout probability by 0.18 (±0.03)." Actions are personalized, quantified, and causally grounded.
-
-**In summary**: y.ai doesn't just predict risk. It decomposes predictions through exact SHAP, validates causality through DoWhy, generates counterfactual guidance through DiCE, supports interactive exploration, and delivers actions that close the loop between prediction and intervention.
+### 5. Multi-Head Attention Mapping
+Through the visualization module, end users are given an advanced look directly into Transformer architectures. Sequences trace self-attention matrices revealing verbatim word-association focus points across layers.
 
 ---
 
-*Total: 4 min 45s*
+##  Standard Deployment Loop
 
-| Section | Time | Focus |
-|---|---|---|
-| Opening | 15s | Thesis |
-| Platform Overview | 30s | Infrastructure, compressed |
-| **Prediction Layer** | **45s** | **All 9 model families** |
-| **SHAP** | **45s** | **TreeExplainer, faithfulness, 3 levels** |
-| **DoWhy** | **45s** | **Causal DAG, backdoor criterion** |
-| **DiCE** | **40s** | **Counterfactuals, diversity, examples** |
-| **Integrated + What-If** | **30s** | **Triple-confirmation + live interaction** |
-| **Stability + Actions + Close** | **25s** | **Tracking, actions, summary** |
+To mount the complete system natively:
+\`\`\`bash
+# 1. Install workspace dependencies
+pnpm i
 
-**XAI focus: ~3 min 25s of 4 min 45s (~72%)**
+# 2. Build TS compiler requirements for `@yai/*` monorepo targets 
+pnpm build
+
+# 3. Mount all concurrent processes: Python Sidecar + Fastify API Facade
+cd yai && pnpm dev:api
+
+# 4. Mount Next.js Dashboard
+cd frontend && pnpm dev
+\`\`\`
